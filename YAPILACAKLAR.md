@@ -24,7 +24,7 @@ Yardım etmek istersen bir madde seç ve başlamadan önce [Issues](https://gith
 - [ ] Saatin elektrik kesilince durmaması için pilli saat modülü
 - [ ] Linux ve macOS için Wiki ve yükleme betikleri
 
-Kasanın 3B dosyaları ayrı hazırlanıyor.
+Kasanın 3B dosyaları: [MakerWorld](https://makerworld.com/tr/models/3998543), [Printables](https://www.printables.com/model/1994705)
 
 ---
 
@@ -53,4 +53,4 @@ To help, pick an item and mention it in [Issues](https://github.com/Selmankoc257
 - [ ] A battery-backed clock module, so the time survives a power cut
 - [ ] Wiki and flashing scripts for Linux and macOS
 
-The 3D files for the case are being prepared separately.
+3D files for the case: [MakerWorld](https://makerworld.com/en/models/3998543), [Printables](https://www.printables.com/model/1994705)

@@ -9,7 +9,8 @@ Wikipedia, translation, GPS, music and first aid in your pocket. No internet nee
 
 <p align="center">
 <a href="#türkçe"><b>Türkçe</b></a> &nbsp;•&nbsp; <a href="#english"><b>English</b></a> &nbsp;•&nbsp;
-<a href="https://github.com/Selmankoc2575/ilter/releases/latest"><b>İndir / Download</b></a>
+<a href="https://github.com/Selmankoc2575/ilter/releases/latest"><b>İndir / Download</b></a> &nbsp;•&nbsp;
+<a href="#kasa"><b>Kasa</b></a> / <a href="#case"><b>Case</b></a>
 </p>
 
 <p align="center"><img src="resim/tanitim.gif" width="420" alt="İlter ekranları / İlter screens"></p>
@@ -69,6 +70,13 @@ Device pictures are 3D renders of the case design, not photos. The screen conten
 İsteğe bağlı parçalar takılı olmasa da cihaz açılır.
 
 ![Parçalar](resim/parcalar.png)
+
+## Kasa
+İki parçalı, vidasız kapanan kasayı 3B yazıcıda basabilirsin:
+- [MakerWorld](https://makerworld.com/tr/models/3998543): Bambu Lab yazıcılar için hazır baskı profili
+- [Printables](https://www.printables.com/model/1994705)
+
+Malzeme PETG, en büyük parça 204 x 92 x 34 mm. Kasa MIT lisansına dahil değildir, lisansı model sayfalarında yazar.
 
 ## Bağlantı şeması
 ![Bağlantı şeması](resim/baglanti_tr.png)
@@ -151,6 +159,13 @@ Two boards work together:
 The device starts even if the optional parts are missing.
 
 ![Parts](resim/parcalar.png)
+
+## Case
+Print the two-part, screwless snap-fit case yourself:
+- [MakerWorld](https://makerworld.com/en/models/3998543): ready-made print profile for Bambu Lab printers
+- [Printables](https://www.printables.com/model/1994705)
+
+Material is PETG and the largest part is 204 x 92 x 34 mm. The case is not covered by the MIT License; see the model pages for its licence.
 
 ## Wiring diagram
 ![Wiring diagram](resim/baglanti_en.png)
