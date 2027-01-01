@@ -38,9 +38,9 @@ goto surum
 :confvar
 "%CLI%" --config-file "%CONF%" core list > "%TEMP%\ilter_paket.txt" 2>&1
 :surum
-findstr /R /C:"^esp32:esp32  *3.0.7 " "%TEMP%\ilter_paket.txt" >nul
+findstr /R /C:"^esp32:esp32  *3.2.1 " "%TEMP%\ilter_paket.txt" >nul
 if not errorlevel 1 goto port
-echo  UYARI: esp32:esp32 paketinin 3.0.7 surumu kurulu gorunmuyor. Kurulu olanlar:
+echo  UYARI: esp32:esp32 paketinin 3.2.1 surumu kurulu gorunmuyor. Kurulu olanlar:
 type "%TEMP%\ilter_paket.txt"
 echo.
 choice /C EH /M " Yine de devam edilsin mi (E: evet, H: hayir)"

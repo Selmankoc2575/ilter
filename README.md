@@ -1,88 +1,178 @@
-# İlter
+<p align="center"><img src="resim/kapak.png" alt="İlter"></p>
 
-İnternetsiz çalışan el cihazı: cebinde Vikipedi, çeviri, GPS, müzik, video ve ilk yardım rehberi.
-Nucleo F411RE, 2.8" dokunmatik ekran ve ESP32-S3 Zero ile yapıldı. *(English below)*
+<h1 align="center">İlter: İnternetsiz Cep Cihazı<br>Offline Pocket Companion</h1>
 
-![Ekranlar](resim/ekranlar.png)
+<p align="center">
+Cebinde Vikipedi, çeviri, GPS, müzik ve ilk yardım. İnternet gerekmez.<br>
+Wikipedia, translation, GPS, music and first aid in your pocket. No internet needed.
+</p>
 
-## Neler var
-- **Wiki:** microSD karttan resimli Vikipedi
-- **Çeviri:** Türkçe ve İngilizceden; Türkçe, İngilizce, Fransızca, Rusça, Çince, Hintçeye
-- **6 dilde menü ve açılış sesi**
-- **Medya:** MP3, JPG, kitap ve özel biçimli video
-- **Konum:** GPS, harita, hız, Eve Dön, yürüyüş kaydı
-- **Haberleşme:** İki cihaz arasında şifreli mesaj ve telsiz, telefondan dosya gönderme
-- **İlk yardım:** 28 konu (yalnız Türkçe). Eğitimin yerine geçmez, acilde önce 112'yi ara.
-- Notlar, takvim, alarm, hesap makinesi, birim çevirici, periyodik tablo, atlas, ders kartları ve daha fazlası
+<p align="center">
+<a href="#türkçe"><b>Türkçe</b></a> &nbsp;•&nbsp; <a href="#english"><b>English</b></a> &nbsp;•&nbsp;
+<a href="https://github.com/Selmankoc2575/ilter/releases/latest"><b>İndir / Download</b></a>
+</p>
+
+<p align="center"><img src="resim/tanitim.gif" width="420" alt="İlter ekranları / İlter screens"></p>
+
+| Ön / Front | Üst / Top | Arka / Back |
+|:---:|:---:|:---:|
+| ![Ön](resim/urun_on.png) | ![Üst](resim/urun_ust.png) | ![Arka](resim/urun_arka.png) |
+
+<p align="center"><sub>Cihaz görselleri kasa tasarımından üretilmiş 3B çizimlerdir, fotoğraf değildir. Ekranlardaki görüntüler gerçek cihazdan alındı.<br>
+Device pictures are 3D renders of the case design, not photos. The screen contents were captured from the real device.</sub></p>
+
+---
+
+# Türkçe
+
+## İlter nedir?
+İlter, internet olmadan çalışan, kendin yapabileceğin bir el cihazıdır. Bilgiler microSD kartta durur. Dağda, yolda ya da şebeke yokken de açılır.
+
+İçinde iki kart birlikte çalışır:
+- **Nucleo F411RE** ekranı, dokunmatiği, microSD kartı ve sensörleri yönetir.
+- **ESP32-S3 Zero** sesi, çeviriyi, fotoğraf çözmeyi ve kablosuz bağlantıyı yapar.
+
+![Gerçek ekran görüntüleri](resim/ekranlar.png)
+
+## Özellikler
+
+| Bölüm | Neler yapar |
+|---|---|
+| **Wiki** | microSD karttan resimli Vikipedi okur, başlığa göre arar |
+| **Çeviri** | Türkçe ya da İngilizce yazılanı Türkçe, İngilizce, Fransızca, Rusça, Çince ve Hintçeye çevirir |
+| **Dil** | Menüler ve açılış sesi aynı altı dilde |
+| **Medya** | MP3 ve JPG doğrudan açılır. Kitap (TXT) okur, hazırlanmış videoları oynatır |
+| **Konum** | GPS, harita, hız, yürüyüş kaydı ve Eve Dön oku |
+| **Haberleşme** | İki cihaz arasında internetsiz, şifreli mesaj. Mikrofon takılırsa telsiz |
+| **Telefon** | Telefondan karta dosya atar, telefondaki şarkıyı hoparlörden çalar |
+| **Acil** | 28 konuda resimli ilk yardım, SOS kartı, siren, fener |
+| **Günlük** | Not, liste, takvim, 4 alarm, kronometre, hesap makinesi, birim çevirici |
+| **Öğrenme** | Atlas, periyodik tablo, ders kartları ve testler |
+
+> İlk yardım metinleri yalnız Türkçedir ve eğitimin yerine geçmez. Acilde önce 112'yi ara.
 
 ## Parçalar
-| Parça | Görevi |
-|---|---|
-| ST Nucleo F411RE | Ana kart |
-| Waveshare 2.8" TFT Touch Shield (HX8347D) | Ekran, dokunmatik, microSD yuvası |
-| ESP32-S3 Zero (4 MB flash, 2 MB PSRAM) | Ses, çeviri, resim çözme, kablosuz |
-| MAX98357A ve hoparlör | Ses |
-| KY-023 joystick | İsteğe bağlı |
-| GY-NEO6MV2 GPS | İsteğe bağlı |
-| HW-290 (ivme, pusula, basınç) | İsteğe bağlı |
-| INMP441 mikrofon | İsteğe bağlı |
 
-Sensörler takılı değilse cihaz yine açılır.
+| Parça | Görevi | Gerekli mi |
+|---|---|---|
+| ST Nucleo F411RE | Ana kart | Evet |
+| Waveshare 2.8" TFT Touch Shield (HX8347D) | Ekran, dokunmatik, microSD yuvası | Evet |
+| ESP32-S3 Zero (4 MB flash, 2 MB PSRAM) | Ses, çeviri, kablosuz | Evet |
+| microSD kart (FAT32 ya da exFAT) | Vikipedi ve dosyalar | Evet |
+| MAX98357A ve hoparlör | Ses | Ses için |
+| Açma kapama anahtarı (kontak) | Ekranı ve sesi kapatır | Önerilir |
+| KY-023 joystick | Dokunmadan kullanım | İsteğe bağlı |
+| GY-NEO6MV2 GPS | Konum ve saat | İsteğe bağlı |
+| HW-290 | İvme, pusula, basınç | İsteğe bağlı |
+| INMP441 mikrofon | Telsiz ve ses kaydı | İsteğe bağlı |
 
-> **Durum:** Ekran, dokunmatik, diller, çeviri ve açılış sesi 6.0 sürümünde gerçek kartta denendi.
-> Joystick, GPS, HW-290 ve mikrofonun kodu var ama 6.0 sürümünde henüz hepsi birlikte sınanmadı.
+İsteğe bağlı parçalar takılı olmasa da cihaz açılır.
 
-## Kurulum
-1. Kabloları bağla: [BAGLANTILAR.txt](Ilter/BAGLANTILAR.txt) ve [şema](resim/baglantilar.png)
-2. Arduino IDE 2'yi kur. Kart paketleri: **esp32 3.0.7** ve **STM32 MCU based boards 3.1.0**. Kütüphane: **JPEGDEC 1.8.5**.
-   Nucleo için ayrıca STM32CubeProgrammer gerekir.
-3. Önce `Ilter/YUKLE_1_ESP32.bat`, sonra `Ilter/YUKLE_2_NUCLEO.bat` dosyasını çalıştır. İki kart da aynı sürüm olmalı.
-4. `Ilter/SD` klasörünün **içindekileri** microSD kartın köküne kopyala.
-5. Vikipedi için: **[WIKI_KURULUM.md](wiki-kurulum/WIKI_KURULUM.md)**
+![Parçalar](resim/parcalar.png)
 
-İlk ekran şifresi `1234`, ayarlardan değiştir. Ayrıntılı kullanım: [BASLA.txt](Ilter/BASLA.txt)
+## Bağlantı şeması
+![Bağlantı şeması](resim/baglanti_tr.png)
 
-Nucleo'yu güncellerken tam silme (Full chip erase) yapma, notların ve ayarların silinir.
+Lehim yaparken: [Nucleo pin haritası](resim/pinler_tr.png) • Yazılı liste: [BAGLANTILAR.txt](Ilter/BAGLANTILAR.txt)
 
-## Klasörler
+## Hızlı kurulum
+1. Parçaları şemaya göre bağla.
+2. [Son sürümden](https://github.com/Selmankoc2575/ilter/releases/latest) hazır dosyaları indir ve iki kartı yükle. Kod derlemen gerekmez.
+3. `Ilter_6.0_SD_Kart.zip` içindekileri microSD kartın köküne çıkar.
+4. Cihazı aç. İlk şifre `1234`.
+5. Vikipedi'yi ekle: [Wiki kurulumu](wiki-kurulum/WIKI_KURULUM.md)
+
+**Ayrıntılı anlatım:** [Kurulum rehberi](docs/KURULUM.md) • [Kullanım rehberi](docs/KULLANIM.md) • [Yapılacaklar](YAPILACAKLAR.md)
+
+## Durum
+6.0 sürümünde ekran, dokunmatik, altı dil, çeviri ve açılış sesi gerçek kartta denendi.
+Joystick, GPS, HW-290 ve mikrofonun kodu hazır, fakat bu sürümde hepsi birlikte henüz sınanmadı.
+
+## Geliştirmeye katıl
+Hata bildirebilir, fikir yazabilir ya da kod gönderebilirsin. [Katkı rehberi](CONTRIBUTING.md), [yapılacaklar](YAPILACAKLAR.md) ve [sürüm geçmişi](SURUMLER.md) sayfalarına bak.
+
 | Klasör | İçinde |
 |---|---|
 | `Ilter/ArmutSTM` | Nucleo programı |
 | `Ilter/ArmutSes` | ESP32 programı |
-| `Ilter/IkinciCihaz` | Mesajlaşmak için ekransız ikinci ESP32 (isteğe bağlı) |
-| `wiki-kurulum` | Vikipedi dönüştürücü ve deneme dosyaları |
-| `kaynak` | ArmutSTM'deki bazı dosyaların UTF-8 asılları. Burada düzenle, `py kaynak/cevir.py` çalıştır |
-| `dil` | Menü çevirileri ve sözlükler |
-| `arac`, `varlik`, `yardim` | Dil paketi, ses, simge ve ilk yardım içeriğini üreten araçlar |
+| `Ilter/IkinciCihaz` | Mesajlaşmak için ekransız ikinci ESP32 |
+| `Ilter/SD` | microSD kartın başlangıç dosyaları |
+| `wiki-kurulum` | Vikipedi dönüştürücü |
+| `docs` | Kurulum ve kullanım rehberleri |
+| `kaynak`, `dil`, `varlik`, `yardim`, `arac` | Arayüz kaynakları, çeviriler ve üretim araçları |
 
-Yeni bir menü çevirisi için `dil/` dosyalarını düzenle, `py arac/dil_paketle.py` ve `py kaynak/cevir.py` çalıştır.
-
-## Geliştirmeye katıl
-Hata bildirebilir, fikir yazabilir ya da kod gönderebilirsin: [CONTRIBUTING.md](CONTRIBUTING.md). Değişiklikler: [SURUMLER.md](SURUMLER.md)
-
-## Lisanslar
-Projenin kendi kodu [MIT lisansıyla](LICENSE) yayınlanır. Başkalarına ait parçalar kendi lisanslarında kalır.
-Kullanılan yazı tipi, ses ve kütüphaneler: [LISANSLAR.txt](LISANSLAR.txt) ve [Kaynaklar.txt](Ilter/ArmutSTM/data/Kaynaklar.txt).
-Vikipedi içeriği CC BY-SA 4.0 ile lisanslıdır ve bu depoda yer almaz.
+## Lisans
+Projenin kendi kodu [MIT lisansıyla](LICENSE) yayınlanır. Başkalarına ait parçalar kendi lisanslarında kalır: [LISANSLAR.txt](LISANSLAR.txt), [Kaynaklar.txt](Ilter/ArmutSTM/data/Kaynaklar.txt).
+Vikipedi metinleri CC BY-SA 4.0 lisanslıdır ve bu depoda yer almaz.
 
 ---
 
 # English
 
-İlter is an offline handheld built from an ST Nucleo F411RE, a Waveshare 2.8" touch shield and an ESP32-S3 Zero.
-It offers offline Wikipedia, translation, GPS tools, music, video, encrypted device-to-device messages and everyday apps.
-The interface and startup voice support Turkish, English, French, Russian, Chinese and Hindi. First aid texts are Turkish only.
+## What is İlter?
+İlter is a handheld you can build yourself that works without internet. Its data lives on a microSD card, so it still works in the mountains, on the road or when the network is down.
 
-**Setup**
-1. Wire the boards using [BAGLANTILAR.txt](Ilter/BAGLANTILAR.txt) and the [diagram](resim/baglantilar.png) (pin names are universal, notes are in Turkish).
-2. Install Arduino IDE 2 with **esp32 3.0.7**, **STM32 MCU based boards 3.1.0** and the **JPEGDEC 1.8.5** library, plus STM32CubeProgrammer.
-3. Run `Ilter/YUKLE_1_ESP32.bat`, then `Ilter/YUKLE_2_NUCLEO.bat`. Both boards must run the same version.
-4. Copy the **contents** of `Ilter/SD` to the root of the microSD card.
-5. Follow the [Wikipedia guide](wiki-kurulum/WIKI_KURULUM.md#english).
+Two boards work together:
+- **Nucleo F411RE** runs the display, touch, microSD card and sensors.
+- **ESP32-S3 Zero** handles sound, translation, photo decoding and wireless.
 
-Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md#contributing). The project's own code is under the [MIT License](LICENSE); third-party parts keep their own licences.
+## Features
 
-The default PIN is `1234`. Change the language in *Ayarlar > Dil / Language*.
+| Area | What it does |
+|---|---|
+| **Wiki** | Reads Wikipedia with pictures from the microSD card and searches by title |
+| **Translate** | Type in Turkish or English and translate to Turkish, English, French, Russian, Chinese or Hindi |
+| **Languages** | Menus and startup voice in the same six languages |
+| **Media** | Opens MP3 and JPG directly, reads TXT books and plays prepared videos |
+| **Location** | GPS, map, speed, walk recording and a Return Home arrow |
+| **Messages** | Encrypted messages between two devices without internet, and walkie-talkie if a microphone is fitted |
+| **Phone** | Sends files from your phone to the card and plays phone music on the speaker |
+| **Emergency** | Illustrated first aid on 28 topics, SOS card, siren and torch |
+| **Everyday** | Notes, to-do list, calendar, 4 alarms, stopwatch, calculator and unit converter |
+| **Learning** | World atlas, periodic table, flashcards and quizzes |
 
-**Status:** display, touch, languages, translation and startup voice were tested on real hardware in 6.0.
-Joystick, GPS, HW-290 and microphone are supported in code but have not all been tested together in 6.0.
+> First aid texts are in Turkish only and do not replace training. In an emergency, call your local emergency number first.
+
+## Parts
+
+| Part | Purpose | Required |
+|---|---|---|
+| ST Nucleo F411RE | Main board | Yes |
+| Waveshare 2.8" TFT Touch Shield (HX8347D) | Display, touch, microSD slot | Yes |
+| ESP32-S3 Zero (4 MB flash, 2 MB PSRAM) | Sound, translation, wireless | Yes |
+| microSD card (FAT32 or exFAT) | Wikipedia and files | Yes |
+| MAX98357A and speaker | Sound | For sound |
+| On/off key switch | Turns off display and sound | Recommended |
+| KY-023 joystick | Use without touch | Optional |
+| GY-NEO6MV2 GPS | Position and time | Optional |
+| HW-290 | Motion, compass, pressure | Optional |
+| INMP441 microphone | Walkie-talkie and voice recording | Optional |
+
+The device starts even if the optional parts are missing.
+
+![Parts](resim/parcalar.png)
+
+## Wiring diagram
+![Wiring diagram](resim/baglanti_en.png)
+
+For soldering: [Nucleo pin map](resim/pinler_en.png) • Wiring table: [Installation guide](docs/INSTALL.md#1-wiring)
+
+## Quick start
+1. Wire the parts as shown in the diagram.
+2. Download the ready-made files from the [latest release](https://github.com/Selmankoc2575/ilter/releases/latest) and flash both boards. You don't need to compile anything.
+3. Extract the contents of `Ilter_6.0_SD_Kart.zip` to the root of the microSD card.
+4. Turn the device on. The first PIN is `1234`. To change the language, open the gear icon (**Ayarlar**) and tap the first row, **Dil / Language**.
+5. Add Wikipedia: [Wikipedia guide](wiki-kurulum/WIKI_KURULUM.md#english)
+
+**Detailed guides:** [Installation](docs/INSTALL.md) • [User guide](docs/USER_GUIDE.md) • [Roadmap](YAPILACAKLAR.md#english)
+
+## Status
+In version 6.0 the display, touch, six languages, translation and startup voice were tested on real hardware.
+The code for the joystick, GPS, HW-290 and microphone is ready, but they have not all been tested together in this version.
+
+## Contributing
+Bug reports, ideas and code are welcome in Turkish or English. See [Contributing](CONTRIBUTING.md#contributing) and the [roadmap](YAPILACAKLAR.md#english).
+
+## Licence
+The project's own code is under the [MIT License](LICENSE). Third-party parts keep their own licences, listed in [LISANSLAR.txt](LISANSLAR.txt).
+Wikipedia text is licensed under CC BY-SA 4.0 and is not included in this repository.

@@ -33,7 +33,7 @@ Olmazsa aşağıdaki gibi Arduino IDE'den elle yükle.
 
 1) ESP32-S3 ZERO
 Arduino IDE'de ArmutSes/ArmutSes.ino dosyasını aç.
-Kart paketi    esp32 by Espressif Systems 3.0.7
+Kart paketi    esp32 by Espressif Systems 3.2.1
 Kütüphane      JPEGDEC by Larry Bank 1.8.5
 Kart           ESP32S3 Dev Module
 Flash Size     4MB
@@ -155,9 +155,7 @@ Seri monitör              115200 baud.
 HW-290 ve pusula ayarı için ArmutSTM/KURULUM.txt, kablolar için BAGLANTILAR.txt.
 
 
-DENEME DURUMU
-Program bilgisayarda taklit ekran, SD kart ve ESP32 ile çalıştırıldı, binlerce rastgele dokunuşla zorlandı.
-Karta yazma 100'den fazla noktada elektrik kesilerek denendi, eski dosyalar bozulmadı.
-Telefon sayfası gerçek Chrome ile denendi. Telsiz menzili ölçülmedi.
-Arduino IDE ile derlenmedi ve gerçek kartta denenmedi. Çalışan eski sürümünü silme.
-Derlerken kırmızı hata çıkarsa ilk hata satırını kopyalayıp gönder.
+DENEME DURUMU (6.0)
+Gerçek kartta denendi: ekran, dokunmatik, altı dil, çeviri, açılış sesi, ayarların saklanması.
+Joystick, GPS, HW-290 ve mikrofon bu sürümde birlikte sınanmadı. Telsiz menzili ölçülmedi.
+İnternetten indirilecek hazır .bin dosyaları ve resimli anlatım: docs/KURULUM.md

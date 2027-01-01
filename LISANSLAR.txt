@@ -11,3 +11,9 @@ Açılış sesleri Piper ile üretildi.
   Rusça        dmitri: CC0
   Çince        chaowen: CC0
   Hintçe       Rasa, AI4Bharat: CC BY 4.0
+
+Hazır .bin dosyaları ayrıca şunları içerir:
+  Arduino core for ESP32 (Espressif): LGPL 2.1
+  ESP-IDF (Espressif): Apache 2.0
+  STM32 Arduino core (STMicroelectronics): dosyaya göre BSD-3-Clause, Apache 2.0 ve LGPL 2.1
+Bu dosyaların tam kaynak kodu bu depodadır. Değiştirip kendin derleyebilirsin.

@@ -10,3 +10,5 @@ Hazır sürümler: [Releases](https://github.com/Selmankoc2575/ilter/releases)
 - Kontaktaki anlık temassızlığa karşı koruma
 
 Joystick, GPS, HW-290 ve mikrofon bu sürümde henüz hep birlikte sınanmadı.
+
+Hazır yükleme dosyaları ve SD kart paketi sonradan eklendi. Kod aynı, dosyalar gerçek kartlara yüklenip doğrulanan 6.0 dosyalarıdır (IkinciCihaz hariç).
