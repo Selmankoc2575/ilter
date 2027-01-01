@@ -57,7 +57,11 @@ Nucleo'yu güncellerken tam silme (Full chip erase) yapma, notların ve ayarlar�
 
 Yeni bir menü çevirisi için `dil/` dosyalarını düzenle, `py arac/dil_paketle.py` ve `py kaynak/cevir.py` çalıştır.
 
+## Geliştirmeye katıl
+Hata bildirebilir, fikir yazabilir ya da kod gönderebilirsin: [CONTRIBUTING.md](CONTRIBUTING.md). Değişiklikler: [SURUMLER.md](SURUMLER.md)
+
 ## Lisanslar
+Projenin kendi kodu [MIT lisansıyla](LICENSE) yayınlanır. Başkalarına ait parçalar kendi lisanslarında kalır.
 Kullanılan yazı tipi, ses ve kütüphaneler: [LISANSLAR.txt](LISANSLAR.txt) ve [Kaynaklar.txt](Ilter/ArmutSTM/data/Kaynaklar.txt).
 Vikipedi içeriği CC BY-SA 4.0 ile lisanslıdır ve bu depoda yer almaz.
 
@@ -75,6 +79,8 @@ The interface and startup voice support Turkish, English, French, Russian, Chine
 3. Run `Ilter/YUKLE_1_ESP32.bat`, then `Ilter/YUKLE_2_NUCLEO.bat`. Both boards must run the same version.
 4. Copy the **contents** of `Ilter/SD` to the root of the microSD card.
 5. Follow the [Wikipedia guide](wiki-kurulum/WIKI_KURULUM.md#english).
+
+Contributions are welcome, see [CONTRIBUTING.md](CONTRIBUTING.md#contributing). The project's own code is under the [MIT License](LICENSE); third-party parts keep their own licences.
 
 The default PIN is `1234`. Change the language in *Ayarlar > Dil / Language*.
 
