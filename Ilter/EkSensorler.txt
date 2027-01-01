@@ -1,0 +1,5 @@
+Nucleo F411RE ön yüz, USB yukarı. İç sıra ekrana yakın. Lehim tarafından sayma. USB ve pil sökülüyken bağla.
+Waveshare 2.8 TFT Touch Shield eskisi gibi doğrudan kartın üzerinde. microSD ekranın yuvasına.
+HW-290 3.3V -> CN7-16 (sol iç 8), GND -> CN7-20 (sol iç 10), SCL -> PB8 CN10-3 (sağ iç 2), SDA -> PB9 CN10-5 (sağ iç 3). Testte çalışan bağlantıyı koru. VCC_IN boş. GY-68 takma.
+GY-NEO6MV2 (3,3 V giriş uyumlu sürüm) VCC -> 3V3, GND -> GND, TX -> PA10 D2 CN10-33 (sağ iç alttan 3), RX boş. Anten soketini tak. 9600 baud.
+Ortak besleme pinlerini dağıtım hattıyla çoğalt. Sensörlerin 3V3 hattını 5V'a bağlama.

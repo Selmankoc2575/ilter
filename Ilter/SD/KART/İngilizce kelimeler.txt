@@ -1,0 +1,103 @@
+water ; su
+bread ; ekmek
+house ; ev
+school ; okul
+friend ; arkadaş
+mother ; anne
+father ; baba
+brother ; erkek kardeş
+sister ; kız kardeş
+child ; çocuk
+morning ; sabah
+evening ; akşam
+night ; gece
+today ; bugün
+tomorrow ; yarın
+yesterday ; dün
+always ; her zaman
+never ; asla
+sometimes ; bazen
+often ; sık sık
+because ; çünkü
+although ; -e rağmen
+however ; ancak
+therefore ; bu yüzden
+enough ; yeterli
+almost ; neredeyse
+already ; zaten, çoktan
+to learn ; öğrenmek
+to teach ; öğretmek
+to remember ; hatırlamak
+to forget ; unutmak
+to choose ; seçmek
+to decide ; karar vermek
+to build ; inşa etmek
+to break ; kırmak
+to repair ; tamir etmek
+to borrow ; ödünç almak
+to lend ; ödünç vermek
+to buy ; satın almak
+to sell ; satmak
+to spend ; harcamak
+to save ; kurtarmak, biriktirmek
+to improve ; geliştirmek
+to increase ; artmak, artırmak
+to reduce ; azaltmak
+to avoid ; kaçınmak
+to allow ; izin vermek
+to refuse ; reddetmek
+to agree ; aynı fikirde olmak
+to explain ; açıklamak
+to describe ; tarif etmek
+to compare ; karşılaştırmak
+to measure ; ölçmek
+to connect ; bağlamak
+environment ; çevre
+science ; bilim
+knowledge ; bilgi
+experience ; deneyim
+opportunity ; fırsat
+decision ; karar
+solution ; çözüm
+problem ; sorun
+reason ; sebep
+result ; sonuç
+purpose ; amaç
+effort ; çaba
+success ; başarı
+failure ; başarısızlık
+health ; sağlık
+disease ; hastalık
+medicine ; ilaç, tıp
+weather ; hava durumu
+heavy ; ağır
+light ; hafif, ışık
+empty ; boş
+full ; dolu
+clean ; temiz
+dirty ; kirli
+cheap ; ucuz
+expensive ; pahalı
+dangerous ; tehlikeli
+safe ; güvenli
+careful ; dikkatli
+brave ; cesur
+honest ; dürüst
+lazy ; tembel
+curious ; meraklı
+patient ; sabırlı, hasta
+quiet ; sessiz
+loud ; gürültülü
+narrow ; dar
+wide ; geniş
+deep ; derin
+shallow ; sığ
+sharp ; keskin
+battery ; pil
+screen ; ekran
+speed ; hız
+weight ; ağırlık
+distance ; mesafe
+direction ; yön
+bridge ; köprü
+island ; ada

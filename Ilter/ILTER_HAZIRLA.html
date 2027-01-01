@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>İlter dosya hazırlayıcı</title>
+<style>
+:root{--z:#0a0e18;--k:#1c2334;--k2:#2a334a;--y:#f5f7fb;--s:#96a2ba;--m:#4be6b9}
+*{box-sizing:border-box}body{margin:0;background:var(--z);color:var(--y);font:16px/1.5 system-ui,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:32px 20px 80px}
+h1{font-size:28px;margin:0 0 4px}p{margin:0 0 16px;color:var(--s)}
+#birak{border:2px dashed #46536f;border-radius:18px;padding:40px 20px;text-align:center;cursor:pointer;background:#111728}
+#birak.ust{border-color:var(--m);background:#13241f}#birak b{display:block;font-size:19px}
+.kart{background:var(--k);border-radius:16px;padding:16px;margin:14px 0}
+.satir{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+label{color:var(--s);font-size:14px}select,button,input{font:inherit;color:var(--y);background:var(--k2);border:1px solid #3a4663;border-radius:10px;padding:8px 12px}
+button{cursor:pointer}button.ana{background:var(--m);color:#04130e;border:0;font-weight:600}button:disabled{opacity:.45;cursor:default}
+button:focus-visible,select:focus-visible,#birak:focus-visible,input:focus-visible{outline:3px solid #7fc4ff;outline-offset:2px}
+.is{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:12px 0;border-top:1px solid #2c3650}.is:first-child{border:0}
+.ad{overflow-wrap:anywhere}.not{color:var(--s);font-size:14px;grid-column:1/-1}.hata{color:#ff9298}
+progress{width:100%;height:8px;grid-column:1/-1;accent-color:var(--m)}
+canvas{background:#000;border-radius:10px;display:block;max-width:240px}
+ul{color:var(--s);padding-left:20px;margin:0}
+</style></head><body><main>
+<h1>İlter dosya hazırlayıcı</h1>
+<p>Video, müzik, fotoğraf ve kitaplarını cihazın açabileceği hâle getirir. İnternet gerekmez, dosyaların bilgisayarından çıkmaz. Chrome ya da Edge ile aç.</p>
+<div id="birak" tabindex="0" role="button"><b>Dosyaları buraya bırak</b>ya da tıkla ve seç (MP4, MP3, JPG, PNG, TXT, EPUB, CSV)</div>
+<input id="sec" type="file" multiple hidden>
+<div class="kart"><div class="satir">
+ <label>Video görünümü<br><select id="kip"><option value="normal">Dik tut, düğmeler altta (12 kare/sn)</option><option value="tam">Tam ekran, cihazı yan tut (8 kare/sn)</option><option value="akici">Küçük ve akıcı (15 kare/sn)</option></select></label>
+ <label>Yan tutma yönü<br><select id="yon"><option value="1">Üst taraf sağda</option><option value="3">Üst taraf solda</option></select></label>
+ <label>Başlangıç (sn)<br><input id="bas" type="number" min="0" value="0" style="width:96px"></label>
+ <label>En çok (dk)<br><input id="uz" type="number" min="1" value="20" style="width:96px"></label>
+</div></div>
+<div class="kart"><div class="satir"><button id="kartSec">SD kartı seç, doğrudan içine yaz</button><span id="kartAd" style="color:var(--s)">Seçmezsen dosyalar İndirilenler'e iner.</span></div></div>
+<div class="kart" id="isler" hidden></div>
+<div class="kart" id="onizle" hidden><label>Önizleme</label><canvas id="on" width="240" height="136"></canvas></div>
+<div class="kart"><ul>
+<li>.ILV dosyaları karttaki <b>VIDEO</b>, .ILS <b>MUZIK</b>, .jpg <b>FOTO</b>, .txt <b>KITAP</b>, ders kartı <b>KART</b> klasörüne girer.</li>
+<li>Videonun bir dakikası yaklaşık 27 MB, müziğin bir dakikası 3 MB yer kaplar.</li>
+<li>Dönüştürürken bu sekmeyi önde tut. Uzun videoyu parçalara böl, her parçaya ayrı başlangıç ver.</li></ul></div>
+</main><script>
+'use strict';
+const $=i=>document.getElementById(i);let kart=null;const kuyruk=[];let calisiyor=false;
+const bekle=ms=>new Promise(r=>setTimeout(r,ms));
+const temiz=a=>a.replace(/\.[^.]*$/,'').replace(/[\\/:*?"<>|\u0000-\u001f]/g,' ').replace(/\s+/g,' ').trim().slice(0,40)||'dosya';
+// ---- ses: 24 kHz mono 16 bit
+async function sesCoz(dosya,bas,uzun){
+  const AC=window.AudioContext||window.webkitAudioContext,c=new AC();let b;
+  try{b=await c.decodeAudioData(await dosya.arrayBuffer())}finally{c.close()}
+  const sure=Math.min(uzun,b.duration-bas);if(sure<=0)throw Error('Başlangıç, dosyanın süresinden büyük');
+  const o=new OfflineAudioContext(1,Math.max(1,Math.ceil(sure*24000)),24000),s=o.createBufferSource();
+  s.buffer=b;s.connect(o.destination);s.start(0,bas);
+  const f=(await o.startRendering()).getChannelData(0);let en=0;for(const v of f){const a=v<0?-v:v;if(a>en)en=a}
+  const k=en>1e-4?Math.min(6,.94/en)*32767:32767,p=new Int16Array(f.length);
+  for(let i=0;i<f.length;i++)p[i]=Math.max(-32768,Math.min(32767,Math.round(f[i]*k)));return p;
+}
+async function muzik(d,ilerle){
+  ilerle(.1,'Ses çözülüyor');const p=await sesCoz(d,0,1e9),h=new Uint8Array(512);h.set([73,76,83,49]);
+  return{klasor:'MUZIK',ad:temiz(d.name)+'.ILS',blob:new Blob([h,p])};
+}
+// ---- 256 renk: 15 bitlik sayım + ortadan bölme
+const say=new Uint32Array(32768),tablo=new Uint8Array(32768);
+const BAYER=[0,8,2,10,12,4,14,6,3,11,1,9,15,7,13,5].map(v=>(v-7.5)/2);
+function palet(px,w,h,pal,ind){
+  say.fill(0);const n=w*h,kod=new Uint16Array(n);
+  for(let i=0,j=0;i<n;i++,j+=4){
+    const e=BAYER[(((i/w|0)&3)<<2)|(i%w&3)];
+    let r=px[j]+e,g=px[j+1]+e,b=px[j+2]+e;r=r<0?0:r>255?255:r;g=g<0?0:g>255?255:g;b=b<0?0:b>255?255:b;
+    const k=(r>>3)<<10|(g>>3)<<5|b>>3;kod[i]=k;say[k]++;
+  }
+  const renk=[];for(let k=0;k<32768;k++)if(say[k])renk.push(k);
+  const olc=(a,b)=>{let m=[31,31,31],M=[0,0,0],t=0;for(let i=a;i<b;i++){const k=renk[i],v=[k>>10,k>>5&31,k&31];t+=say[k];for(let c=0;c<3;c++){if(v[c]<m[c])m[c]=v[c];if(v[c]>M[c])M[c]=v[c]}}
+    const d=[M[0]-m[0],(M[1]-m[1])*1.2,M[2]-m[2]];let e=0;if(d[1]>=d[e])e=1;if(d[2]>d[e])e=2;return{a,b,t,e,p:d[e]*Math.sqrt(t)}};
+  const kutu=[olc(0,renk.length)];
+  while(kutu.length<256){
+    let s=-1,en=0;for(let i=0;i<kutu.length;i++)if(kutu[i].b-kutu[i].a>1&&kutu[i].p>en){en=kutu[i].p;s=i}
+    if(s<0)break;const q=kutu[s],kay=q.e===0?10:q.e===1?5:0,parca=renk.slice(q.a,q.b).sort((x,y)=>(x>>kay&31)-(y>>kay&31));
+    for(let i=0;i<parca.length;i++)renk[q.a+i]=parca[i];
+    let y=0,o=q.a;while(o<q.b-1&&y+say[renk[o]]<=q.t/2){y+=say[renk[o]];o++}if(o===q.a)o++;
+    kutu[s]=olc(q.a,o);kutu.push(olc(o,q.b));
+  }
+  pal.fill(0);
+  kutu.forEach((q,i)=>{let r=0,g=0,b=0;for(let j=q.a;j<q.b;j++){const k=renk[j],s=say[k];r+=(k>>10)*s;g+=(k>>5&31)*s;b+=(k&31)*s;tablo[k]=i}
+    const c=Math.round(r/q.t)<<11|Math.round(g/q.t*63/31)<<5|Math.round(b/q.t);pal[2*i]=c>>8;pal[2*i+1]=c&255});
+  for(let i=0;i<n;i++)ind[i]=tablo[kod[i]];
+}
+function olcu(vw,vh,kip){
+  const yan=vw>vh;let ew=240,eh=204,cevir=false,fps=12;
+  if(kip==='tam'){cevir=yan;eh=320;fps=8}
+  if(kip==='akici'){ew=192;eh=150;fps=15}
+  const kw=cevir?vh:vw,kh=cevir?vw:vh,o=Math.min(ew/kw,eh/kh);
+  return{w:Math.max(16,Math.min(ew,Math.round(kw*o/4)*4)),h:Math.max(16,Math.min(eh,Math.round(kh*o/2)*2)),cevir,fps};
+}
+async function video(d,ilerle){
+  const v=document.createElement('video');v.muted=true;v.preload='auto';v.playsInline=true;v.src=URL.createObjectURL(d);
+  try{
+    await new Promise((r,x)=>{v.onloadeddata=r;v.onerror=()=>x(Error('Tarayıcı bu videoyu açamıyor. MP4 (H.264) olarak kaydedip dene.'));setTimeout(()=>x(Error('Video açılamadı')),30000)});
+    if(!v.videoWidth)throw Error('Bu dosyada görüntü yok');
+    const bas=Math.max(0,+$('bas').value||0),uz=Math.max(1,+$('uz').value||20)*60,sure=Math.min(uz,v.duration-bas);
+    if(!(sure>0))throw Error('Başlangıç, videonun süresinden büyük');
+    const{w,h,cevir,fps}=olcu(v.videoWidth,v.videoHeight,$('kip').value),n=Math.max(1,Math.floor(sure*fps));
+    ilerle(0,'Ses çözülüyor');let ses=null,sesNot='';
+    try{ses=await sesCoz(d,bas,sure)}catch(e){sesNot='Ses bulunamadı ya da çözülemedi, video sessiz.'}
+    const sb=ses?48000/fps:0,sd=Math.ceil(sb/512)*512,pd=Math.ceil((512+w*h)/512)*512,parca=sd+pd;
+    const bs=new Uint8Array(512),dv=new DataView(bs.buffer);bs.set([73,76,86,49]);
+    dv.setUint16(4,w,true);dv.setUint16(6,h,true);dv.setUint16(8,fps*100,true);dv.setUint16(10,cevir?1:0,true);dv.setUint32(12,n,true);dv.setUint32(16,parca,true);dv.setUint16(20,sb,true);
+    const c=document.createElement('canvas');c.width=w;c.height=h;const x=c.getContext('2d',{willReadFrequently:true});x.imageSmoothingQuality='high';
+    // Büyük videoyu iki adımda küçültmek görüntüyü temiz tutar
+    const ara=document.createElement('canvas'),k=Math.max(1,Math.min(v.videoWidth/(cevir?h:w),v.videoHeight/(cevir?w:h))/2);ara.width=Math.round(v.videoWidth/k);ara.height=Math.round(v.videoHeight/k);const ax=ara.getContext('2d');ax.imageSmoothingQuality='high';
+    const on=$('on'),ox=on.getContext('2d');on.width=w;on.height=h;$('onizle').hidden=false;
+    let yigin=[bs],bekleyen=[],by=0;const t0=performance.now();
+    for(let i=0;i<n;i++){
+      const t=Math.min(bas+(i+.5)/fps,v.duration-.001);
+      if(Math.abs(v.currentTime-t)>1e-4)await new Promise(r=>{const z=setTimeout(r,4000);v.onseeked=()=>{clearTimeout(z);r()};v.currentTime=t});
+      ax.drawImage(v,0,0,ara.width,ara.height);x.save();
+      if(cevir){if($('yon').value==='1'){x.translate(w,0);x.rotate(Math.PI/2)}else{x.translate(0,h);x.rotate(-Math.PI/2)}x.drawImage(ara,0,0,h,w)}else x.drawImage(ara,0,0,w,h);x.restore();
+      const o=new Uint8Array(parca);
+      if(ses){const s=ses.subarray(i*sb/2,(i+1)*sb/2);o.set(new Uint8Array(s.buffer,s.byteOffset,s.byteLength),0)}
+      palet(x.getImageData(0,0,w,h).data,w,h,o.subarray(sd,sd+512),o.subarray(sd+512,sd+512+w*h));
+      bekleyen.push(o);by+=parca;if(by>16e6){yigin.push(new Blob(bekleyen));bekleyen=[];by=0}
+      if(i%6===0||i===n-1){ox.drawImage(c,0,0);const g=(performance.now()-t0)/1000,kal=g/(i+1)*(n-i-1);ilerle((i+1)/n,`Kare ${i+1} / ${n}, kalan yaklaşık ${kal>90?Math.round(kal/60)+' dk':Math.round(kal)+' sn'}`);await bekle(0)}
+    }
+    return{klasor:'VIDEO',ad:temiz(d.name)+(bas?` ${Math.round(bas)}sn`:'')+'.ILV',blob:new Blob([...yigin,...bekleyen]),not:sesNot};
+  }finally{URL.revokeObjectURL(v.src);v.removeAttribute('src');v.load();$('onizle').hidden=true}
+}
+async function foto(d){
+  let b;try{b=await createImageBitmap(d,{imageOrientation:'from-image'})}catch(e){throw Error('Bu resim açılamadı. JPG ya da PNG dene.')}
+  let en=1280,k=.9,o;
+  do{const s=Math.min(1,en/Math.max(b.width,b.height)),c=document.createElement('canvas');c.width=Math.max(8,Math.round(b.width*s));c.height=Math.max(8,Math.round(b.height*s));
+    const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,c.width,c.height);x.imageSmoothingQuality='high';x.drawImage(b,0,0,c.width,c.height);
+    o=await new Promise(r=>c.toBlob(r,'image/jpeg',k));if(k>.7)k-=.1;else en*=.8}while(o.size>700000);
+  return{klasor:'FOTO',ad:temiz(d.name)+'.jpg',blob:o};
+}
+// ---- EPUB: zip içindeki sayfaların yazısı
+async function epub(d){
+  const a=await d.arrayBuffer(),v=new DataView(a),u=new Uint8Array(a);let s=u.length-22;while(s>=0&&v.getUint32(s,true)!==0x06054b50)s--;if(s<0)throw Error('EPUB bozuk');
+  const m={};let p=v.getUint32(s+16,true);
+  for(let i=v.getUint16(s+10,true);i--;){const nl=v.getUint16(p+28,true);m[new TextDecoder().decode(u.subarray(p+46,p+46+nl))]={y:v.getUint16(p+10,true),b:v.getUint32(p+20,true),o:v.getUint32(p+42,true)};p+=46+nl+v.getUint16(p+30,true)+v.getUint16(p+32,true)}
+  const oku=async ad=>{const g=m[ad]||m[decodeURIComponent(ad)];if(!g)return'';const q=g.o+30+v.getUint16(g.o+26,true)+v.getUint16(g.o+28,true),ham=new Blob([u.subarray(q,q+g.b)]);
+    return g.y?new Response(ham.stream().pipeThrough(new DecompressionStream('deflate-raw'))).text():ham.text()};
+  const X=(t,k)=>new DOMParser().parseFromString(t,k),kap=X(await oku('META-INF/container.xml'),'text/xml').querySelector('rootfile');if(!kap)throw Error('EPUB okunamadı (şifreli olabilir)');
+  const yol=kap.getAttribute('full-path'),kok=yol.includes('/')?yol.replace(/[^/]*$/,''):'',o=X(await oku(yol),'text/xml'),h={};
+  for(const e of o.getElementsByTagNameNS('*','item'))h[e.getAttribute('id')]=e.getAttribute('href');let t='';
+  for(const e of o.getElementsByTagNameNS('*','itemref')){const f=h[e.getAttribute('idref')];if(!f)continue;
+    const g=X(await oku(new URL(kok+f,'http://x/').pathname.slice(1)),'text/html');g.querySelectorAll('script,style,head').forEach(z=>z.remove());
+    g.querySelectorAll('p,div,h1,h2,h3,h4,li,br,tr').forEach(z=>z.append('\n'));t+=(g.body?g.body.textContent:'').replace(/[ \t\r\u00a0]+/g,' ').replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').trim()+'\n\n'}
+  if(t.trim().length<20)throw Error('EPUB içinde yazı bulunamadı');return t;
+}
+// ---- Ders kartlari: "soru ; cevap" satirlari
+function desteMi(t){const l=t.split('\n').map(x=>x.trim()).filter(Boolean);if(l.length<3)return false;return l.filter(x=>/\t|;|\s=\s/.test(x)).length>=l.length*.7}
+async function kitap(d){
+  if(/\.epub$/i.test(d.name))return{klasor:'KITAP',ad:temiz(d.name)+'.txt',blob:new Blob([await epub(d)])};
+  const u=new Uint8Array(await d.arrayBuffer());let t;
+  if(u[0]===255&&u[1]===254)t=new TextDecoder('utf-16le').decode(u);else if(u[0]===254&&u[1]===255)t=new TextDecoder('utf-16be').decode(u);
+  else try{t=new TextDecoder('utf-8',{fatal:true}).decode(u)}catch(e){t=new TextDecoder('windows-1254').decode(u)}
+  t=t.replace(/^\ufeff/,'').replace(/\r\n?/g,'\n');const kart=/\.(csv|tsv)$/i.test(d.name)||desteMi(t);
+  return{klasor:kart?'KART':'KITAP',ad:temiz(d.name)+'.txt',blob:new Blob([t]),not:kart?'Ders kartı olarak hazırlandı.':''};
+}
+async function kaydet(s){
+  if(kart){const k=await kart.getDirectoryHandle(s.klasor,{create:true}),f=await k.getFileHandle(s.ad,{create:true}),y=await f.createWritable();await y.write(s.blob);await y.close();return`Karta yazıldı: ${s.klasor}/${s.ad}`}
+  const a=document.createElement('a');a.href=URL.createObjectURL(s.blob);a.download=s.ad;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000);return`İndirildi. Karttaki ${s.klasor} klasörüne kopyala: ${s.ad}`;
+}
+function tur(d){const a=d.name.toLowerCase();
+  if(/\.(mp4|m4v|mov|webm|mkv|avi|3gp)$/.test(a)||d.type.startsWith('video/'))return video;
+  if(/\.(mp3|wav|m4a|aac|ogg|flac|opus)$/.test(a)||d.type.startsWith('audio/'))return muzik;
+  if(/\.(jpe?g|png|webp|gif|bmp|avif|heic)$/.test(a)||d.type.startsWith('image/'))return foto;
+  if(/\.(txt|epub|md|csv|tsv)$/.test(a))return kitap;return null}
+function ekle(ds){
+  $('isler').hidden=false;
+  for(const d of ds){const e=document.createElement('div');e.className='is';e.innerHTML='<span class="ad"></span><span class="yuzde"></span><progress max="1" value="0"></progress><span class="not" role="status">Sırada</span>';
+    e.querySelector('.ad').textContent=d.name;$('isler').append(e);kuyruk.push({d,e})}
+  yurut();
+}
+async function yurut(){
+  if(calisiyor)return;calisiyor=true;
+  while(kuyruk.length){const{d,e}=kuyruk.shift(),n=e.querySelector('.not'),p=e.querySelector('progress'),y=e.querySelector('.yuzde');
+    const il=(o,t)=>{p.value=o;y.textContent='%'+Math.floor(o*100);if(t)n.textContent=t};
+    try{const f=tur(d);if(!f)throw Error('Bu dosya türü desteklenmiyor');il(0,'Hazırlanıyor');const s=await f(d,il);il(1,'Yazılıyor');const m=await kaydet(s);n.textContent=(s.not?s.not+' ':'')+m+` (${(s.blob.size/1048576).toFixed(1)} MB)`;window.sonuc=(window.sonuc||[]).concat(s)}
+    catch(h){n.textContent=h.message||'Bilinmeyen hata';n.classList.add('hata')}}
+  calisiyor=false;
+}
+const br=$('birak');br.onclick=()=>$('sec').click();br.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();$('sec').click()}};
+$('sec').onchange=e=>{ekle([...e.target.files]);e.target.value=''};
+addEventListener('dragover',e=>{e.preventDefault();br.classList.add('ust')});addEventListener('dragleave',()=>br.classList.remove('ust'));
+addEventListener('drop',e=>{e.preventDefault();br.classList.remove('ust');ekle([...e.dataTransfer.files])});
+if(!window.showDirectoryPicker)$('kartSec').disabled=true;
+$('kartSec').onclick=async()=>{try{kart=await showDirectoryPicker({mode:'readwrite'});$('kartAd').textContent='Seçildi: '+(kart.name||'SD kart')}catch(e){if(e.name!=='AbortError')$('kartAd').textContent='Kart açılamadı, dosyalar indirilecek.'}};
+addEventListener('beforeunload',e=>{if(calisiyor)e.preventDefault()});
+</script></body></html>

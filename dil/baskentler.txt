@@ -1,0 +1,91 @@
+# türkçe|en|fr  (yazılmayanlar aynı kalır; ru zh hi en'i kullanır)
+Tiran|Tirana|Tirana
+Viyana|Vienna|Vienne
+Brüksel|Brussels|Bruxelles
+Saraybosna|Sarajevo|Sarajevo
+Sofya|Sofia|Sofia
+Prag|Prague|Prague
+Kopenhag|Copenhagen|Copenhague
+Atina|Athens|Athènes
+Budapeşte|Budapest|Budapest
+Roma|Rome|Rome
+Lüksemburg|Luxembourg|Luxembourg
+Kişinev|Chișinau|Chisinau
+Monako|Monaco|Monaco
+Podgoritsa|Podgorica|Podgorica
+Üsküp|Skopje|Skopje
+Varşova|Warsaw|Varsovie
+Lizbon|Lisbon|Lisbonne
+Bükreş|Bucharest|Bucarest
+Moskova|Moscow|Moscou
+Belgrad|Belgrade|Belgrade
+San Marino|San Marino|Saint-Marin
+Bern|Bern|Berne
+Kiev|Kyiv|Kiev
+Londra|London|Londres
+Vatikan|Vatican City|Cité du Vatican
+Kabil|Kabul|Kaboul
+Erivan|Yerevan|Erevan
+Bakü|Baku|Bakou
+Dakka|Dhaka|Dacca
+Thimphu|Thimphu|Thimphou
+Pekin|Beijing|Pékin
+Lefkoşa|Nicosia|Nicosie
+Tiflis|Tbilisi|Tbilissi
+Yeni Delhi|New Delhi|New Delhi
+Cakarta|Jakarta|Jakarta
+Tahran|Tehran|Téhéran
+Bağdat|Baghdad|Bagdad
+Kudüs (ihtilaflı)|Jerusalem (disputed)|Jérusalem (contesté)
+Kuveyt|Kuwait City|Koweït
+Bişkek|Bishkek|Bichkek
+Beyrut|Beirut|Beyrouth
+Male|Malé|Malé
+Ulan Batur|Ulaanbaatar|Oulan-Bator
+Katmandu|Kathmandu|Katmandou
+Maskat|Muscat|Mascate
+İslamabad|Islamabad|Islamabad
+Doğu Kudüs (ihtilaflı)|East Jerusalem (disputed)|Jérusalem-Est (contesté)
+Manila|Manila|Manille
+Riyad|Riyadh|Riyad
+Singapur|Singapore|Singapour
+Seul|Seoul|Séoul
+Şam|Damascus|Damas
+Duşanbe|Dushanbe|Douchanbé
+Aşkabat|Ashgabat|Achgabat
+Abu Dabi|Abu Dhabi|Abou Dabi
+Taşkent|Tashkent|Tachkent
+Hanoi|Hanoi|Hanoï
+Sana|Sanaa|Sanaa
+Cezayir|Algiers|Alger
+Vagadugu|Ouagadougou|Ouagadougou
+Yaounde|Yaoundé|Yaoundé
+Encemine|N'Djamena|N'Djamena
+Kinşasa|Kinshasa|Kinshasa
+Yamusukro|Yamoussoukro|Yamoussoukro
+Cibuti|Djibouti|Djibouti
+Kahire|Cairo|Le Caire
+Addis Ababa|Addis Ababa|Addis-Abeba
+Akra|Accra|Accra
+Konakri|Conakry|Conakry
+Trablus|Tripoli|Tripoli
+Nuakşot|Nouakchott|Nouakchott
+Mogadişu|Mogadishu|Mogadiscio
+Pretorya (yürütme)|Pretoria (executive)|Pretoria (exécutif)
+Cuba|Juba|Djouba
+Hartum|Khartoum|Khartoum
+Lome|Lomé|Lomé
+Tunus|Tunis|Tunis
+San Jose|San José|San José
+Havana|Havana|La Havane
+Santo Domingo|Santo Domingo|Saint-Domingue
+Guatemala|Guatemala City|Guatemala
+Meksiko|Mexico City|Mexico
+Panama|Panama City|Panama
+Port of Spain|Port of Spain|Port-d'Espagne
+Brasilia|Brasília|Brasilia
+Bogota|Bogotá|Bogota
+Asuncion|Asunción|Asuncion
+Karakas|Caracas|Caracas
+Güney Tarava|South Tarawa|Tarawa-Sud
+Yaren (fiili)|Yaren (de facto)|Yaren (de facto)

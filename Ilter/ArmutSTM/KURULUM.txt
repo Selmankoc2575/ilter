@@ -1,0 +1,13 @@
+HW-290, GPS ve PUSULA
+Yükleme için BASLA.txt dosyasına bak.
+
+Sensör uygulaması
+Test, Eğim, Pusula ve Hava sekmeleri HW-290'ı kullanır. Pusula sekmesi ham sensör eksenlerini gösterir. Hava sekmesinde çip sıcaklığı, basınç ve tahmini yükseklik vardır. 0 metre o anki basıncı referans alır. Eğim ve Hava ayarları RAM'de tutulur.
+GPS uygulaması
+Durum, Harita ve Uydu sekmeleri. Ayrıntılı harita için GPSM.BIN dosyasını microSD köküne kopyala.
+Pusula ayarı
+Ayarlar > Pusula ayarı. Eve Dön uygulamasındaki ok bunu kullanır. HW-290 ekranla aynı düzlemde, kutuya sabit olmalı. Hoparlör, mıknatıs ve demirden uzak tut.
+1. Başla'ya bas. Ekran yukarı bakarken cihazı yatay tutup en az 5 saniyede bir tam tur çevir, Tamam'a bas.
+2. Ekranın üst kenarını kuzeye çevir, Tamam'a bas. Kuzeyi harita ya da telefon pusulasıyla bul.
+3. Sağa 90 derece çevir, ekranın üstü doğuya baksın, Tamam'a bas. Ayar kaydedilir.
+Sensörün yeri değişince ya da yön sapınca yeniden yap.

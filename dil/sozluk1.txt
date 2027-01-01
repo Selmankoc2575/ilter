@@ -1,0 +1,418 @@
+# en|fr|ru|zh|hi
+go|aller|идти|去|जाना
+come|venir|приходить|来|आना
+do|faire|делать|做|करना
+make|faire|делать|做|बनाना
+take|prendre|брать|拿|लेना
+get|obtenir|получать|得到|पाना
+give|donner|давать|给|देना
+see|voir|видеть|看见|देखना
+look|regarder|смотреть|看|देखना
+watch|regarder|смотреть|观看|देखना
+know|savoir|знать|知道|जानना
+think|penser|думать|想|सोचना
+want|vouloir|хотеть|想要|चाहना
+would like|voudrais|хотел бы|想要|चाहता हूँ
+need|avoir besoin|нуждаться|需要|ज़रूरत
+love|aimer|любить|爱|प्यार करना
+like|aimer|нравиться|喜欢|पसंद करना
+hate|détester|ненавидеть|讨厌|नफ़रत करना
+eat|manger|есть|吃|खाना
+drink|boire|пить|喝|पीना
+sleep|dormir|спать|睡觉|सोना
+wake up|se réveiller|просыпаться|醒来|जागना
+get up|se lever|вставать|起床|उठना
+sit|s'asseoir|сидеть|坐|बैठना
+sit down|s'asseoir|садиться|坐下|बैठना
+stand up|se lever|встать|站起来|खड़ा होना
+walk|marcher|идти пешком|走路|चलना
+run|courir|бежать|跑|दौड़ना
+drive|conduire|водить|开车|गाड़ी चलाना
+ride|monter|ехать верхом|骑|सवारी करना
+fly|voler|летать|飞|उड़ना
+swim|nager|плавать|游泳|तैरना
+play|jouer|играть|玩|खेलना
+work|travailler|работать|工作|काम करना
+study|étudier|учиться|学习|पढ़ाई करना
+learn|apprendre|учить|学|सीखना
+teach|enseigner|преподавать|教|सिखाना
+read|lire|читать|读|पढ़ना
+write|écrire|писать|写|लिखना
+speak|parler|говорить|说|बोलना
+talk|parler|разговаривать|谈话|बात करना
+say|dire|сказать|说|कहना
+tell|raconter|рассказать|告诉|बताना
+ask|demander|спрашивать|问|पूछना
+answer|réponse|ответ|回答|उत्तर
+listen|écouter|слушать|听|सुनना
+listen to|écouter|слушать|听|सुनना
+hear|entendre|слышать|听见|सुनना
+understand|comprendre|понимать|明白|समझना
+explain|expliquer|объяснять|解释|समझाना
+help|aide|помощь|帮助|मदद
+open|ouvrir|открывать|打开|खोलना
+close|fermer|закрывать|关闭|बंद करना
+turn on|allumer|включать|打开|चालू करना
+turn off|éteindre|выключать|关掉|बंद करना
+start|commencer|начинать|开始|शुरू करना
+begin|commencer|начинать|开始|शुरू करना
+stop|arrêter|остановить|停止|रुकना
+finish|finir|закончить|完成|समाप्त करना
+continue|continuer|продолжать|继续|जारी रखना
+wait|attendre|ждать|等|इंतज़ार करना
+buy|acheter|покупать|买|खरीदना
+sell|vendre|продавать|卖|बेचना
+pay|payer|платить|付钱|भुगतान करना
+cost|coûter|стоить|花费|लागत
+find|trouver|найти|找到|पाना
+look for|chercher|искать|寻找|ढूँढना
+search|chercher|искать|搜索|खोजना
+lose|perdre|терять|丢失|खोना
+win|gagner|выигрывать|赢|जीतना
+call|appeler|звонить|打电话|फ़ोन करना
+send|envoyer|отправлять|发送|भेजना
+bring|apporter|приносить|带来|लाना
+carry|porter|нести|搬运|ले जाना
+put|mettre|класть|放|रखना
+use|utiliser|использовать|使用|इस्तेमाल करना
+try|essayer|пробовать|尝试|कोशिश करना
+live|vivre|жить|生活|रहना
+die|mourir|умирать|死|मरना
+born|né|родиться|出生|जन्म लेना
+kill|tuer|убивать|杀死|मारना
+feel|sentir|чувствовать|感觉|महसूस करना
+remember|se souvenir|помнить|记得|याद रखना
+forget|oublier|забывать|忘记|भूलना
+believe|croire|верить|相信|विश्वास करना
+hope|espoir|надежда|希望|आशा
+become|devenir|становиться|成为|बनना
+leave|partir|уходить|离开|छोड़ना
+arrive|arriver|прибывать|到达|पहुँचना
+return|revenir|возвращаться|返回|लौटना
+enter|entrer|входить|进入|प्रवेश करना
+go out|sortir|выходить|出去|बाहर जाना
+go up|monter|подниматься|上去|ऊपर जाना
+go down|descendre|спускаться|下去|नीचे जाना
+get off|descendre|выходить|下车|उतरना
+meet|rencontrer|встречать|见面|मिलना
+visit|visiter|посещать|参观|घूमने जाना
+show|montrer|показывать|展示|दिखाना
+cook|cuisinier|повар|厨师|रसोइया
+wash|laver|мыть|洗|धोना
+clean|propre|чистый|干净|साफ़
+wear|porter|носить|穿|पहनना
+cut|couper|резать|切|काटना
+break|casser|ломать|打破|तोड़ना
+fix|réparer|чинить|修理|ठीक करना
+repair|réparer|ремонтировать|修理|मरम्मत करना
+build|construire|строить|建造|बनाना
+draw|dessiner|рисовать|画|चित्र बनाना
+paint|peindre|красить|涂|रंगना
+sing|chanter|петь|唱歌|गाना
+dance|danser|танцевать|跳舞|नाचना
+laugh|rire|смеяться|笑|हँसना
+smile|sourire|улыбаться|微笑|मुस्कुराना
+cry|pleurer|плакать|哭|रोना
+shout|crier|кричать|喊|चिल्लाना
+fall|tomber|падать|掉下|गिरना
+jump|sauter|прыгать|跳|कूदना
+throw|jeter|бросать|扔|फेंकना
+catch|attraper|ловить|抓住|पकड़ना
+hold|tenir|держать|拿着|पकड़ना
+pull|tirer|тянуть|拉|खींचना
+push|pousser|толкать|推|धक्का देना
+touch|toucher|трогать|触摸|छूना
+hit|frapper|ударить|打|मारना
+fight|se battre|драться|打架|लड़ना
+choose|choisir|выбирать|选择|चुनना
+change|changer|менять|改变|बदलना
+grow|grandir|расти|成长|बढ़ना
+count|compter|считать|数|गिनना
+measure|mesurer|измерять|测量|नापना
+calculate|calculer|вычислять|计算|गणना करना
+print|imprimer|печатать|打印|छापना
+charge|charger|заряжать|充电|चार्ज करना
+connect|connecter|подключать|连接|जोड़ना
+download|télécharger|скачивать|下载|डाउनलोड करना
+upload|envoyer en ligne|загружать|上传|अपलोड करना
+delete|supprimer|удалять|删除|मिटाना
+save|enregistrer|сохранять|保存|सहेजना
+copy|copier|копировать|复制|नकल करना
+press|appuyer|нажимать|按|दबाना
+solder|souder|паять|焊接|टाँका लगाना
+travel|voyager|путешествовать|旅行|यात्रा करना
+rest|se reposer|отдыхать|休息|आराम करना
+marry|épouser|жениться|结婚|शादी करना
+thank|remercier|благодарить|感谢|धन्यवाद देना
+apologize|s'excuser|извиняться|道歉|माफ़ी माँगना
+worry|s'inquiéter|беспокоиться|担心|चिंता करना
+hurry|se dépêcher|спешить|赶快|जल्दी करना
+follow|suivre|следовать|跟随|पीछा करना
+join|rejoindre|присоединяться|加入|शामिल होना
+share|partager|делиться|分享|बाँटना
+borrow|emprunter|занимать|借入|उधार लेना
+lend|prêter|одалживать|借出|उधार देना
+hide|cacher|прятать|隐藏|छिपाना
+steal|voler|красть|偷|चुराना
+burn|brûler|гореть|燃烧|जलना
+smoke|fumer|курить|抽烟|धूम्रपान करना
+pray|prier|молиться|祈祷|प्रार्थना करना
+dream|rêve|мечта|梦|सपना
+taste|goûter|пробовать|品尝|चखना
+smell|sentir|нюхать|闻|सूँघना
+miss|manquer|скучать|想念|याद करना
+agree|être d'accord|соглашаться|同意|सहमत होना
+accept|accepter|принимать|接受|स्वीकार करना
+refuse|refuser|отказываться|拒绝|मना करना
+promise|promettre|обещать|承诺|वादा करना
+decide|décider|решать|决定|फ़ैसला करना
+order|commander|заказывать|订购|ऑर्डर करना
+reserve|réserver|бронировать|预订|आरक्षित करना
+rent|louer|арендовать|租|किराये पर लेना
+check|vérifier|проверять|检查|जाँचना
+test|tester|тестировать|测试|परीक्षण करना
+be|être|быть|是|होना
+happen|arriver|случаться|发生|होना
+stay|rester|оставаться|停留|ठहरना
+live in|habiter à|жить в|住在|में रहना
+rain|pluie|дождь|雨|बारिश
+snow|neige|снег|雪|बर्फ़
+let|laisser|позволять|让|देना
+keep|garder|хранить|保留|रखना
+move|bouger|двигаться|移动|हिलना
+turn|tourner|поворачивать|转|मुड़ना
+pass|passer|проходить|通过|गुज़रना
+cross|traverser|пересекать|穿过|पार करना
+lie|mentir|лгать|说谎|झूठ बोलना
+kiss|embrasser|целовать|亲吻|चूमना
+hug|serrer dans les bras|обнимать|拥抱|गले लगाना
+translate|traduire|переводить|翻译|अनुवाद करना
+program|programme|программа|程序|प्रोग्राम
+fill|remplir|наполнять|填满|भरना
+plant|planter|сажать|种植|पौधा लगाना
+spend|dépenser|тратить|花费|खर्च करना
+shave|se raser|бриться|刮胡子|दाढ़ी बनाना
+person|personne|человек|人|व्यक्ति
+people|gens|люди|人们|लोग
+human|humain|человек|人类|मानव
+man|homme|мужчина|男人|आदमी
+woman|femme|женщина|女人|औरत
+child|enfant|ребёнок|孩子|बच्चा
+baby|bébé|малыш|婴儿|शिशु
+boy|garçon|мальчик|男孩|लड़का
+girl|fille|девочка|女孩|लड़की
+friend|ami|друг|朋友|दोस्त
+family|famille|семья|家庭|परिवार
+mother|mère|мать|母亲|माँ
+mom|maman|мама|妈妈|मम्मी
+father|père|отец|父亲|पिता
+dad|papa|папа|爸爸|पापा
+brother|frère|брат|兄弟|भाई
+sister|sœur|сестра|姐妹|बहन
+sibling|frère ou sœur|брат или сестра|兄弟姐妹|भाई-बहन
+son|fils|сын|儿子|बेटा
+daughter|fille|дочь|女儿|बेटी
+husband|mari|муж|丈夫|पति
+wife|femme|жена|妻子|पत्नी
+grandfather|grand-père|дедушка|爷爷|दादा
+grandmother|grand-mère|бабушка|奶奶|दादी
+uncle|oncle|дядя|叔叔|चाचा
+aunt|tante|тётя|阿姨|चाची
+cousin|cousin|двоюродный брат|表兄弟|चचेरा भाई
+neighbor|voisin|сосед|邻居|पड़ोसी
+guest|invité|гость|客人|मेहमान
+name|nom|имя|名字|नाम
+surname|nom de famille|фамилия|姓|उपनाम
+age|âge|возраст|年龄|उम्र
+life|vie|жизнь|生命|जीवन
+death|mort|смерть|死亡|मृत्यु
+world|monde|мир|世界|दुनिया
+country|pays|страна|国家|देश
+city|ville|город|城市|शहर
+village|village|деревня|村庄|गाँव
+street|rue|улица|街道|गली
+road|route|дорога|路|सड़क
+way|chemin|путь|路|रास्ता
+place|endroit|место|地方|जगह
+address|adresse|адрес|地址|पता
+house|maison|дом|房子|घर
+home|maison|дом|家|घर
+apartment|appartement|квартира|公寓|फ़्लैट
+building|bâtiment|здание|建筑|इमारत
+room|chambre|комната|房间|कमरा
+kitchen|cuisine|кухня|厨房|रसोई
+bathroom|salle de bain|ванная|浴室|स्नानघर
+toilet|toilettes|туалет|厕所|शौचालय
+bedroom|chambre à coucher|спальня|卧室|शयनकक्ष
+garden|jardin|сад|花园|बगीचा
+door|porte|дверь|门|दरवाज़ा
+window|fenêtre|окно|窗户|खिड़की
+wall|mur|стена|墙|दीवार
+floor|sol|пол|地板|फ़र्श
+roof|toit|крыша|屋顶|छत
+stairs|escalier|лестница|楼梯|सीढ़ी
+elevator|ascenseur|лифт|电梯|लिफ़्ट
+key|clé|ключ|钥匙|चाबी
+lock|serrure|замок|锁|ताला
+table|table|стол|桌子|मेज़
+chair|chaise|стул|椅子|कुर्सी
+bed|lit|кровать|床|बिस्तर
+pillow|oreiller|подушка|枕头|तकिया
+blanket|couverture|одеяло|毯子|कंबल
+lamp|lampe|лампа|灯|दीपक
+mirror|miroir|зеркало|镜子|आईना
+carpet|tapis|ковёр|地毯|कालीन
+fridge|réfrigérateur|холодильник|冰箱|फ़्रिज
+oven|four|духовка|烤箱|ओवन
+washing machine|lave-linge|стиральная машина|洗衣机|वॉशिंग मशीन
+television|télévision|телевизор|电视|टेलीविज़न
+tv|télé|телевизор|电视|टीवी
+glass|verre|стакан|玻璃杯|गिलास
+cup|tasse|чашка|杯子|प्याला
+plate|assiette|тарелка|盘子|प्लेट
+fork|fourchette|вилка|叉子|काँटा
+knife|couteau|нож|刀|चाकू
+spoon|cuillère|ложка|勺子|चम्मच
+bottle|bouteille|бутылка|瓶子|बोतल
+bag|sac|сумка|包|थैला
+box|boîte|коробка|盒子|डिब्बा
+school|école|школа|学校|स्कूल
+university|université|университет|大学|विश्वविद्यालय
+class|classe|класс|班级|कक्षा
+lesson|leçon|урок|课|पाठ
+teacher|professeur|учитель|老师|शिक्षक
+student|étudiant|студент|学生|छात्र
+book|livre|книга|书|किताब
+notebook|cahier|тетрадь|笔记本|कॉपी
+pen|stylo|ручка|钢笔|कलम
+pencil|crayon|карандаш|铅笔|पेंसिल
+paper|papier|бумага|纸|काग़ज़
+exam|examen|экзамен|考试|परीक्षा
+homework|devoirs|домашнее задание|作业|गृहकार्य
+question|question|вопрос|问题|सवाल
+word|mot|слово|词|शब्द
+sentence|phrase|предложение|句子|वाक्य
+language|langue|язык|语言|भाषा
+english|anglais|английский|英语|अंग्रेज़ी
+turkish|turc|турецкий|土耳其语|तुर्की भाषा
+german|allemand|немецкий|德语|जर्मन
+french|français|французский|法语|फ़्रेंच
+arabic|arabe|арабский|阿拉伯语|अरबी
+russian|russe|русский|俄语|रूसी
+chinese|chinois|китайский|中文|चीनी भाषा
+hindi|hindi|хинди|印地语|हिन्दी
+history|histoire|история|历史|इतिहास
+science|science|наука|科学|विज्ञान
+mathematics|mathématiques|математика|数学|गणित
+math|maths|математика|数学|गणित
+physics|physique|физика|物理|भौतिकी
+chemistry|chimie|химия|化学|रसायन विज्ञान
+biology|biologie|биология|生物|जीव विज्ञान
+geography|géographie|география|地理|भूगोल
+number|numéro|номер|号码|नंबर
+job|emploi|работа|工作|नौकरी
+worker|ouvrier|рабочий|工人|मज़दूर
+boss|patron|начальник|老板|मालिक
+company|entreprise|компания|公司|कंपनी
+office|bureau|офис|办公室|दफ़्तर
+factory|usine|завод|工厂|कारखाना
+money|argent|деньги|钱|पैसा
+price|prix|цена|价格|कीमत
+bill|addition|счёт|账单|बिल
+receipt|reçu|чек|收据|रसीद
+bank|banque|банк|银行|बैंक
+card|carte|карта|卡|कार्ड
+credit card|carte de crédit|кредитная карта|信用卡|क्रेडिट कार्ड
+shop|magasin|магазин|商店|दुकान
+store|magasin|магазин|商店|दुकान
+market|marché|рынок|市场|बाज़ार
+bazaar|bazar|базар|集市|बाज़ार
+customer|client|клиент|顾客|ग्राहक
+discount|réduction|скидка|折扣|छूट
+doctor|médecin|врач|医生|डॉक्टर
+nurse|infirmière|медсестра|护士|नर्स
+hospital|hôpital|больница|医院|अस्पताल
+pharmacy|pharmacie|аптека|药店|दवा की दुकान
+medicine|médicament|лекарство|药|दवा
+patient|patient|пациент|病人|मरीज़
+disease|maladie|болезнь|疾病|बीमारी
+pain|douleur|боль|疼痛|दर्द
+fever|fièvre|температура|发烧|बुख़ार
+blood|sang|кровь|血|ख़ून
+accident|accident|авария|事故|दुर्घटना
+ambulance|ambulance|скорая помощь|救护车|एम्बुलेंस
+police|police|полиция|警察|पुलिस
+soldier|soldat|солдат|士兵|सैनिक
+firefighter|pompier|пожарный|消防员|दमकलकर्मी
+lawyer|avocat|адвокат|律师|वकील
+engineer|ingénieur|инженер|工程师|इंजीनियर
+driver|chauffeur|водитель|司机|ड्राइवर
+waiter|serveur|официант|服务员|वेटर
+farmer|agriculteur|фермер|农民|किसान
+head|tête|голова|头|सिर
+face|visage|лицо|脸|चेहरा
+eye|œil|глаз|眼睛|आँख
+ear|oreille|ухо|耳朵|कान
+nose|nez|нос|鼻子|नाक
+mouth|bouche|рот|嘴|मुँह
+tooth|dent|зуб|牙齿|दाँत
+tongue|langue|язык|舌头|जीभ
+hair|cheveux|волосы|头发|बाल
+neck|cou|шея|脖子|गर्दन
+arm|bras|рука|胳膊|बाँह
+hand|main|рука|手|हाथ
+finger|doigt|палец|手指|उँगली
+leg|jambe|нога|腿|टाँग
+foot|pied|ступня|脚|पैर
+back|dos|спина|背|पीठ
+stomach|estomac|желудок|胃|पेट
+heart|cœur|сердце|心|दिल
+brain|cerveau|мозг|大脑|दिमाग़
+body|corps|тело|身体|शरीर
+skin|peau|кожа|皮肤|त्वचा
+bone|os|кость|骨头|हड्डी
+food|nourriture|еда|食物|खाना
+meal|repas|еда|餐|भोजन
+breakfast|petit-déjeuner|завтрак|早餐|नाश्ता
+lunch|déjeuner|обед|午餐|दोपहर का खाना
+dinner|dîner|ужин|晚餐|रात का खाना
+bread|pain|хлеб|面包|रोटी
+water|eau|вода|水|पानी
+tea|thé|чай|茶|चाय
+coffee|café|кофе|咖啡|कॉफ़ी
+milk|lait|молоко|牛奶|दूध
+juice|jus|сок|果汁|रस
+sugar|sucre|сахар|糖|चीनी
+salt|sel|соль|盐|नमक
+pepper|poivre|перец|胡椒|काली मिर्च
+oil|huile|масло|油|तेल
+butter|beurre|сливочное масло|黄油|मक्खन
+cheese|fromage|сыр|奶酪|पनीर
+egg|œuf|яйцо|鸡蛋|अंडा
+meat|viande|мясо|肉|मांस
+chicken|poulet|курица|鸡肉|मुर्गी
+fish|poisson|рыба|鱼|मछली
+rice|riz|рис|米饭|चावल
+pasta|pâtes|макароны|意大利面|पास्ता
+soup|soupe|суп|汤|सूप
+salad|salade|салат|沙拉|सलाद
+fruit|fruit|фрукт|水果|फल
+vegetable|légume|овощ|蔬菜|सब्ज़ी
+apple|pomme|яблоко|苹果|सेब
+pear|poire|груша|梨|नाशपाती
+orange|orange|апельсин|橙子|संतरा
+lemon|citron|лимон|柠檬|नींबू
+banana|banane|банан|香蕉|केला
+grape|raisin|виноград|葡萄|अंगूर
+strawberry|fraise|клубника|草莓|स्ट्रॉबेरी
+watermelon|pastèque|арбуз|西瓜|तरबूज़
+tomato|tomate|помидор|西红柿|टमाटर
+potato|pomme de terre|картофель|土豆|आलू
+onion|oignon|лук|洋葱|प्याज़
+garlic|ail|чеснок|大蒜|लहसुन
+carrot|carotte|морковь|胡萝卜|गाजर
+cucumber|concombre|огурец|黄瓜|खीरा
+chocolate|chocolat|шоколад|巧克力|चॉकलेट
+cake|gâteau|торт|蛋糕|केक
+ice cream|glace|мороженое|冰淇淋|आइसक्रीम
+honey|miel|мёд|蜂蜜|शहद

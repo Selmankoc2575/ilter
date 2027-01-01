@@ -1,0 +1,49 @@
+# İngilizce başlangıç, * yerine kalanı gelir: en|fr|ru|zh|hi
+where is the *|où est : * ?|где *?|*在哪里？|* कहाँ है?
+where is *|où est * ?|где *?|*在哪里？|* कहाँ है?
+i want to *|je veux *|я хочу *|我想*|मैं * चाहता हूँ
+i need to *|je dois *|мне нужно *|我需要*|मुझे * है
+i can *|je peux *|я могу *|我能*|मैं * सकता हूँ
+i would like *|je voudrais : *|я бы хотел: *|我想要*|मुझे * चाहिए
+i want *|je veux : *|я хочу: *|我想要*|मुझे * चाहिए
+i need *|il me faut : *|мне нужно: *|我需要*|मुझे * चाहिए
+i have *|j'ai : *|у меня есть *|我有*|मेरे पास * है
+i do not have *|je n'ai pas : *|у меня нет: *|我没有*|मेरे पास * नहीं है
+i like *|j'aime : *|мне нравится *|我喜欢*|मुझे * पसंद है
+do you have *|avez-vous : * ?|у вас есть *?|你有*吗？|क्या आपके पास * है?
+is there *|y a-t-il : * ?|здесь есть *?|有*吗？|क्या यहाँ * है?
+there is no *|il n'y a pas : *|нет: *|没有*|* नहीं है
+there is *|il y a : *|есть *|有*|* है
+how much is the *|combien coûte : * ?|сколько стоит *?|*多少钱？|* कितने का है?
+what is *|qu'est-ce que : * ?|что такое *?|*是什么？|* क्या है?
+who is *|qui est * ?|кто *?|*是谁？|* कौन है?
+this is my *|voici : *|это *|这是我的*|यह मेरा * है
+this is *|c'est *|это *|这是*|यह * है
+it is *|c'est *|это *|这是*|यह * है
+my name is *|je m'appelle *|меня зовут *|我叫*|मेरा नाम * है
+where can i find *|où puis-je trouver : * ?|где можно найти *?|哪里能找到*？|* कहाँ मिलेगा?
+can you help me *|pouvez-vous m'aider : * ?|вы можете помочь мне: *?|你能帮我*吗？|क्या आप मदद कर सकते हैं: *?
+do you want *|voulez-vous : * ?|вы хотите: *?|你想要*吗？|क्या आपको * चाहिए?
+do you want to *|voulez-vous * ?|вы хотите *?|你想*吗？|क्या आप * चाहते हैं?
+do you like *|aimez-vous : * ?|вам нравится *?|你喜欢*吗？|क्या आपको * पसंद है?
+can i *|puis-je * ?|можно мне *?|我可以*吗？|क्या मैं * सकता हूँ?
+can you *|pouvez-vous * ?|вы можете *?|你能*吗？|क्या आप * सकते हैं?
+i can not *|je ne peux pas *|я не могу *|我不能*|मैं * नहीं सकता
+i do not want *|je ne veux pas : *|я не хочу: *|我不想要*|मुझे * नहीं चाहिए
+i do not want to *|je ne veux pas *|я не хочу *|我不想*|मैं * नहीं चाहता
+i do not like *|je n'aime pas : *|мне не нравится *|我不喜欢*|मुझे * पसंद नहीं है
+i am not *|je ne suis pas *|я не *|我不是*|मैं * नहीं हूँ
+i am *|je suis *|я *|我是*|मैं * हूँ
+we want to *|nous voulons *|мы хотим *|我们想*|हम * चाहते हैं
+we have *|nous avons : *|у нас есть *|我们有*|हमारे पास * है
+i must *|je dois *|я должен *|我必须*|मुझे * चाहिए
+let us *|on va *|давайте *|我们*吧|चलो *
+that is *|c'est *|то *|那是*|वह * है
+is this *|est-ce * ?|это *?|这是*吗？|क्या यह * है?
+thank you for *|merci pour : *|спасибо за *|谢谢你的*|* के लिए धन्यवाद
+i will *|je vais *|я буду *|我会*|मैं * वाला हूँ
+we will *|nous allons *|мы будем *|我们会*|हम * वाले हैं
+you will *|vous allez *|вы будете *|你会*|आप * वाले हैं
+he will *|il va *|он будет *|他会*|वह * वाला है
+she will *|elle va *|она будет *|她会*|वह * वाली है
+they will *|ils vont *|они будут *|他们会*|वे * वाले हैं

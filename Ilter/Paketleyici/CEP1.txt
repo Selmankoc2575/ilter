@@ -1,0 +1,14 @@
+CEP1 biçimi
+OrnekZIP dosyalarından birini açıp cep.json dosyasını UTF-8 olarak düzenle. Zip içinde tek bir cep.json bulunmalı. Python 3 ile paket.py cep.json komutu da çalışır.
+id = 1-8 karakter, ilk karakter A-Z, diğerleri A-Z, sayı veya alt çizgi.
+title = en fazla 20 karakter. screens = 1-15 ekranlık dizi.
+start = açılış komut dizisi. Her ekran label, value, hint metinleri, buttons ve isteğe bağlı tick alanlarından oluşur. tick açık ekranda saniyede bir çalışır. Metin başına 31 karakter, görünür alan 28. Türkçe Windows-1254 karakterleri kullanılır.
+buttons = 1-4 adet [etiket, komut dizisi] ikilisi. Etiket en fazla 22 karakter.
+Metin içindeki $0 ... $7 karşılık gelen sayısal değişkeni gösterir. 8 değişken başlangıçta sıfırdır. Değerler -999999 ile 999999 arasında sınırlanır. Ekran ve değişken numaraları sıfırdan başlar.
+Her eylem en fazla 8 komut alır. Ekran değişince o eylemin kalan komutları atlanır.
+["set",r,n] r değişkenini n yap. add, mul, div ile sabit sayı ekle, çarp, tam böl.
+["rand",r,n] 1 ile n arasında rastgele sayı üret. Güvenlik amaçlı kullanılmaz.
+["copy",r,s] s değişkenini r'ye aktar. plus, times, over ile s'nin değerini ekle, çarp, tam böl.
+["goto",i] i ekranına git. ["ifzero",r,i] sıfır ise, ["ifneg",r,i] negatif ise git.
+["exit"] listeye dön. Donanıma veya dosyalara komutlardan erişim yok.
+İkili biçim little-endian. 512 bayt başlık ve ekran başına 512 bayt. CRC32 bozulma kontrolüdür, imza değildir. Alan yerleşimi paket.py içinde.

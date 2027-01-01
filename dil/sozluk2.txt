@@ -1,0 +1,566 @@
+# en|fr|ru|zh|hi
+car|voiture|машина|汽车|कार
+bus|bus|автобус|公共汽车|बस
+train|train|поезд|火车|ट्रेन
+plane|avion|самолёт|飞机|हवाई जहाज़
+airplane|avion|самолёт|飞机|हवाई जहाज़
+ship|navire|корабль|船|जहाज़
+boat|bateau|лодка|小船|नाव
+bicycle|vélo|велосипед|自行车|साइकिल
+bike|vélo|велосипед|自行车|साइकिल
+motorcycle|moto|мотоцикл|摩托车|मोटरसाइकिल
+truck|camion|грузовик|卡车|ट्रक
+tractor|tracteur|трактор|拖拉机|ट्रैक्टर
+taxi|taxi|такси|出租车|टैक्सी
+subway|métro|метро|地铁|मेट्रो
+station|gare|станция|车站|स्टेशन
+train station|gare|вокзал|火车站|रेलवे स्टेशन
+bus stop|arrêt de bus|автобусная остановка|公交车站|बस स्टॉप
+airport|aéroport|аэропорт|机场|हवाई अड्डा
+ticket|billet|билет|票|टिकट
+passport|passeport|паспорт|护照|पासपोर्ट
+luggage|bagages|багаж|行李|सामान
+hotel|hôtel|отель|酒店|होटल
+restaurant|restaurant|ресторан|餐厅|रेस्तराँ
+cafe|café|кафе|咖啡馆|कैफ़े
+museum|musée|музей|博物馆|संग्रहालय
+cinema|cinéma|кинотеатр|电影院|सिनेमा
+theater|théâtre|театр|剧院|रंगमंच
+park|parc|парк|公园|पार्क
+bridge|pont|мост|桥|पुल
+map|carte|карта|地图|नक्शा
+trip|excursion|поездка|旅行|सैर
+journey|voyage|путешествие|旅程|यात्रा
+holiday|vacances|отпуск|假期|छुट्टी
+gasoline|essence|бензин|汽油|पेट्रोल
+gas station|station-service|заправка|加油站|पेट्रोल पंप
+wheel|roue|колесо|轮子|पहिया
+tire|pneu|шина|轮胎|टायर
+engine|moteur|двигатель|发动机|इंजन
+brake|frein|тормоз|刹车|ब्रेक
+speed|vitesse|скорость|速度|गति
+traffic|circulation|движение|交通|यातायात
+traffic light|feu tricolore|светофор|红绿灯|ट्रैफ़िक लाइट
+mosque|mosquée|мечеть|清真寺|मस्जिद
+church|église|церковь|教堂|गिरजाघर
+god|dieu|бог|神|भगवान
+prayer|prière|молитва|祈祷|प्रार्थना
+sun|soleil|солнце|太阳|सूरज
+moon|lune|луна|月亮|चाँद
+star|étoile|звезда|星星|तारा
+sky|ciel|небо|天空|आसमान
+cloud|nuage|облако|云|बादल
+wind|vent|ветер|风|हवा
+storm|tempête|буря|暴风雨|तूफ़ान
+weather|temps|погода|天气|मौसम
+air|air|воздух|空气|हवा
+fire|feu|огонь|火|आग
+ice|glace|лёд|冰|बर्फ़
+earthquake|tremblement de terre|землетрясение|地震|भूकंप
+flood|inondation|наводнение|洪水|बाढ़
+sea|mer|море|海|समुद्र
+lake|lac|озеро|湖|झील
+river|rivière|река|河|नदी
+mountain|montagne|гора|山|पहाड़
+forest|forêt|лес|森林|जंगल
+tree|arbre|дерево|树|पेड़
+flower|fleur|цветок|花|फूल
+leaf|feuille|лист|叶子|पत्ता
+grass|herbe|трава|草|घास
+stone|pierre|камень|石头|पत्थर
+soil|terre|почва|土壤|मिट्टी
+island|île|остров|岛|द्वीप
+beach|plage|пляж|海滩|समुद्र तट
+animal|animal|животное|动物|जानवर
+cat|chat|кошка|猫|बिल्ली
+dog|chien|собака|狗|कुत्ता
+bird|oiseau|птица|鸟|चिड़िया
+horse|cheval|лошадь|马|घोड़ा
+cow|vache|корова|牛|गाय
+sheep|mouton|овца|羊|भेड़
+goat|chèvre|коза|山羊|बकरी
+lion|lion|лев|狮子|शेर
+bear|ours|медведь|熊|भालू
+wolf|loup|волк|狼|भेड़िया
+fox|renard|лиса|狐狸|लोमड़ी
+rabbit|lapin|кролик|兔子|ख़रगोश
+mouse|souris|мышь|老鼠|चूहा
+snake|serpent|змея|蛇|साँप
+insect|insecte|насекомое|昆虫|कीड़ा
+bee|abeille|пчела|蜜蜂|मधुमक्खी
+time|temps|время|时间|समय
+hour|heure|час|小时|घंटा
+clock|horloge|часы|钟|घड़ी
+minute|minute|минута|分钟|मिनट
+second|seconde|секунда|秒|सेकंड
+day|jour|день|天|दिन
+week|semaine|неделя|星期|हफ़्ता
+month|mois|месяц|月|महीना
+year|année|год|年|साल
+morning|matin|утро|早上|सुबह
+noon|midi|полдень|中午|दोपहर
+evening|soir|вечер|晚上|शाम
+night|nuit|ночь|夜晚|रात
+birthday|anniversaire|день рождения|生日|जन्मदिन
+spring|printemps|весна|春天|वसंत
+summer|été|лето|夏天|गर्मी
+autumn|automne|осень|秋天|पतझड़
+winter|hiver|зима|冬天|सर्दी
+monday|lundi|понедельник|星期一|सोमवार
+tuesday|mardi|вторник|星期二|मंगलवार
+wednesday|mercredi|среда|星期三|बुधवार
+thursday|jeudi|четверг|星期四|गुरुवार
+friday|vendredi|пятница|星期五|शुक्रवार
+saturday|samedi|суббота|星期六|शनिवार
+sunday|dimanche|воскресенье|星期日|रविवार
+january|janvier|январь|一月|जनवरी
+february|février|февраль|二月|फ़रवरी
+march|mars|март|三月|मार्च
+april|avril|апрель|四月|अप्रैल
+may|mai|май|五月|मई
+june|juin|июнь|六月|जून
+july|juillet|июль|七月|जुलाई
+august|août|август|八月|अगस्त
+september|septembre|сентябрь|九月|सितंबर
+october|octobre|октябрь|十月|अक्टूबर
+november|novembre|ноябрь|十一月|नवंबर
+december|décembre|декабрь|十二月|दिसंबर
+clothes|vêtements|одежда|衣服|कपड़े
+shirt|chemise|рубашка|衬衫|कमीज़
+t-shirt|tee-shirt|футболка|T恤|टी-शर्ट
+trousers|pantalon|брюки|裤子|पतलून
+pants|pantalon|брюки|裤子|पतलून
+dress|robe|платье|连衣裙|पोशाक
+skirt|jupe|юбка|裙子|स्कर्ट
+jacket|veste|куртка|夹克|जैकेट
+coat|manteau|пальто|外套|कोट
+shoe|chaussure|туфля|鞋|जूता
+sock|chaussette|носок|袜子|मोज़ा
+hat|chapeau|шляпа|帽子|टोपी
+glasses|lunettes|очки|眼镜|चश्मा
+belt|ceinture|ремень|腰带|बेल्ट
+ring|bague|кольцо|戒指|अँगूठी
+color|couleur|цвет|颜色|रंग
+phone|téléphone|телефон|手机|फ़ोन
+telephone|téléphone|телефон|电话|टेलीफ़ोन
+computer|ordinateur|компьютер|电脑|कंप्यूटर
+screen|écran|экран|屏幕|स्क्रीन
+keyboard|clavier|клавиатура|键盘|कीबोर्ड
+internet|internet|интернет|互联网|इंटरनेट
+message|message|сообщение|消息|संदेश
+letter|lettre|письмо|信|चिट्ठी
+email|e-mail|электронная почта|电子邮件|ईमेल
+photo|photo|фото|照片|फ़ोटो
+picture|image|картина|图片|तस्वीर
+camera|appareil photo|камера|相机|कैमरा
+video|vidéo|видео|视频|वीडियो
+film|film|фильм|电影|फ़िल्म
+movie|film|фильм|电影|फ़िल्म
+music|musique|музыка|音乐|संगीत
+song|chanson|песня|歌曲|गाना
+sound|son|звук|声音|ध्वनि
+voice|voix|голос|声音|आवाज़
+speaker|haut-parleur|динамик|扬声器|स्पीकर
+microphone|microphone|микрофон|麦克风|माइक्रोफ़ोन
+radio|radio|радио|收音机|रेडियो
+game|jeu|игра|游戏|खेल
+toy|jouet|игрушка|玩具|खिलौना
+ball|balle|мяч|球|गेंद
+football|football|футбол|足球|फ़ुटबॉल
+sport|sport|спорт|运动|खेलकूद
+team|équipe|команда|队|टीम
+player|joueur|игрок|球员|खिलाड़ी
+news|nouvelles|новости|新闻|समाचार
+newspaper|journal|газета|报纸|अख़बार
+battery|batterie|батарея|电池|बैटरी
+cable|câble|кабель|电缆|केबल
+wire|fil|провод|电线|तार
+electricity|électricité|электричество|电|बिजली
+voltage|tension|напряжение|电压|वोल्टेज
+current|courant|ток|电流|धारा
+resistor|résistance|резистор|电阻|प्रतिरोधक
+capacitor|condensateur|конденсатор|电容|संधारित्र
+circuit|circuit|схема|电路|परिपथ
+sensor|capteur|датчик|传感器|सेंसर
+code|code|код|代码|कोड
+file|fichier|файл|文件|फ़ाइल
+password|mot de passe|пароль|密码|पासवर्ड
+error|erreur|ошибка|错误|त्रुटि
+device|appareil|устройство|设备|उपकरण
+machine|machine|машина|机器|मशीन
+tool|outil|инструмент|工具|औज़ार
+hammer|marteau|молоток|锤子|हथौड़ा
+screw|vis|винт|螺丝|पेच
+screwdriver|tournevis|отвёртка|螺丝刀|पेचकस
+drill|perceuse|дрель|电钻|ड्रिल
+soldering iron|fer à souder|паяльник|电烙铁|सोल्डरिंग आयरन
+printer|imprimante|принтер|打印机|प्रिंटर
+plastic|plastique|пластик|塑料|प्लास्टिक
+metal|métal|металл|金属|धातु
+iron|fer|железо|铁|लोहा
+gold|or|золото|金|सोना
+silver|argent|серебро|银|चाँदी
+copper|cuivre|медь|铜|ताँबा
+wood|bois|дерево|木头|लकड़ी
+thing|chose|вещь|东西|चीज़
+problem|problème|проблема|问题|समस्या
+idea|idée|идея|主意|विचार
+plan|plan|план|计划|योजना
+reason|raison|причина|原因|कारण
+result|résultat|результат|结果|परिणाम
+example|exemple|пример|例子|उदाहरण
+story|histoire|рассказ|故事|कहानी
+joke|blague|шутка|笑话|मज़ाक
+gift|cadeau|подарок|礼物|उपहार
+party|fête|вечеринка|聚会|दावत
+wedding|mariage|свадьба|婚礼|शादी
+war|guerre|война|战争|युद्ध
+peace|paix|мир|和平|शांति
+happiness|bonheur|счастье|幸福|ख़ुशी
+fear|peur|страх|恐惧|डर
+health|santé|здоровье|健康|स्वास्थ्य
+law|loi|закон|法律|क़ानून
+government|gouvernement|правительство|政府|सरकार
+president|président|президент|总统|राष्ट्रपति
+flag|drapeau|флаг|旗|झंडा
+border|frontière|граница|边界|सीमा
+light|lumière|свет|光|रोशनी
+side|côté|сторона|边|तरफ़
+middle|milieu|середина|中间|बीच
+end|fin|конец|结束|अंत
+beginning|début|начало|开始|शुरुआत
+top|haut|верх|顶部|ऊपर
+bottom|bas|низ|底部|नीचे
+north|nord|север|北|उत्तर
+south|sud|юг|南|दक्षिण
+east|est|восток|东|पूर्व
+west|ouest|запад|西|पश्चिम
+meter|mètre|метр|米|मीटर
+kilometer|kilomètre|километр|公里|किलोमीटर
+kilogram|kilogramme|килограмм|公斤|किलोग्राम
+liter|litre|литр|升|लीटर
+temperature|température|температура|温度|तापमान
+pressure|pression|давление|压力|दबाव
+height|hauteur|высота|高度|ऊँचाई
+distance|distance|расстояние|距离|दूरी
+turkey|Turquie|Турция|土耳其|तुर्की
+istanbul|Istanbul|Стамбул|伊斯坦布尔|इस्तांबुल
+ankara|Ankara|Анкара|安卡拉|अंकारा
+england|Angleterre|Англия|英国|इंग्लैंड
+america|Amérique|Америка|美国|अमेरिका
+germany|Allemagne|Германия|德国|जर्मनी
+france|France|Франция|法国|फ़्रांस
+russia|Russie|Россия|俄罗斯|रूस
+china|Chine|Китай|中国|चीन
+india|Inde|Индия|印度|भारत
+earth|Terre|Земля|地球|पृथ्वी
+space|espace|космос|太空|अंतरिक्ष
+encyclopedia|encyclopédie|энциклопедия|百科全书|विश्वकोश
+library|bibliothèque|библиотека|图书馆|पुस्तकालय
+page|page|страница|页|पन्ना
+dictionary|dictionnaire|словарь|词典|शब्दकोश
+translation|traduction|перевод|翻译|अनुवाद
+artist|artiste|художник|艺术家|कलाकार
+art|art|искусство|艺术|कला
+king|roi|король|国王|राजा
+queen|reine|королева|女王|रानी
+good|bon|хороший|好|अच्छा
+well|bien|хорошо|好|अच्छा
+bad|mauvais|плохой|坏|बुरा
+beautiful|beau|красивый|美丽|सुंदर
+nice|joli|приятный|好看|अच्छा
+ugly|laid|некрасивый|丑|बदसूरत
+big|grand|большой|大|बड़ा
+large|grand|большой|大|बड़ा
+small|petit|маленький|小|छोटा
+little|petit|маленький|小|छोटा
+long|long|длинный|长|लंबा
+short|court|короткий|短|छोटा
+tall|grand|высокий|高|लंबा
+high|haut|высокий|高|ऊँचा
+low|bas|низкий|低|नीचा
+wide|large|широкий|宽|चौड़ा
+narrow|étroit|узкий|窄|संकरा
+thick|épais|толстый|厚|मोटा
+thin|mince|тонкий|薄|पतला
+heavy|lourd|тяжёлый|重|भारी
+hot|chaud|горячий|热|गरम
+warm|tiède|тёплый|温暖|गुनगुना
+cold|froid|холодный|冷|ठंडा
+cool|frais|прохладный|凉爽|ठंडा
+new|nouveau|новый|新|नया
+old|vieux|старый|旧|पुराना
+young|jeune|молодой|年轻|जवान
+fast|rapide|быстрый|快|तेज़
+slow|lent|медленный|慢|धीमा
+easy|facile|лёгкий|容易|आसान
+difficult|difficile|трудный|难|मुश्किल
+hard|dur|твёрдый|硬|कठिन
+soft|doux|мягкий|软|मुलायम
+strong|fort|сильный|强|मज़बूत
+weak|faible|слабый|弱|कमज़ोर
+dirty|sale|грязный|脏|गंदा
+full|plein|полный|满|भरा
+empty|vide|пустой|空|ख़ाली
+closed|fermé|закрытый|关闭的|बंद
+cheap|bon marché|дешёвый|便宜|सस्ता
+expensive|cher|дорогой|贵|महँगा
+free|gratuit|бесплатный|免费|मुफ़्त
+rich|riche|богатый|富有|अमीर
+poor|pauvre|бедный|贫穷|ग़रीब
+happy|heureux|счастливый|高兴|ख़ुश
+sad|triste|грустный|难过|दुखी
+angry|en colère|сердитый|生气|नाराज़
+tired|fatigué|уставший|累|थका हुआ
+hungry|affamé|голодный|饿|भूखा
+thirsty|assoiffé|хочу пить|渴|प्यासा
+sick|malade|больной|生病|बीमार
+ill|malade|больной|生病|बीमार
+healthy|sain|здоровый|健康|स्वस्थ
+afraid|effrayé|испуганный|害怕|डरा हुआ
+bored|ennuyé|скучающий|无聊|ऊबा हुआ
+busy|occupé|занятой|忙|व्यस्त
+ready|prêt|готовый|准备好|तैयार
+late|tard|поздно|晚|देर
+early|tôt|рано|早|जल्दी
+right|droite|право|右边|दायाँ
+true|vrai|верный|真|सच
+correct|correct|правильный|正确|सही
+wrong|faux|неправильный|错误|ग़लत
+important|important|важный|重要|महत्वपूर्ण
+interesting|intéressant|интересный|有趣|दिलचस्प
+boring|ennuyeux|скучный|无聊|उबाऊ
+funny|drôle|смешной|好笑|मज़ेदार
+dangerous|dangereux|опасный|危险|ख़तरनाक
+safe|sûr|безопасный|安全|सुरक्षित
+clever|malin|умный|聪明|चतुर
+smart|intelligent|умный|聪明|होशियार
+stupid|stupide|глупый|愚蠢|मूर्ख
+lazy|paresseux|ленивый|懒|आलसी
+brave|courageux|храбрый|勇敢|बहादुर
+honest|honnête|честный|诚实|ईमानदार
+kind|gentil|добрый|善良|दयालु
+quiet|calme|тихий|安静|शांत
+loud|bruyant|громкий|吵闹|ज़ोरदार
+dark|sombre|тёмный|黑暗|अँधेरा
+bright|brillant|яркий|明亮|चमकीला
+wet|mouillé|мокрый|湿|गीला
+dry|sec|сухой|干|सूखा
+sweet|sucré|сладкий|甜|मीठा
+sour|acide|кислый|酸|खट्टा
+salty|salé|солёный|咸|नमकीन
+bitter|amer|горький|苦|कड़वा
+spicy|épicé|острый|辣|तीखा
+delicious|délicieux|вкусный|好吃|स्वादिष्ट
+fresh|frais|свежий|新鲜|ताज़ा
+famous|célèbre|известный|有名|मशहूर
+different|différent|другой|不同|अलग
+same|même|такой же|一样|वही
+possible|possible|возможный|可能|संभव
+impossible|impossible|невозможный|不可能|असंभव
+necessary|nécessaire|необходимый|必要|ज़रूरी
+broken|cassé|сломанный|坏了|टूटा हुआ
+lost|perdu|потерянный|迷路|खोया हुआ
+married|marié|женатый|已婚|विवाहित
+single|célibataire|холостой|单身|अविवाहित
+alone|seul|один|独自|अकेला
+near|près|близко|近|पास
+far|loin|далеко|远|दूर
+red|rouge|красный|红色|लाल
+blue|bleu|синий|蓝色|नीला
+green|vert|зелёный|绿色|हरा
+yellow|jaune|жёлтый|黄色|पीला
+black|noir|чёрный|黑色|काला
+white|blanc|белый|白色|सफ़ेद
+brown|marron|коричневый|棕色|भूरा
+gray|gris|серый|灰色|धूसर
+pink|rose|розовый|粉色|गुलाबी
+purple|violet|фиолетовый|紫色|बैंगनी
+first|premier|первый|第一|पहला
+last|dernier|последний|最后|आख़िरी
+next|prochain|следующий|下一个|अगला
+other|autre|другой|其他|दूसरा
+another|un autre|ещё один|另一个|एक और
+every|chaque|каждый|每|हर
+all|tout|все|全部|सब
+many|beaucoup de|много|很多|बहुत
+much|beaucoup|много|很多|बहुत
+few|peu de|мало|很少|कुछ
+some|quelques|немного|一些|कुछ
+any|aucun|любой|任何|कोई
+enough|assez|достаточно|足够|काफ़ी
+more|plus|больше|更多|ज़्यादा
+most|le plus|больше всего|最|सबसे
+great|super|отлично|很棒|शानदार
+perfect|parfait|идеальный|完美|उत्तम
+terrible|terrible|ужасный|糟糕|भयानक
+special|spécial|особый|特别|ख़ास
+real|réel|настоящий|真实|असली
+simple|simple|простой|简单|सरल
+fat|gros|толстый|胖|मोटा
+blind|aveugle|слепой|失明|अंधा
+deaf|sourd|глухой|耳聋|बहरा
+dead|mort|мёртвый|死的|मृत
+alive|vivant|живой|活着|ज़िंदा
+foreign|étranger|иностранный|外国|विदेशी
+local|local|местный|当地|स्थानीय
+electric|électrique|электрический|电动|बिजली का
+one|un|один|一|एक
+two|deux|два|二|दो
+three|trois|три|三|तीन
+four|quatre|четыре|四|चार
+five|cinq|пять|五|पाँच
+six|six|шесть|六|छह
+seven|sept|семь|七|सात
+eight|huit|восемь|八|आठ
+nine|neuf|девять|九|नौ
+ten|dix|десять|十|दस
+eleven|onze|одиннадцать|十一|ग्यारह
+twelve|douze|двенадцать|十二|बारह
+thirteen|treize|тринадцать|十三|तेरह
+fourteen|quatorze|четырнадцать|十四|चौदह
+fifteen|quinze|пятнадцать|十五|पंद्रह
+sixteen|seize|шестнадцать|十六|सोलह
+seventeen|dix-sept|семнадцать|十七|सत्रह
+eighteen|dix-huit|восемнадцать|十八|अठारह
+nineteen|dix-neuf|девятнадцать|十九|उन्नीस
+twenty|vingt|двадцать|二十|बीस
+thirty|trente|тридцать|三十|तीस
+forty|quarante|сорок|四十|चालीस
+fifty|cinquante|пятьдесят|五十|पचास
+sixty|soixante|шестьдесят|六十|साठ
+seventy|soixante-dix|семьдесят|七十|सत्तर
+eighty|quatre-vingts|восемьдесят|八十|अस्सी
+ninety|quatre-vingt-dix|девяносто|九十|नब्बे
+hundred|cent|сто|百|सौ
+thousand|mille|тысяча|千|हज़ार
+million|million|миллион|百万|दस लाख
+zero|zéro|ноль|零|शून्य
+half|demi|половина|一半|आधा
+years old|ans|лет|岁|साल का
+this|ce|этот|这个|यह
+that|cela|тот|那个|वह
+these|ces|эти|这些|ये
+those|ceux-là|те|那些|वे
+now|maintenant|сейчас|现在|अभी
+today|aujourd'hui|сегодня|今天|आज
+tomorrow|demain|завтра|明天|कल
+yesterday|hier|вчера|昨天|बीता कल
+always|toujours|всегда|总是|हमेशा
+sometimes|parfois|иногда|有时|कभी-कभी
+usually|d'habitude|обычно|通常|आमतौर पर
+often|souvent|часто|经常|अक्सर
+soon|bientôt|скоро|很快|जल्द
+later|plus tard|позже|以后|बाद में
+again|encore|снова|再|फिर
+here|ici|здесь|这里|यहाँ
+there|là-bas|там|那里|वहाँ
+very|très|очень|很|बहुत
+too|trop|слишком|太|बहुत ज़्यादा
+also|aussi|тоже|也|भी
+only|seulement|только|只|सिर्फ़
+just|juste|только|刚刚|बस
+really|vraiment|действительно|真的|सच में
+maybe|peut-être|может быть|也许|शायद
+please|s'il vous plaît|пожалуйста|请|कृपया
+yes|oui|да|是|हाँ
+no|non|нет|不|नहीं
+ok|d'accord|хорошо|好的|ठीक है
+okay|d'accord|хорошо|好的|ठीक है
+and|et|и|和|और
+or|ou|или|或|या
+but|mais|но|但是|लेकिन
+because|parce que|потому что|因为|क्योंकि
+if|si|если|如果|अगर
+so|alors|поэтому|所以|इसलिए
+then|ensuite|потом|然后|फिर
+than|que|чем|比|से
+like this|comme ça|так|这样|ऐसे
+together|ensemble|вместе|一起|साथ में
+outside|dehors|снаружи|外面|बाहर
+quickly|rapidement|быстро|快速地|जल्दी से
+slowly|lentement|медленно|慢慢地|धीरे-धीरे
+still|encore|всё ещё|仍然|अभी भी
+already|déjà|уже|已经|पहले से
+never|jamais|никогда|从不|कभी नहीं
+left|gauche|лево|左边|बायाँ
+straight|tout droit|прямо|直走|सीधा
+everything|tout|всё|一切|सब कुछ
+something|quelque chose|что-то|某事|कुछ
+nothing|rien|ничего|没什么|कुछ नहीं
+everyone|tout le monde|все|大家|सब लोग
+someone|quelqu'un|кто-то|某人|कोई
+nobody|personne|никто|没有人|कोई नहीं
+tonight|ce soir|сегодня вечером|今晚|आज रात
+every day|tous les jours|каждый день|每天|हर दिन
+last night|hier soir|вчера вечером|昨晚|कल रात
+at home|à la maison|дома|在家|घर पर
+at night|la nuit|ночью|晚上|रात में
+in the morning|le matin|утром|早上|सुबह में
+in the evening|le soir|вечером|傍晚|शाम को
+next week|la semaine prochaine|на следующей неделе|下周|अगले हफ़्ते
+last week|la semaine dernière|на прошлой неделе|上周|पिछले हफ़्ते
+next year|l'année prochaine|в следующем году|明年|अगले साल
+last year|l'année dernière|в прошлом году|去年|पिछले साल
+right now|tout de suite|прямо сейчас|马上|अभी इसी समय
+a lot|beaucoup|много|很多|बहुत
+a little|un peu|немного|一点|थोड़ा
+of course|bien sûr|конечно|当然|ज़रूर
+for example|par exemple|например|例如|उदाहरण के लिए
+what|quoi|что|什么|क्या
+where|où|где|哪里|कहाँ
+when|quand|когда|什么时候|कब
+why|pourquoi|почему|为什么|क्यों
+who|qui|кто|谁|कौन
+how|comment|как|怎么|कैसे
+which|quel|какой|哪个|कौन सा
+how much|combien|сколько|多少|कितना
+how many|combien|сколько|几个|कितने
+how old|quel âge|сколько лет|多大|कितने साल
+what time|à quelle heure|во сколько|几点|कितने बजे
+how long|combien de temps|как долго|多久|कितनी देर
+what kind of|quel genre de|какой вид|什么样的|किस तरह का
+where from|d'où|откуда|从哪里|कहाँ से
+i|je|я|我|मैं
+you|vous|вы|你|आप
+he|il|он|他|वह
+she|elle|она|她|वह
+it|il|это|它|यह
+we|nous|мы|我们|हम
+they|ils|они|他们|वे
+me|moi|меня|我|मुझे
+him|lui|его|他|उसे
+her|elle|её|她|उसे
+us|nous|нас|我们|हमें
+them|eux|их|他们|उन्हें
+my|mon|мой|我的|मेरा
+your|votre|ваш|你的|आपका
+his|son|его|他的|उसका
+our|notre|наш|我们的|हमारा
+their|leur|их|他们的|उनका
+is|est|это|是|है
+are|sont|это|是|हैं
+am|suis|это|是|हूँ
+was|était|был|是|था
+were|étaient|были|是|थे
+have|avoir|есть|有|के पास है
+has|a|есть|有|के पास है
+had|avait|был|有过|के पास था
+can|pouvoir|мочь|能|सकना
+will|va|будет|会|करेगा
+must|devoir|должен|必须|चाहिए
+not|ne pas|не|不|नहीं
+in|dans|в|在里面|में
+on|sur|на|在上面|पर
+at|à|в|在|पर
+to|à|к|到|को
+from|de|из|从|से
+with|avec|с|和|के साथ
+without|sans|без|没有|के बिना
+for|pour|для|为了|के लिए
+about|à propos de|о|关于|के बारे में
+of|de|из|的|का
+under|sous|под|在下面|के नीचे
+behind|derrière|за|在后面|के पीछे
+before|avant|до|之前|पहले
+after|après|после|之后|बाद

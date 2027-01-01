@@ -1,0 +1,52 @@
+# türkçe|en|fr|ru|zh|hi  (sonradan eklenenler)
+CPU saati|CPU clock|Horloge CPU|Частота ЦП|处理器频率|CPU घड़ी
+RAM toplam|Total RAM|RAM totale|Всего RAM|内存总量|कुल RAM
+Flash toplam|Total flash|Flash totale|Всего flash|闪存总量|कुल फ़्लैश
+Avrupa|Europe|Europe|Европа|欧洲|यूरोप
+Asya|Asia|Asie|Азия|亚洲|एशिया
+Afrika|Africa|Afrique|Африка|非洲|अफ़्रीका
+Kuzey Amerika|North America|Amér. du Nord|Сев. Америка|北美洲|उत्तर अमेरिका
+Güney Amerika|South America|Amér. du Sud|Юж. Америка|南美洲|दक्षिण अमेरिका
+Okyanusya|Oceania|Océanie|Океания|大洋洲|ओशिनिया
+Dil|Language|Langue|Язык|语言|भाषा
+Bu dil|English|Français|Русский|中文|हिन्दी
+Saat dilimi|Time zone|Fuseau horaire|Часовой пояс|时区|समय क्षेत्र
+Saat dilimine göre|Uses the time zone|Selon le fuseau|По часовому поясу|按时区|समय क्षेत्र अनुसार
+Pusula ayarı|Compass setup|Réglage boussole|Настройка компаса|指南针校准|कम्पास सेटिंग
+Eve Dön oku için|For the Go Home arrow|Pour la flèche Retour|Для стрелки «Домой»|用于回家箭头|घर वापसी तीर हेतु
+Nucleo ve ESP32|Nucleo and ESP32|Nucleo et ESP32|Nucleo и ESP32|Nucleo 和 ESP32|Nucleo और ESP32
+Pusula verisi yok|No compass data|Pas de données boussole|Нет данных компаса|无指南针数据|कम्पास डेटा नहीं
+HW-290 bağlantısını kontrol et|Check the HW-290 wiring|Vérifiez le HW-290|Проверьте HW-290|检查 HW-290 连接|HW-290 तार जाँचें
+Düz tut, bir tur döndür|Hold flat, turn once|À plat, un tour complet|Держите ровно, 1 оборот|平放，转一圈|समतल रखें, एक चक्कर घुमाएँ
+En az 5 saniye sürsün|Take at least 5 seconds|Au moins 5 secondes|Не менее 5 секунд|至少 5 秒|कम से कम 5 सेकंड
+Üstünü kuzeye çevir|Point the top north|Le haut vers le nord|Верхом на север|顶部朝北|ऊपरी भाग उत्तर की ओर
+Telefon pusulası ya da harita ile bul|Use a phone compass or a map|Aidez-vous d'une carte|По карте или телефону|可用手机或地图确定|फ़ोन या नक्शे से जानें
+Sağa 90 derece çevir|Turn 90° right|Tournez de 90° à droite|Поверните на 90° вправо|向右转 90 度|दाएँ 90° घुमाएँ
+Ekranın üstü doğuya baksın|The top should face east|Le haut vers l'est|Верх должен быть на восток|屏幕顶部朝东|ऊपरी भाग पूर्व की ओर
+Pusula ayarlı|Compass is set|Boussole réglée|Компас настроен|指南针已校准|कम्पास सेट है
+Pusula ayarlı değil|Compass is not set|Boussole non réglée|Компас не настроен|指南针未校准|कम्पास सेट नहीं
+Metalden uzakta, yatay tut|Keep flat, away from metal|À plat, loin du métal|Ровно, вдали от металла|平放，远离金属|समतल, धातु से दूर रखें
+Yeniden ayarla|Set again|Refaire le réglage|Настроить заново|重新校准|फिर से सेट करें
+Başla|Start|Démarrer|Начать|开始|शुरू
+Cihazı düz tut|Hold the device flat|Tenez l'appareil à plat|Держите ровно|请平放设备|डिवाइस समतल रखें
+Yavaşça bir tur daha döndür|Turn once more, slowly|Encore un tour, lentement|Ещё оборот, медленно|再慢慢转一圈|धीरे से एक चक्कर और
+Yakında metal var, yeniden dene|Metal nearby, try again|Métal proche, réessayez|Рядом металл, ещё раз|附近有金属，重试|पास में धातु है, फिर करें
+Tam 90 derece çevir|Turn exactly 90°|Tournez de 90° pile|Поверните ровно на 90°|请准确转 90 度|ठीक 90° घुमाएँ
+Pusula ayarlandı|Compass saved|Boussole enregistrée|Компас настроен|指南针校准完成|कम्पास सेट हुआ
+Açılış sesi de değişir|The startup voice changes too|La voix de démarrage aussi|Голос при запуске тоже|开机语音也会改变|शुरुआती आवाज़ भी बदलेगी
+Kablo testine bak|See the wiring test|Voir le test des câbles|См. тест проводов|请看接线测试|तार परीक्षण देखें
+Çıkış dili|Output language|Langue de sortie|Язык перевода|输出语言|अनुवाद भाषा
+Ocak |January|janvier|Январь|1月|जनवरी
+Şubat |February|février|Февраль|2月|फ़रवरी
+Mart |March|mars|Март|3月|मार्च
+Nisan |April|avril|Апрель|4月|अप्रैल
+Mayıs |May|mai|Май|5月|मई
+Haziran |June|juin|Июнь|6月|जून
+Temmuz |July|juillet|Июль|7月|जुलाई
+Ağustos |August|août|Август|8月|अगस्त
+Eylül |September|septembre|Сентябрь|9月|सितंबर
+Ekim |October|octobre|Октябрь|10月|अक्टूबर
+Kasım |November|novembre|Ноябрь|11月|नवंबर
+Aralık |December|décembre|Декабрь|12月|दिसंबर
+Saat (0-23)|Hour|Heure|Час|小时|घंटा
+%%%d|%d%%|%d %%|%d %%|%d%%|%d%%

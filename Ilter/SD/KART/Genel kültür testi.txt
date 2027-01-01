@@ -1,0 +1,20 @@
+Dünyanın en büyük okyanusu hangisidir?;Büyük Okyanus;Atlas Okyanusu;Hint Okyanusu;Arktik Okyanusu
+Suyun kimyasal formülü nedir?;H2O;CO2;NaCl;O2
+Türkiye'nin yüz ölçümü en büyük ili hangisidir?;Konya;Sivas;Ankara;Erzurum
+Işık bir saniyede yaklaşık kaç kilometre yol alır?;300.000;30.000;3.000.000;150.000
+Güneş Sistemi'nin en büyük gezegeni hangisidir?;Jüpiter;Satürn;Neptün;Dünya
+Bir üçgenin iç açıları toplamı kaç derecedir?;180;90;270;360
+İnsan vücudunun en büyük organı hangisidir?;Deri;Karaciğer;Akciğer;Beyin
+Türkiye'nin en yüksek dağı hangisidir?;Ağrı Dağı;Erciyes;Uludağ;Kaçkar
+Elektrik akımının birimi nedir?;Amper;Volt;Ohm;Watt
+Direncin birimi nedir?;Ohm;Farad;Amper;Joule
+Bitkiler fotosentezde hangi gazı kullanır?;Karbondioksit;Oksijen;Azot;Hidrojen
+Cumhuriyet hangi yıl ilan edildi?;1923;1920;1919;1938
+Türkiye'nin en uzun nehri hangisidir?;Kızılırmak;Sakarya;Fırat;Yeşilırmak
+Periyodik tabloda Fe hangi elementtir?;Demir;Flor;Fosfor;Bakır
+Bir baytta kaç bit vardır?;8;4;16;10
+Ses hangi ortamda yayılamaz?;Boşlukta;Suda;Havada;Demirde
+İstiklal Marşı'nın şairi kimdir?;Mehmet Akif Ersoy;Yahya Kemal Beyatlı;Orhan Veli Kanık;Namık Kemal
+Türkiye'nin en büyük gölü hangisidir?;Van Gölü;Tuz Gölü;Beyşehir Gölü;Eğirdir Gölü
+Dünya Güneş'in çevresini yaklaşık kaç günde dolanır?;365;30;180;400
+Ankara'nın başkent olduğu yıl hangisidir?;1923;1920;1930;1919

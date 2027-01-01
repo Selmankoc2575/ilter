@@ -1,0 +1,41 @@
+İlter'e hoş geldin
+
+Bu küçük kitap hem okuyucuyu denemen hem de cihazı tanıman için burada.
+
+Sayfa çevirmek için ekranın sağına, geri gitmek için soluna dokun. Ortaya dokununca üst çubuk açılır: A+ yazıyı büyütür, yıldız kitabı ana ekrana ekler. Kaldığın yer kendiliğinden hatırlanır.
+
+ANA EKRAN
+Dört sayfa var, sağa sola kaydır. Yukarı kaydırınca bütün uygulamalar gelir. Yukarıdan aşağı çekince parlaklık, ses ve müzik düğmeleri açılır.
+
+Bir simgeye basılı tut ve sürükle, istediğin yere bırak. Kırmızı alana bırakırsan ana ekrandan kalkar, uygulama silinmez. Basılı tutup kıpırdatmadan bırakırsan menü açılır.
+
+Boş bir yere basılı tutunca widget, duvar kâğıdı ve uygulama ekleyebilirsin.
+
+VİDEO VE MÜZİK
+Bilgisayarda ILTER_HAZIRLA.html dosyasını aç, videonu ya da şarkını içine bırak. Çıkan dosyayı karttaki VIDEO ya da MUZIK klasörüne koy. Müzik, başka uygulamaya geçince de çalar.
+
+FOTOĞRAF
+JPG dosyalarını FOTO klasörüne koy. Resme dokununca alttaki fırça düğmesi onu duvar kâğıdı yapar.
+
+EVE DÖN
+Yola çıkmadan önce "Burayı kaydet" de. Dönüşte listeden seç, ok yolu gösterir. GPS açık havada çalışır.
+
+MESAJ VE TELSİZ
+Mesaj uygulamasında adını ve oda şifresini yaz, anahtarı aç. Aynı şifreyi yazan cihazlar internetsiz yazışır. Yeşil tik ulaştı, kırmızı çarpı ulaşmadı demektir. Çarpılı mesaja dokununca yeniden gönderilir. Telsizde düğmeye basılı tutup konuş, mikrofon gerekir.
+
+TELEFONDAN DOSYA
+Telefon uygulamasını aç, iki QR kodu sırayla okut, dosyanı seç. Bitene kadar ekrandan çıkma.
+
+İLK YARDIM
+Acil durumda önce 112'yi ara. Rehber adım adım yol gösterir, eğitimin yerine geçmez.
+
+DERS KARTLARI
+KART klasörüne metin dosyası koy. Her satıra bir kart yaz: soru ; cevap. Bilemediklerin daha sık gelir.
+
+YÜRÜYÜŞ
+Başlat'a bas ve yürü. Geri dön düğmesi geldiğin yolu okla geri gösterir. Bitir deyince yol karta kaydedilir.
+
+SOS
+Adını, kan grubunu ve yakınının telefonunu önceden yaz. Yardım iste, odandaki herkese konumunu gönderir. 112'ye gitmez.
+
+İyi yolculuklar.

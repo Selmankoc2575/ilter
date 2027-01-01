@@ -1,0 +1,13 @@
+İLTER İÇİNDE KULLANILAN BAŞKALARININ ÇALIŞMALARI
+
+Yazı tipleri   Inter, Noto Sans CJK SC, Noto Sans Devanagari: SIL Open Font License 1.1
+Simgeler       Phosphor Icons: MIT
+MP3 çözücü     minimp3: CC0
+JPEG çözücü    JPEGDEC (Larry Bank): Apache 2.0
+Şifreleme      Monocypher: BSD-2-Clause / CC0
+Açılış sesleri Piper ile üretildi.
+  İngilizce    ljspeech: kamu malı
+  Fransızca    SIWIS: CC BY 4.0
+  Rusça        dmitri: CC0
+  Çince        chaowen: CC0
+  Hintçe       Rasa, AI4Bharat: CC BY 4.0

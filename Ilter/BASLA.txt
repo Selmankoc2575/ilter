@@ -1,0 +1,163 @@
+İLTER 6.0   /   STM32 Nucleo F411RE + ESP32-S3 Zero
+
+ÖNCE: İki kartı da bu sürümle yükle. Biri eski kalırsa ses, video ve fotoğraf çalışmaz.
+Kablolar değişmedi. Notların, şifren ve dokunma ayarın silinmez (Tam silme / Full chip erase yapma).
+
+6.0 DEĞİŞİKLİĞİ (iki kart da 6.0 olmalı, birlikte yüklenmeli):
+Dil: Ayarlar > Dil / Language. Türkçe, İngilizce, Fransızca, Rusça, Çince, Hintçe. Açılış sesi de o dile geçer.
+Çeviri: Türkçe ya da İngilizce yaz, altı dilden birine çevir. Soldaki kutu giriş, sağdaki kutu çıkış dilidir.
+Sistem: Nucleo ve ESP32 için ayrı sekme. "Son açılış" satırı cihazın neden yeniden başladığını söyler.
+Kontak: anlık temassızlık cihazı artık kapatıp açmaz. Saat dilimi ve Pusula ayarı Ayarlar'a eklendi.
+Namaz ve Kıble uygulamaları kaldırıldı.
+
+5.1 DEĞİŞİKLİĞİ: Kontak ve açılış sesi artık veri hattından (GP11, GP12, GP13, GP1, GP2) da gider.
+PB12, PB13, PB14 kabloları kopuk ya da karışık olsa bile çalışır. Ayarlar'a Kablo testi eklendi.
+
+5.4 DEĞİŞİKLİĞİ (yalnız Nucleo, ArmutSTM): Nucleo artık yalnız ESP32'den beslenirken de açılır, kendi USB'sini takmak gerekmez.
+5.3 DEĞİŞİKLİĞİ (yalnız Nucleo, ArmutSTM): dokunma ayarı 4 artıyla ve denetimli. İlk açılışta bir kez sorar.
+5.2 DEĞİŞİKLİĞİ (yalnız Nucleo, ArmutSTM): kayıt sırasındaki donma, açılış efekti, joystick ve sensör tanıma.
+5.5 DEĞİŞİKLİĞİ (iki kart da: ArmutSTM 5.5, ArmutSes 5.2. İkisi birlikte yüklenmeli):
+MP3 ve normal JPG fotoğraf karta olduğu gibi atılır, bilgisayarda dönüştürmek gerekmez. MP3 -> MUZIK, JPG -> FOTO klasörüne.
+Büyük fotoğraf birkaç saniyede açılır, yüzdesi ekranda görünür. MP4 doğrudan açılmaz, video yine .ILV olmalı. PNG ve HEIC açılmaz.
+Telefondan çalma: Telefon uygulamasını aç, iki kodu okut, sayfada "Şarkı seç ve çal"a bas. Şarkı karta yazılmaz, WiFi ile hoparlörden çalar.
+Ses ayarı açılış sesine de uygulanır. "." ile başlayan gizli dosyalar (Mac'in "._" ikizleri) listelerde görünmez. Sürüm numarası Ayarlar > Sistem bilgisi'nde yazar.
+
+KARTINI YEDEKLE: Bu sürüm karta dosya yazar (telefondan gelen dosyalar, mesajlar, ses kaydı, yürüyüş).
+İlk kullanımdan önce Wiki dosyalarının ve önemli dosyalarının kopyasını bilgisayara al.
+
+
+KOLAY YÜKLEME (Windows, ayar seçmeden)
+Önce YUKLE_1_ESP32.bat, sonra YUKLE_2_NUCLEO.bat dosyasına çift tıkla.
+Aşağıdaki kart ayarları bu dosyaların içinde hazır. Arduino IDE 2, kart paketleri ve JPEGDEC kurulu olmalı.
+Olmazsa aşağıdaki gibi Arduino IDE'den elle yükle.
+
+1) ESP32-S3 ZERO
+Arduino IDE'de ArmutSes/ArmutSes.ino dosyasını aç.
+Kart paketi    esp32 by Espressif Systems 3.0.7
+Kütüphane      JPEGDEC by Larry Bank 1.8.5
+Kart           ESP32S3 Dev Module
+Flash Size     4MB
+PSRAM          QSPI PSRAM
+Partition      Huge APP (3MB No OTA / 1MB SPIFFS)
+USB Mode       Hardware CDC and JTAG
+CDC On Boot    Enabled
+Yükle, sonra RESET'e bas.
+Partition başka seçilirse kendi fotoğrafından yaptığın duvar kâğıdı güç kesilince silinir.
+
+
+2) NUCLEO
+ArmutSTM/ArmutSTM.ino dosyasını aç.
+Kart paketi    STM32 MCU based boards 3.1.0
+Kart           Nucleo-64, Nucleo F411RE
+Yükleme        STM32CubeProgrammer (SWD)
+Program en çok 393216 bayt olabilir.
+
+
+3) ARKADAŞIN İÇİN İKİNCİ CİHAZ (istersen)
+Ekransız, kablosuz tek bir ESP32 yeter. IkinciCihaz/IkinciCihaz.ino dosyasını aç, kartını seç, yükle.
+S3 Zero ise ArmutSes ile aynı ayarları kullan. Kütüphane istemez.
+Powerbank'e tak. Telefondan Ilter-Arkadas ağına bağlan (şifre ilter1234), tarayıcıda 192.168.4.1 aç.
+Adını ve İlter'deki oda şifresinin aynısını yaz.
+
+
+4) SD KART
+SD klasörünün İÇİNDEKİLERİ kartın köküne kopyala. Kendi WIKI.BIN ve PIC dosyaların kökte kalsın.
+Kartı cihaz kapalıyken tak ve çıkar. FAT32 ya da exFAT olabilir.
+
+VIDEO    .ILV video
+MUZIK    .MP3, .ILS ya da 16 bit WAV
+FOTO     .JPG fotoğraf (telefondan çıktığı gibi olur)
+KITAP    .TXT kitap
+KART     .TXT ders kartı. Her satır:  soru ; cevap
+         Test için:  soru ; doğru cevap ; yanlış ; yanlış ; yanlış
+APPS     .CEP uygulamalar
+KAYIT    ses kayıtların (WAV), kendisi oluşur
+YOL      yürüyüşlerin (GPX), kendisi oluşur
+ILTER.DAT  mesajlar ve kart ilerlemesi. Silersen onlar sıfırlanır.
+GPSM.BIN harita
+
+Wiki dosyan yoksa wiki-kurulum/DENEME içindeki iki dosyayı köke koyup deneyebilirsin. Gerçek Wiki'nin üstüne yazma.
+Vikipedi'yi kurmak için wiki-kurulum/WIKI_KURULUM.md dosyasını oku.
+
+
+5) VİDEO, MÜZİK, FOTOĞRAF, KİTAP HAZIRLAMA
+ILTER_HAZIRLA.html dosyasına çift tıkla, Chrome ya da Edge'de aç. İnternet gerekmez.
+MP4, MP3, JPG, TXT, EPUB ya da ders kartı dosyanı içine bırak. Çıkan dosyayı yazdığı klasöre kopyala.
+"SD kartı seç" dersen doğrudan karta yazar.
+
+MP4 neden doğrudan oynamıyor? Bu işlemciler MP4 çözecek kadar güçlü değil. Araç videoyu önceden kare kare hazırlıyor.
+Dik tut        240 piksel genişlik, 12 kare/sn, düğmeler altta
+Tam ekran      yan tutulur, 8 kare/sn
+Küçük akıcı    192 piksel genişlik, 15 kare/sn
+Telefondan atmak için cihazdaki Telefon uygulamasını aç, QR kodları okut. Kısa videolar için uygundur.
+Bir dakika video yaklaşık 27 MB. Dönüştürme sırasında sekmeyi önde tut.
+
+
+6) KULLANIM
+Kilit          Dokun, şifreni gir. İlk şifre 1234. Ayarlar'dan şifre sormayı kapatabilirsin.
+Ana ekran      Sağa sola kaydır: 4 sayfa. Yukarı kaydır: tüm uygulamalar. Aşağı kaydır: hızlı panel.
+Simge taşıma   Basılı tut ve sürükle. Ekranın kenarında bekletirsen sayfa değişir. Kırmızı alana bırakırsan kalkar.
+Menü           Basılı tutup kıpırdatmadan bırak: aç, taşı, kaldır, widget, duvar kâğıdı.
+Kısayol        Kitapta ve fotoğrafta yıldıza bas, dosya ana ekrana gelir.
+Hızlı panel    Üst kenardan aşağı çek: parlaklık, ses, fener, müzik.
+Joystick       Kısa basış seçer, uzun basış geri döner.
+Müzik          Başka uygulamaya geçince de çalar.
+
+5.0 İLE GELENLER
+Mesaj          Aynı oda şifresini yazan cihazlar internetsiz ve şifreli yazışır. Konum da gönderir.
+Telsiz         Basılı tut, konuş. İki İlter'de de INMP441 mikrofon gerekir. Mikrofonsuz yalnızca dinlersin.
+Telefon        Telefondan karta dosya atar, kayıtlarını telefona indirir.
+İlk yardım     28 konu, resimli adımlar, kalp masajı ritmi. Acilde önce 112. Eğitimin yerine geçmez.
+Kartlar        Ders kartı ve test. Bilemediklerin daha sık gelir.
+Kayıt          Ses kaydı (mikrofon gerekir).
+Yürüyüş        Yolunu kaydeder, geldiğin yoldan geri götürür.
+
+ÖNCEKİLER
+Video, Müzik, Galeri, Kitap, Saat (4 alarm, ertele, geri sayım), Eve Dön, Hız, Adım, Liste, Gün Say,
+Fener (beyaz, sıcak, kırmızı, SOS), SOS kartı ve siren, QR, Ton ve metronom, Tüm uygulamalar, Duvar kâğıdı, Widget.
+Eskiler duruyor: Wiki, Çeviri, Notlar, Takvim, Hesap, Birim, Kronometre, GPS, Sensör, Tablo, Atlas, Dosya, Kasa, SD Apps.
+
+
+7) BİLMEN GEREKENLER
+Saat     Güç kesilince durur, pilli saat yok. GPS uydu bulunca seçtiğin saat dilimine göre kendisi ayarlar.
+Alarm    Cihazda elektrik varken çalar.
+Dil      İlk yardım metinleri yalnız Türkçedir. Klavyede Rus, Çin ve Hint harfleri yoktur. Hazır cümleler doğru çıkar, ötekiler
+         "Kelime kelime çeviri" notuyla gelir ve hatalı olabilir.
+Eve Dön  Düz çizgi yönünü gösterir, sokakları bilmez. Kapalı yerde GPS çekmez.
+Adım     Yaklaşıktır, sensör kutuya sabit olmalı.
+Kayıt    Ayarlar kilitlenince ya da 12 saniye dokunmayınca yazılır. Hemen kablo çekersen son değişiklik kaybolabilir.
+Mesaj    Menzil açık alanda kabaca 100-200 m, duvarlar kısaltır. Arada üçüncü cihaz varsa mesajı taşır.
+Şifre    Oda şifresini bilen herkes o odayı okur. Uzun ve tahmin edilmesi zor seç.
+Yazma    Dosya yazılırken kartı çıkarma, elektriği kesme.
+Kasa     Önemli bilgini başka yerde de sakla.
+
+
+8) SORUN ÇIKARSA
+Kendi kendine kapanıyor   Ayarlar > Sistem bilgisi, Son açılış. "Voltaj düştü" yazıyorsa besleme ya da kablo zayıf.
+Ekranda bozuk çizgi       Ayarlar > Hızlı ekran kapalı olsun. Sürerse ArmutSTM/Ayarlar.h içinde HIZLI_DMA=false yap.
+ESP32 cevap vermiyor      İki kart da 6.0 mı? GND ortak mı? GP11, GP12, GP13, GP1, GP2 kablolarına bak.
+Joystick çalışmıyor       Ayarlar > Kablo testi, Joystick satırı. Ortada X ve Y 512 civarı olmalı, itince değişmeli.
+GPS, ivme, joystick birden yok   Üçü aynı 3.3V ve GND hattında. CN7-16 ve CN7-20'ye bak.
+Ekran yavaş               Ayarlar > Hızlı ekran'ı aç, bozulma yoksa onayla. İstersen Animasyon'u kapat.
+Kontak kapatmıyor/açmıyor  Ayarlar > Kablo testi. Anahtarı çevir, GP7 satırı "birleşik / ayrık" diye değişmeli.
+                          Değişmiyorsa anahtar uçlarına bak. Ters çalışıyorsa "Kontak: düz" düğmesine bas.
+Ses ile görüntü uymuyor   Ayarlar > Kablo testi. Kırmızı satır hangi kablonun kopuk ya da yanlış yerde olduğunu söyler.
+JPG açılamadı             Fotoğrafı ILTER_HAZIRLA.html'den geçir.
+Video takılıyor           Kartı hızlı bir kartla değiştir ya da videoyu "Küçük ve akıcı" hazırla.
+Dokunma kaymış            Ayarlar > Dokunmatik ayarı.
+Joystick yönü ters        Ayarlar > Joystick yönü.
+Yakında kimse yok         İki cihazda oda şifresi harfi harfine aynı mı? Mesaj ve telsiz anahtarı açık mı?
+Telefon sayfası gelmiyor  Mobil veriyi kapat, tarayıcıya 192.168.4.1 yaz.
+Kartta yer yok            Bilgisayarda yer aç. Dosya için tek parça boş alan gerekir.
+Mikrofon yok              INMP441'in SD ucu GP16'ya, L/R ucu GND'ye.
+Seri monitör              115200 baud.
+
+HW-290 ve pusula ayarı için ArmutSTM/KURULUM.txt, kablolar için BAGLANTILAR.txt.
+
+
+DENEME DURUMU
+Program bilgisayarda taklit ekran, SD kart ve ESP32 ile çalıştırıldı, binlerce rastgele dokunuşla zorlandı.
+Karta yazma 100'den fazla noktada elektrik kesilerek denendi, eski dosyalar bozulmadı.
+Telefon sayfası gerçek Chrome ile denendi. Telsiz menzili ölçülmedi.
+Arduino IDE ile derlenmedi ve gerçek kartta denenmedi. Çalışan eski sürümünü silme.
+Derlerken kırmızı hata çıkarsa ilk hata satırını kopyalayıp gönder.

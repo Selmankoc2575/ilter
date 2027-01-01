@@ -1,0 +1,383 @@
+# türkçe|en|fr|ru|zh|hi
+konu|topic|sujet|тема|主题|विषय
+Acil durumda 112'yi ara|In an emergency call 112|En urgence, appelez le 112|В беде звоните 112|紧急情况请拨112|आपातकाल में 112 पर कॉल करें
+Eğitim yerine geçmez. Acilde önce 112|Not a substitute for training|Ne remplace pas une formation|Не заменяет обучение|不能代替培训|प्रशिक्षण का विकल्प नहीं
+Ritim 110|Rhythm 110|Rythme 110|Ритм 110|节奏 110|लय 110
+İlerleme kaydedilemedi|Progress not saved|Progrès non enregistrés|Прогресс не сохранён|进度未保存|प्रगति सहेजी नहीं गई
+Ders Kartları|Flashcards|Cartes d'étude|Карточки|学习卡片|अध्ययन कार्ड
+%d / %d öğrenildi|%d / %d learned|%d / %d appris|%d / %d выучено|已学 %d / %d|%d / %d सीखे
+Bilemedim|Missed|Raté|Не знал|不会|नहीं आया
+Zorlandım|Hard|Difficile|Трудно|困难|कठिन
+Bildim|Knew it|Su|Знал|会了|आता था
+Cevabı görmek için dokun|Tap to see the answer|Touchez pour la réponse|Нажмите: ответ|点击看答案|उत्तर देखने को छुएँ
+Deste yok|No decks|Aucun paquet|Нет колод|没有卡组|कोई डेक नहीं
+KART klasörüne TXT koy: soru ; cevap|TXT in KART: question ; answer|TXT dans KART : question ; réponse|TXT в KART: вопрос ; ответ|KART放TXT：问题 ; 答案|KART में TXT: प्रश्न ; उत्तर
+Satırlar: soru ; cevap|Lines: question ; answer|Lignes : question ; réponse|Строки: вопрос ; ответ|每行：问题 ; 答案|पंक्ति: प्रश्न ; उत्तर
+Test: doğru cevabı seç|Test: pick the right answer|Test : la bonne réponse|Тест: верный ответ|测试：选正确答案|परीक्षा: सही उत्तर चुनें
+Kart: çevir ve değerlendir|Card: flip and rate|Carte : retournez, notez|Карта: переверни, оцени|卡片：翻面并评分|कार्ड: पलटें और आँकें
+Ses Kaydedici|Voice Recorder|Dictaphone|Диктофон|录音机|वॉयस रिकॉर्डर
+INMP441 mikrofon takılı değil|INMP441 mic not connected|Micro INMP441 absent|Микрофон INMP441 не подключён|未接INMP441麦克风|INMP441 माइक नहीं लगा
+Kaydetmek için dokun|Tap to record|Touchez pour enregistrer|Нажмите: запись|点击录音|रिकॉर्ड करने को छुएँ
+Bitirmek için dokun|Tap to finish|Touchez pour finir|Нажмите: стоп|点击结束|समाप्त करने को छुएँ
+Kayıt yok|No recordings|Aucun enregistrement|Нет записей|没有录音|कोई रिकॉर्डिंग नहीं
+Mikrofon açılamadı|Cannot open microphone|Micro indisponible|Микрофон не открыт|无法打开麦克风|माइक नहीं खुला
+Kayıt çok kısa|Recording too short|Trop court|Запись коротка|录音太短|रिकॉर्डिंग बहुत छोटी
+Kaydedildi|Saved|Enregistré|Сохранено|已保存|सहेजा गया
+Yürümeye başla|Start walking|Commencer|Начать путь|开始步行|चलना शुरू करें
+Yolunu kaydet,|Record your way,|Enregistrez votre trajet,|Запишите свой путь,|记录路线，|अपना रास्ता सहेजें,
+kaybolmadan geri dön|get back without getting lost|revenez sans vous perdre|вернитесь без проблем|不迷路地返回|बिना भटके लौटें
+Süre|Time|Durée|Время|时长|समय
+Ort. km/sa|Avg km/h|Moy. km/h|Ср. км/ч|均速公里/时|औसत किमी/घं
+Yolu göster|Show path|Voir le trajet|Показать путь|显示路线|रास्ता दिखाएँ
+Geri dön|Go back|Revenir|Назад|返回|वापस जाएँ
+Bitir|Finish|Terminer|Завершить|结束|समाप्त
+Kaydedilecek yol yok|No path to save|Aucun trajet|Нет пути для записи|没有可保存的路线|सहेजने को रास्ता नहीं
+YOL klasörüne kaydedildi|Saved to YOL folder|Enregistré dans YOL|Сохранено в YOL|已存入YOL文件夹|YOL फ़ोल्डर में सहेजा
+Henüz yol yok|No path yet|Pas encore de trajet|Пути пока нет|还没有路线|अभी रास्ता नहीं
+Geldiğin yol|The way you came|Trajet parcouru|Пройденный путь|来时的路|आने का रास्ता
+Boş|Space|Espace|Пробел|空格|स्पेस
+Tümü|All|Tout|Все|全部|सभी
+Wiki|Wiki|Wiki|Вики|百科|विकि
+Çeviri|Translate|Traduire|Перевод|翻译|अनुवाद
+Video|Video|Vidéo|Видео|视频|वीडियो
+Kitap|Books|Livres|Книги|书籍|किताबें
+Notlar|Notes|Notes|Заметки|笔记|नोट
+Liste|List|Liste|Список|清单|सूची
+Takvim|Calendar|Agenda|Календарь|日历|कैलेंडर
+Sensör|Sensor|Capteur|Датчик|传感器|सेंसर
+Terazi|Level|Niveau|Уровень|水平仪|लेवल
+Hesap|Calc|Calcul|Счёт|计算器|कैलकुलेटर
+Birim|Units|Unités|Единицы|单位|इकाई
+Krono|Stopw.|Chrono|Секунд.|秒表|स्टॉपवॉच
+Tablo|Elements|Éléments|Элементы|元素|तत्व
+Atlas|Atlas|Atlas|Атлас|地图集|एटलस
+Dosya|Files|Fichiers|Файлы|文件|फ़ाइलें
+Kasa|Vault|Coffre|Сейф|保险箱|तिजोरी
+SD Apps|SD Apps|Applis SD|SD Apps|SD应用|SD ऐप
+Sistem|System|Système|Система|系统|सिस्टम
+Kayıt|Record|Micro|Запись|录音|रिकॉर्ड
+Gece mavisi|Night blue|Bleu nuit|Ночной синий|夜蓝|रात नीला
+Gün batımı|Sunset|Coucher de soleil|Закат|日落|सूर्यास्त
+Orman|Forest|Forêt|Лес|森林|जंगल
+Okyanus|Ocean|Océan|Океан|海洋|महासागर
+Erik|Plum|Prune|Слива|梅紫|बेर
+Kömür|Coal|Charbon|Уголь|炭黑|कोयला
+Gün|Day|Jour|День|日|दिन
+GPS konumu|GPS position|Position GPS|Координаты GPS|GPS位置|GPS स्थान
+Pt|Mo|Lu|Пн|一|सो
+Sa|Tu|Ma|Вт|二|मं
+Ça|We|Me|Ср|三|बु
+Pe|Th|Je|Чт|四|गु
+Cu|Fr|Ve|Пт|五|शु
+Ct|Sa|Sa|Сб|六|श
+Pz|Su|Di|Вс|日|र
+Bir kez|Once|Une fois|Один раз|一次|एक बार
+Her gün|Every day|Tous les jours|Каждый день|每天|हर दिन
+Hafta içi|Weekdays|En semaine|По будням|工作日|कार्यदिवस
+Hafta sonu|Weekend|Week-end|Выходные|周末|सप्ताहांत
+Süre doldu|Time's up|Temps écoulé|Время вышло|时间到|समय पूरा
+5 dakika ertele|Snooze 5 minutes|Rappel dans 5 min|Отложить на 5 мин|5分钟后提醒|5 मिनट बाद
+Alarmı düzenle|Edit alarm|Modifier l'alarme|Изменить будильник|编辑闹钟|अलार्म बदलें
+Kaydet|Save|Enregistrer|Сохранить|保存|सहेजें
+Gün seçmezsen bir kez çalar|No day selected: rings once|Sans jour : une seule fois|Без дня: один раз|不选日期则只响一次|दिन न चुनें तो एक बार
+Sayaç|Timer|Minuteur|Таймер|计时|टाइमर
+-1 dk|-1 min|-1 min|-1 мин|-1分|-1 मि
++1 dk|+1 min|+1 min|+1 мин|+1分|+1 मि
++5 dk|+5 min|+5 min|+5 мин|+5分|+5 मि
+%s: %ld gün|%s: %ld days|%s : %ld jours|%s: %ld дн.|%s：%ld天|%s: %ld दिन
+Bugün: %s|Today: %s|Aujourd'hui : %s|Сегодня: %s|今天：%s|आज: %s
+Özel gün|Special day|Jour spécial|Особый день|特别的日子|विशेष दिन
+Ad yaz|Enter name|Entrez un nom|Введите имя|输入名称|नाम लिखें
+Ay|Month|Mois|Месяц|月|माह
+Yıl|Year|Année|Год|年|वर्ष
+Özel gün ekle|Add special day|Ajouter un jour|Добавить день|添加特别的日子|विशेष दिन जोड़ें
+bugün|today|aujourd'hui|сегодня|今天|आज
+gün kaldı|days left|jours restants|дн. осталось|天后|दिन बाकी
+gün oldu|days ago|jours passés|дн. прошло|天前|दिन पहले
+Özel gün adı|Special day name|Nom du jour|Название дня|日子名称|विशेष दिन का नाम
+Klasör dolu|Folder full|Dossier plein|Папка полна|文件夹已满|फ़ोल्डर भरा
+Klasör büyütülemedi|Cannot extend folder|Dossier non extensible|Папка не расширена|无法扩展文件夹|फ़ोल्डर नहीं बढ़ा
+Kart dolu|Card full|Carte pleine|Карта полна|卡已满|कार्ड भरा
+Klasör açılamadı|Cannot open folder|Dossier inaccessible|Папка не открыта|无法打开文件夹|फ़ोल्डर नहीं खुला
+exFAT bu kartta yazılamıyor|Cannot write exFAT here|Écriture exFAT impossible|exFAT не записать|此卡无法写exFAT|इस कार्ड पर exFAT नहीं
+Kartta yer yok|No space on card|Plus de place|Нет места на карте|卡空间不足|कार्ड पर जगह नहीं
+Ayrılan yer doldu|Reserved space is full|Espace réservé plein|Место кончилось|预留空间已满|आरक्षित जगह भरी
+Dosya boş|File is empty|Fichier vide|Файл пуст|文件为空|फ़ाइल खाली
+Dosya tablosu yazılamadı|Cannot write file table|Table non écrite|Таблица не записана|无法写文件表|फ़ाइल तालिका नहीं लिखी
+dosya|file|fichier|файл|文件|फ़ाइल
+Dizine yazılamadı|Cannot write directory|Dossier non écrit|Каталог не записан|无法写目录|निर्देशिका नहीं लिखी
+Ametal|Nonmetal|Non-métal|Неметалл|非金属|अधातु
+Soy gaz|Noble gas|Gaz noble|Благородный газ|稀有气体|उत्कृष्ट गैस
+Alkali metal|Alkali metal|Métal alcalin|Щелочной металл|碱金属|क्षार धातु
+Toprak alkali metal|Alkaline earth metal|Alcalino-terreux|Щёлочноземельный|碱土金属|क्षारीय मृदा धातु
+Geçiş metali|Transition metal|Métal de transition|Переходный металл|过渡金属|संक्रमण धातु
+Geçiş sonrası metal|Post-transition metal|Métal pauvre|Постпереходный металл|后过渡金属|पश्च संक्रमण धातु
+Yarı metal|Metalloid|Métalloïde|Полуметалл|类金属|उपधातु
+Lantanit|Lanthanide|Lanthanide|Лантаноид|镧系|लैन्थेनाइड
+Aktinit|Actinide|Actinide|Актиноид|锕系|ऐक्टिनाइड
+Belirsiz|Unknown|Inconnu|Неизвестно|未知|अनिश्चित
+Kütle %s|Mass %s|Masse %s|Масса %s|质量 %s|द्रव्यमान %s
+Periyot %d|Period %d|Période %d|Период %d|周期 %d|आवर्त %d
+< Önceki    +10    Sonraki >|< Previous    +10    Next >|< Préc.    +10    Suiv. >|< Назад    +10    Далее >|< 上一个    +10    下一个 >|< पिछला    +10    अगला >
+< Ülke     +10      Ülke >|< Country    +10    Country >|< Pays     +10      Pays >|< Страна    +10    Страна >|< 国家     +10      国家 >|< देश     +10      देश >
+microSD okunamadı|Cannot read microSD|microSD illisible|microSD не читается|无法读取microSD|microSD नहीं पढ़ा गया
+Bas: tekrar dene|Press: try again|Appuyer : réessayer|Нажмите: повтор|按下重试|दबाएँ: फिर कोशिश
+bayt|bytes|octets|байт|字节|बाइट
+Okuma hatası|Read error|Erreur de lecture|Ошибка чтения|读取错误|पढ़ने में त्रुटि
+Önizleme / ilk 10 satır|Preview / first 10 lines|Aperçu / 10 lignes|Просмотр / 10 строк|预览 / 前10行|झलक / पहली 10 पंक्तियाँ
+Bu video açılamaz|Cannot open this video|Vidéo non prise en charge|Видео не открыть|无法打开此视频|यह वीडियो नहीं खुलेगा
+İlter .ILV ister|İlter needs .ILV|İlter veut du .ILV|İlter нужен .ILV|İlter需要.ILV|İlter को .ILV चाहिए
+Bu ses türü açılamaz|Cannot open this sound type|Format audio non géré|Этот звук не открыть|无法打开此音频|यह ध्वनि नहीं खुलेगी
+MP3 olmalı|Must be MP3|MP3 requis|Нужен MP3|须为MP3|MP3 होना चाहिए
+Bu resim türü açılamaz|Cannot open this image type|Format d'image non géré|Это фото не открыть|无法打开此图片|यह चित्र नहीं खुलेगा
+JPG olmalı|Must be JPG|JPG requis|Нужен JPG|须为JPG|JPG होना चाहिए
+Salt okunur|Read only|Lecture seule|Только чтение|只读|केवल पढ़ें
+Klasör boş|Folder is empty|Dossier vide|Папка пуста|文件夹为空|फ़ोल्डर खाली
+Dizin derinlik sınırı|Folder depth limit|Trop de sous-dossiers|Предел вложенности|目录层数上限|फ़ोल्डर गहराई सीमा
+< Sayfa     Salt okunur   >|< Page      Read only    >|< Page   Lecture seule  >|< Стр.    Только чтение >|< 上页      只读      下页 >|< पेज     केवल पढ़ें    >
+Kapalı|Off|Désactivé|Выкл.|关闭|बंद
+15 sn|15 s|15 s|15 с|15秒|15 से
+1 dk|1 min|1 min|1 мин|1分钟|1 मि
+3 dk|3 min|3 min|3 мин|3分钟|3 मि
+5 dk|5 min|5 min|5 мин|5分钟|5 मि
+Ekrana bir şey basıyor|Something presses the screen|L'écran est pressé|Что-то давит на экран|有东西压住屏幕|स्क्रीन दबी हुई है
+Parmağını çek|Lift your finger|Retirez le doigt|Уберите палец|移开手指|उँगली हटाएँ
+Ön kapağı gevşet|Loosen the front cover|Desserrez la façade|Ослабьте крышку|松开前盖|आगे का ढक्कन ढीला करें
+Dört artıya sırayla bas|Tap the four crosses in turn|Touchez les quatre croix|Нажмите 4 крестика|依次点击四个十字|चारों क्रॉस क्रम से दबाएँ
+Tırnak ya da kalem ucu kullan|Use a nail or stylus|Avec l'ongle ou un stylet|Ногтем или стилусом|用指甲或触控笔|नाखून या कलम से
+Yarım saniye tut, bırak|Hold half a second, release|Maintenez puis relâchez|Держите полсекунды|按住半秒后松开|आधा सेकंड दबाकर छोड़ें
+Dokunma ayarlandı|Touch calibrated|Écran calibré|Касания настроены|触摸已校准|स्पर्श ठीक किया गया
+Tutmadı, yeniden|No match, try again|Raté, recommencez|Не вышло, ещё раз|不匹配，请重试|मेल नहीं, फिर से
+Artıların tam ortasına bas|Tap the centre of the crosses|Au centre des croix|Точно в центр|点击十字中心|क्रॉस के बीच में दबाएँ
+OK|OK|OK|ОК|确定|OK
+Yaz, sonra OK'e bas|Type, then press OK|Écrivez, puis OK|Введите и нажмите OK|输入后按确定|लिखें, फिर OK दबाएँ
+YOK|NONE|ABSENT|НЕТ|无|नहीं
+KIMLIK?|ID?|ID ?|ID?|ID?|ID?
+OKUMA!|READ!|LECTURE !|ЧТЕНИЕ!|读取!|पढ़ना!
+BEKLE|WAIT|ATTENTE|ЖДИТЕ|等待|रुकें
+CANLI|LIVE|ACTIF|РАБОТА|正常|चालू
+DONDU|FROZEN|BLOQUÉ|ЗАВИС|卡住|अटका
+TASMA|OVERFLOW|SATURÉ|ПЕРЕПОЛН.|溢出|अधिक
+Test|Test|Test|Тест|测试|जाँच
+Egilim|Tilt|Angle|Наклон|倾斜|झुकाव
+Pusula|Compass|Boussole|Компас|指南针|कंपास
+Hava|Air|Air|Воздух|气压|हवा
+< Geri|< Back|< Retour|< Назад|< 返回|< वापस
+Tara|Scan|Chercher|Поиск|扫描|खोजें
+Sayac sil|Reset count|Remise à 0|Сброс счёта|清零计数|गिनती मिटाएँ
+Duz kabul|Set level|Mettre à plat|Задать ровно|设为水平|समतल मानें
+Kalibre|Calibrate|Calibrer|Калибр.|校准|अंशांकन
+0 metre|0 metres|0 mètre|0 метров|0米|0 मीटर
+  Veri %-7lu Hata %lu|  Data %-7lu Error %lu|  Reçus %-7lu Err. %lu|  Данные %-7lu Ошибки %lu|  数据 %-7lu 错误 %lu|  डेटा %-7lu त्रुटि %lu
+SCL dusuk: PB8'i kontrol et|SCL low: check PB8|SCL bas : voir PB8|SCL низкий: PB8|SCL低：检查PB8|SCL नीचा: PB8 जाँचें
+SDA dusuk: PB9'u kontrol et|SDA low: check PB9|SDA bas : voir PB9|SDA низкий: PB9|SDA低：检查PB9|SDA नीचा: PB9 जाँचें
+Guc, GND ve SDA/SCL kontrol|Check power, GND, SDA/SCL|Voir alim., GND, SDA/SCL|Питание, GND, SDA/SCL|检查电源、GND、SDA/SCL|बिजली, GND, SDA/SCL जाँचें
+BMP/BME280 farkli surucu|BMP/BME280: other driver|BMP/BME280 : autre pilote|BMP/BME280: иной драйвер|BMP/BME280需其他驱动|BMP/BME280 अन्य ड्राइवर
+Adres var, kimlik farkli|Address found, other ID|Adresse OK, autre ID|Адрес есть, ID другой|有地址，ID不同|पता है, ID अलग
+MPU: 68/69, besleme kontrol|MPU: 68/69, check power|MPU : 68/69, voir alim.|MPU: 68/69, питание|MPU：68/69，查电源|MPU: 68/69, बिजली जाँचें
+Miknatislardan uzaklastir|Keep away from magnets|Éloignez des aimants|Подальше от магнитов|远离磁铁|चुंबक से दूर रखें
+Pusula / AUX hatti kontrol|Check compass / AUX line|Voir boussole / AUX|Проверьте компас / AUX|检查指南针/AUX线|कंपास / AUX जाँचें
+MPU bypass acilamadi|MPU bypass failed|Bypass MPU impossible|MPU bypass не открыт|MPU旁路失败|MPU बाईपास विफल
+Basinc: 77 / baglanti|Pressure: 77 / wiring|Pression : 77 / câblage|Давление: 77 / провода|气压：77 / 接线|दाब: 77 / तार
+3 sensor veri gonderiyor|3 sensors sending data|3 capteurs actifs|3 датчика работают|3个传感器正常|3 सेंसर डेटा भेज रहे
+SDA %d  SCL %d    Tarama %d|SDA %d  SCL %d    Scan %d|SDA %d  SCL %d    Essai %d|SDA %d  SCL %d    Поиск %d|SDA %d  SCL %d    扫描 %d|SDA %d  SCL %d    खोज %d
+Once  %.21s|Before %.21s|Avant  %.21s|До  %.21s|之前  %.21s|पहले  %.21s
+Sonra %.21s|After  %.21s|Après  %.21s|После %.21s|之后  %.21s|बाद  %.21s
+Bypass %s   Kurtarma %d|Bypass %s   Recovery %d|Bypass %s   Reprise %d|Bypass %s   Сбросов %d|旁路%s   恢复%d|बाईपास %s   बहाली %d
+ACIK|ON|OUI|ВКЛ|开|चालू
+Guncel olcum yok|No recent reading|Pas de mesure récente|Нет свежих данных|无最新测量|नया माप नहीं
+Yeniden tarama otomatik|Rescans automatically|Nouvelle recherche auto|Поиск автоматический|自动重新扫描|स्वतः फिर खोज
+X %+4d   Y %+4d derece|X %+4d   Y %+4d deg|X %+4d   Y %+4d deg|X %+4d   Y %+4d град.|X %+4d   Y %+4d 度|X %+4d   Y %+4d डिग्री
+Tum eksenlerde yavas cevir|Turn slowly on all axes|Tournez sur tous les axes|Медленно вращайте|各方向缓慢旋转|सभी दिशाओं में घुमाएँ
+Yatay alan yetersiz|Horizontal field too weak|Champ trop faible|Слабое поле|水平磁场不足|क्षैतिज क्षेत्र कम
+%s %03d derece|%s %03d deg|%s %03d deg|%s %03d град.|%s %03d 度|%s %03d डिग्री
+Manyetik|Magnetic|Magnétique|Магнитный|磁方位|चुंबकीय
+Ham yon|Raw heading|Cap brut|Без поправки|原始方向|कच्ची दिशा
+Bitir icin tekrar dokun|Tap again to finish|Touchez pour finir|Ещё раз: готово|再点击结束|समाप्त को फिर छुएँ
+Duz tut / manyetik yon|Hold flat / magnetic|À plat / magnétique|Ровно / магнитный|放平 / 磁方向|सीधा रखें / चुंबकीय
+Sensor sicakligi|Sensor temperature|Température capteur|Температура датчика|传感器温度|सेंसर तापमान
+Atmosfer basinci|Air pressure|Pression de l'air|Давление воздуха|大气压|वायु दाब
+Referans %d hPa|Reference %d hPa|Référence %d hPa|Опорное %d hPa|参考 %d hPa|संदर्भ %d hPa
+Yaklasik yukseklik %d m|Approx. height %d m|Hauteur approx. %d m|Высота около %d м|高度约%d米|लगभग ऊँचाई %d मी
+Daha fazla cevir|Turn more|Tournez encore|Вращайте ещё|再多转一些|और घुमाएँ
+Hareket|Motion|Mouvement|Движение|运动|गति
+Basinc|Pressure|Pression|Давление|气压|दाब
+Menü|Menu|Menu|Меню|菜单|मेन्यू
+Kronometre|Stopwatch|Chronomètre|Секундомер|秒表|स्टॉपवॉच
+Birimler|Units|Unités|Единицы|单位|इकाइयाँ
+Şifre|PIN|Code|Код|密码|पिन
+Not yaz|Write note|Écrire une note|Заметка|写笔记|नोट लिखें
+Değer|Value|Valeur|Значение|数值|मान
+GPS / Konum|GPS / Location|GPS / Position|GPS / Место|GPS / 位置|GPS / स्थान
+SD Uygulamalar|SD Apps|Applis SD|Приложения SD|SD应用|SD ऐप
+Periyodik Tablo|Periodic Table|Tableau périodique|Таблица Менделеева|元素周期表|आवर्त सारणी
+Dünya Atlası|World Atlas|Atlas du monde|Атлас мира|世界地图集|विश्व एटलस
+Dosyalar|Files|Fichiers|Файлы|文件|फ़ाइलें
+Saat ve Tarih|Time and Date|Heure et date|Время и дата|时间和日期|समय और तारीख
+Birim Çevirici|Unit Converter|Convertisseur|Конвертер|单位换算|इकाई परिवर्तक
+Şifreni gir|Enter PIN|Entrez le code|Введите код|输入密码|पिन डालें
+Mevcut şifre|Current PIN|Code actuel|Текущий код|当前密码|वर्तमान पिन
+Yeni şifre|New PIN|Nouveau code|Новый код|新密码|नया पिन
+Yeni şifreyi tekrarla|Repeat new PIN|Répétez le code|Повторите код|重复新密码|नया पिन दोहराएँ
+Kasa kodu|Vault code|Code du coffre|Код сейфа|保险箱密码|तिजोरी कोड
+Kasa kodu oluştur|Create vault code|Créez un code|Создайте код|创建保险箱密码|तिजोरी कोड बनाएँ
+Kasa kodunu tekrarla|Repeat vault code|Répétez le code|Повторите код|重复保险箱密码|कोड दोहराएँ
+15 saniye bekle|Wait 15 seconds|Attendez 15 s|Ждите 15 секунд|请等15秒|15 सेकंड रुकें
+Hatalı, yine dene|Wrong, try again|Erreur, réessayez|Неверно, ещё раз|错误，请重试|गलत, फिर कोशिश
+Yazmaya başla|Start typing|Commencez à écrire|Начните писать|开始输入|लिखना शुरू करें
+Kasa, geri basınca kaydeder|Vault, saved on back|Coffre, enregistré au retour|Сейф, сохранит при выходе|保险箱，返回时保存|तिजोरी, वापसी पर सहेजे
+İşlemi kontrol et|Check the expression|Vérifiez le calcul|Проверьте выражение|请检查算式|गणना जाँचें
+Sıfıra bölünemez|Cannot divide by zero|Division par zéro|Деление на ноль|不能除以零|शून्य से भाग नहीं
+Sayı ya da parantez sınırı|Number or bracket limit|Limite de nombres|Предел чисел или скобок|数字或括号超限|संख्या या कोष्ठक सीमा
+48 karakter sınırı|48 character limit|Limite de 48 caractères|Предел 48 символов|上限48个字符|48 अक्षर सीमा
+İşlem gir|Enter expression|Entrez un calcul|Введите пример|输入算式|गणना लिखें
+Not %d|Note %d|Note %d|Заметка %d|笔记%d|नोट %d
+Boş, yazmak için dokun|Empty, tap to write|Vide, touchez pour écrire|Пусто, нажмите|空，点击书写|खाली, लिखने को छुएँ
+Tur %d|Lap %d|Tour %d|Круг %d|第%d圈|लैप %d
+Devam|Resume|Reprendre|Далее|继续|जारी
+Tur|Lap|Tour|Круг|计圈|लैप
+Sıfırla|Reset|Remise à zéro|Сброс|重置|रीसेट
+Ortaya dokun: bugün|Tap centre: today|Au centre : aujourd'hui|Центр: сегодня|点中间：今天|बीच में छुएँ: आज
+Tür|Type|Type|Тип|类型|प्रकार
+Kaynak|From|De|Из|从|से
+Hedef|To|Vers|В|到|में
+Sağ/sol değiştir   Bas: Aç|Left/right: change  Press: open|Gauche/droite  Appui : ouvrir|Влево/вправо  Нажать: открыть|左右：更改  按下：打开|बाएँ/दाएँ बदलें  दबाएँ: खोलें
+Mint|Mint|Menthe|Мята|薄荷|पुदीना
+Mavi|Blue|Bleu|Синий|蓝色|नीला
+Bal|Honey|Miel|Мёд|蜜色|शहद
+Lila|Lilac|Lilas|Сирень|淡紫|बकाइन
+Dakika|Minute|Minute|Минута|分钟|मिनट
+Renk|Colour|Couleur|Цвет|颜色|रंग
+Kilit|Lock|Verrou|Блок|锁定|लॉक
+Sağ/sol değiştir|Left/right: change|Gauche/droite : changer|Влево/вправо: изменить|左右更改|बाएँ/दाएँ बदलें
+İşlemci|Processor|Processeur|Процессор|处理器|प्रोसेसर
+Çalışma süresi|Uptime|Temps de marche|Время работы|运行时间|चालू समय
+Kayıt hatası|Save error|Erreur d'enregistrement|Ошибка записи|保存错误|सहेजने में त्रुटि
+Sistem denetleniyor|Checking system|Vérification du système|Проверка системы|系统检查中|सिस्टम की जाँच
+Her şey hazır|Everything is ready|Tout est prêt|Всё готово|一切就绪|सब तैयार है
+Hoş geldiniz|Welcome|Bienvenue|Добро пожаловать|欢迎|स्वागत है
+ESP32 eski: ArmutSes'i yükle|ESP32 old: load ArmutSes|ESP32 ancien : ArmutSes|ESP32 стар: ArmutSes|ESP32旧：刷ArmutSes|ESP32 पुराना: ArmutSes
+ESP32 hattı yok: GP11-GP15|No ESP32 link: GP11-GP15|Pas d'ESP32 : GP11-GP15|Нет ESP32: GP11-GP15|无ESP32线路：GP11-GP15|ESP32 लाइन नहीं: GP11-GP15
+Ocak|January|janvier|января|1月|जनवरी
+Şubat|February|février|февраля|2月|फ़रवरी
+Mart|March|mars|марта|3月|मार्च
+Nisan|April|avril|апреля|4月|अप्रैल
+Mayıs|May|mai|мая|5月|मई
+Haziran|June|juin|июня|6月|जून
+Temmuz|July|juillet|июля|7月|जुलाई
+Ağustos|August|août|августа|8月|अगस्त
+Eylül|September|septembre|сентября|9月|सितंबर
+Ekim|October|octobre|октября|10月|अक्टूबर
+Kasım|November|novembre|ноября|11月|नवंबर
+Aralık|December|décembre|декабря|12月|दिसंबर
+Pazartesi|Monday|lundi|понедельник|星期一|सोमवार
+Salı|Tuesday|mardi|вторник|星期二|मंगलवार
+Çarşamba|Wednesday|mercredi|среда|星期三|बुधवार
+Perşembe|Thursday|jeudi|четверг|星期四|गुरुवार
+Cuma|Friday|vendredi|пятница|星期五|शुक्रवार
+Cumartesi|Saturday|samedi|суббота|星期六|शनिवार
+Pazar|Sunday|dimanche|воскресенье|星期日|रविवार
+Uzunluk|Length|Longueur|Длина|长度|लंबाई
+inç|inch|pouce|дюйм|英寸|इंच
+Kütle|Mass|Masse|Масса|质量|द्रव्यमान
+ton|tonne|tonne|тонна|吨|टन
+Sıcaklık|Temperature|Température|Температура|温度|तापमान
+Celsius|Celsius|Celsius|Цельсий|摄氏度|सेल्सियस
+Fahrenhayt|Fahrenheit|Fahrenheit|Фаренгейт|华氏度|फ़ारेनहाइट
+Kelvin|Kelvin|Kelvin|Кельвин|开尔文|केल्विन
+Alan|Area|Surface|Площадь|面积|क्षेत्रफल
+dönüm|decare|décare|декар|公亩x10|डेकेयर
+Hacim|Volume|Volume|Объём|体积|आयतन
+litre|litre|litre|литр|升|लीटर
+Zaman|Time|Temps|Время|时间|समय
+sn|s|s|с|秒|से
+dk|min|min|мин|分|मि
+saat|hour|heure|час|小时|घंटा
+gün|day|jour|день|天|दिन
+Sınır aşıldı|Out of range|Hors limite|Вне предела|超出范围|सीमा पार
+Kullanılan|Used|Utilisés|Занято|已用|उपयोग में
+Görünen|Visible|Visibles|Видно|可见|दिखते
+Enlem|Latitude|Latitude|Широта|纬度|अक्षांश
+Boylam|Longitude|Longitude|Долгота|经度|देशांतर
+Rakım|Altitude|Altitude|Высота|海拔|ऊँचाई
+%d.%d km/sa|%d.%d km/h|%d.%d km/h|%d.%d км/ч|%d.%d公里/时|%d.%d किमी/घं
+Dünya|World|Monde|Мир|世界|विश्व
+Dünya / GPSM.BIN yok|World / no GPSM.BIN|Monde / sans GPSM.BIN|Мир / нет GPSM.BIN|世界 / 无GPSM.BIN|विश्व / GPSM.BIN नहीं
+İstanbul / ilçeler|Istanbul / districts|Istanbul / districts|Стамбул / районы|伊斯坦布尔 / 区|इस्तांबुल / ज़िले
+Türkiye / iller|Turkey / provinces|Turquie / provinces|Турция / провинции|土耳其 / 省|तुर्की / प्रांत
+Türkiye|Turkey|Turquie|Турция|土耳其|तुर्की
+Geçerli konum bekleniyor|Waiting for a valid position|Attente d'une position|Ожидание координат|等待有效位置|सही स्थान की प्रतीक्षा
+© OpenStreetMap katkıcıları|© OpenStreetMap contributors|© contributeurs OpenStreetMap|© участники OpenStreetMap|© OpenStreetMap贡献者|© OpenStreetMap योगदानकर्ता
+Yukarı / aşağı: ölçek|Up / down: zoom|Haut / bas : zoom|Вверх / вниз: масштаб|上/下：缩放|ऊपर / नीचे: ज़ूम
+Uydu sinyali  /  dB-Hz|Satellite signal  /  dB-Hz|Signal satellite  /  dB-Hz|Сигнал спутн.  /  dB-Hz|卫星信号  /  dB-Hz|उपग्रह सिग्नल  /  dB-Hz
+GSV verisi bekleniyor|Waiting for GSV data|Attente des données GSV|Ожидание данных GSV|等待GSV数据|GSV डेटा की प्रतीक्षा
+Görünen %d  /  İlk 12 uydu|Visible %d  /  First 12|Visibles %d  /  12 premiers|Видно %d  /  Первые 12|可见%d  /  前12颗|दिखते %d  /  पहले 12
+GPS verisi yok / D2|No GPS data / D2|Pas de données GPS / D2|Нет данных GPS / D2|无GPS数据 / D2|GPS डेटा नहीं / D2
+Konum alındı|Position fixed|Position trouvée|Место найдено|已定位|स्थान मिला
+Uydu aranıyor|Searching satellites|Recherche de satellites|Поиск спутников|搜索卫星|उपग्रह खोज रहे
+Durum|Status|État|Статус|状态|स्थिति
+Harita|Map|Carte|Карта|地图|नक्शा
+Uydu|Satellite|Satellite|Спутник|卫星|उपग्रह
+Dizin okunamadı|Cannot read folder|Dossier illisible|Каталог не читается|无法读取目录|फ़ोल्डर नहीं पढ़ा गया
+APPS klasörü yok|No APPS folder|Pas de dossier APPS|Нет папки APPS|没有APPS文件夹|APPS फ़ोल्डर नहीं
+APPS içinde .CEP yok|No .CEP in APPS|Aucun .CEP dans APPS|Нет .CEP в APPS|APPS中没有.CEP|APPS में .CEP नहीं
+Bas: tekrar tara|Press: scan again|Appuyer : rechercher|Нажмите: поиск|按下重新扫描|दबाएँ: फिर खोजें
+Seç: aç     Uzun bas: geri|Tap: open     Hold: back|Toucher : ouvrir  Long : retour|Тап: открыть  Держать: назад|点击：打开  长按：返回|छुएँ: खोलें  दबाए रखें: वापस
+Geçersiz komut|Invalid command|Commande invalide|Неверная команда|无效命令|अमान्य आदेश
+Geçersiz ekran|Invalid screen|Écran invalide|Неверный экран|无效界面|अमान्य स्क्रीन
+Sıfıra bölme|Division by zero|Division par zéro|Деление на ноль|除以零|शून्य से भाग
+Zar aralığı hatalı|Bad dice range|Plage de dé invalide|Неверный диапазон|骰子范围错误|पासा सीमा गलत
+Bozuk / uyumsuz paket|Broken / wrong package|Paquet invalide|Пакет повреждён|包损坏或不兼容|खराब / असंगत पैकेज
+Joystick ayarı|Joystick setup|Réglage du joystick|Настройка джойстика|摇杆设置|जॉयस्टिक सेटिंग
+Geçmek için dokun|Tap to skip|Touchez pour passer|Нажмите: пропуск|点击跳过|छोड़ने को छुएँ
+YUKARI it|Push UP|Poussez en HAUT|Двигайте ВВЕРХ|向上推|ऊपर धकेलें
+Tamam, bırak|OK, release|OK, relâchez|Хорошо, отпустите|好，松开|ठीक, छोड़ें
+SAĞA it|Push RIGHT|Poussez à DROITE|Двигайте ВПРАВО|向右推|दाएँ धकेलें
+Tekrar deneyelim|Let's try again|Recommençons|Попробуем ещё раз|再试一次|फिर कोशिश करें
+microSD kartı kontrol et|Check the microSD card|Vérifiez la microSD|Проверьте microSD|请检查microSD卡|microSD कार्ड जाँचें
+FAT32 ya da exFAT gerekli|FAT32 or exFAT required|FAT32 ou exFAT requis|Нужен FAT32 или exFAT|需要FAT32或exFAT|FAT32 या exFAT चाहिए
+WIKI.BIN bulunamadı|WIKI.BIN not found|WIKI.BIN introuvable|WIKI.BIN не найден|找不到WIKI.BIN|WIKI.BIN नहीं मिला
+Dosya fazla parçalı|File too fragmented|Fichier trop fragmenté|Файл фрагментирован|文件碎片过多|फ़ाइल बहुत बिखरी
+Kart okuma hatası|Card read error|Erreur de lecture|Ошибка чтения карты|读卡错误|कार्ड पढ़ने में त्रुटि
+WIKI.BIN geçersiz|WIKI.BIN invalid|WIKI.BIN invalide|WIKI.BIN неверен|WIKI.BIN无效|WIKI.BIN अमान्य
+Tekrar dene|Try again|Réessayer|Ещё раз|重试|फिर कोशिश
+%lu madde|%lu articles|%lu articles|Статей: %lu|%lu个条目|%lu लेख
+Başlık ara|Search title|Chercher un titre|Поиск заголовка|搜索标题|शीर्षक खोजें
+Sonuç bulunamadı|No results|Aucun résultat|Ничего не найдено|没有结果|कोई परिणाम नहीं
+Kart okunuyor|Reading card|Lecture de la carte|Чтение карты|正在读卡|कार्ड पढ़ रहे हैं
+Ara|Search|Chercher|Поиск|搜索|खोजें
+Resim boyutu hatali|Bad picture size|Taille d'image invalide|Неверный размер фото|图片尺寸错误|चित्र आकार गलत
+S3 yok / SPI3 kontrol et|No S3 / check SPI3|Pas de S3 / voir SPI3|Нет S3 / проверьте SPI3|无S3 / 检查SPI3|S3 नहीं / SPI3 जाँचें
+PIC dosyasi bulunamadi|PIC file not found|Fichier PIC introuvable|Файл PIC не найден|找不到PIC文件|PIC फ़ाइल नहीं मिली
+Resim dosyasi hatali|Bad picture file|Fichier image invalide|Плохой файл фото|图片文件错误|चित्र फ़ाइल खराब
+S3 baslatma hatasi|S3 start error|Erreur démarrage S3|Ошибка запуска S3|S3启动错误|S3 आरंभ त्रुटि
+SD resim okuma hatasi|SD picture read error|Erreur lecture image SD|Ошибка чтения фото|SD图片读取错误|SD चित्र पढ़ने में त्रुटि
+SPI3 aktarim hatasi|SPI3 transfer error|Erreur transfert SPI3|Ошибка передачи SPI3|SPI3传输错误|SPI3 स्थानांतरण त्रुटि
+JPEG / S3 hatasi|JPEG / S3 error|Erreur JPEG / S3|Ошибка JPEG / S3|JPEG / S3错误|JPEG / S3 त्रुटि
+SPI3 piksel hatasi|SPI3 pixel error|Erreur pixel SPI3|Ошибка пикселей SPI3|SPI3像素错误|SPI3 पिक्सेल त्रुटि
+Metne dön|Back to text|Retour au texte|К тексту|返回正文|पाठ पर वापस
+Sistem %d/2|System %d/2|Système %d/2|Система %d/2|系统 %d/2|सिस्टम %d/2
+Boş RAM|Free RAM|RAM libre|Свободно RAM|可用RAM|खाली RAM
+Boş PSRAM|Free PSRAM|PSRAM libre|Свободно PSRAM|可用PSRAM|खाली PSRAM
+Program|Program|Programme|Программа|程序|प्रोग्राम
+Çip sıcaklığı|Chip temp.|Température puce|Температура чипа|芯片温度|चिप तापमान
+Son açılış|Last start|Dernier démarrage|Причина запуска|上次启动|पिछली शुरुआत
+Güç verildi|Power on|Mise sous tension|Включение|通电|बिजली चालू
+Voltaj düştü|Voltage dropped|Chute de tension|Просело питание|电压过低|वोल्टेज गिरा
+Program hatası|Program error|Erreur programme|Сбой программы|程序错误|प्रोग्राम त्रुटि
+Yeniden başlatıldı|Restarted|Redémarré|Перезапуск|已重启|पुनः आरंभ
+Sürüm|Version|Version|Версия|版本|संस्करण
+Dil seçimi|Language|Langue|Язык|语言|भाषा
+Dil yükleniyor|Installing language|Installation|Установка языка|正在安装语言|भाषा लग रही है
+Dil yüklenemedi|Language not installed|Échec d'installation|Язык не установлен|语言安装失败|भाषा नहीं लगी
+Dil yükleniyor %%%d|Installing language %%%d|Installation %%%d|Установка языка %%%d|正在安装语言 %%%d|भाषा लग रही है %%%d
+Türkçe|Turkish|Turc|Турецкий|土耳其语|तुर्की
+İngilizce|English|Anglais|Английский|英语|अंग्रेज़ी
+Fransızca|French|Français|Французский|法语|फ़्रेंच
+Rusça|Russian|Russe|Русский|俄语|रूसी
+Çince|Chinese|Chinois|Китайский|中文|चीनी
+Hintçe|Hindi|Hindi|Хинди|印地语|हिन्दी
+Kelime kelime çeviri|Word by word|Mot à mot|Дословно|逐词翻译|शब्दशः अनुवाद
+Yalnızca Türkçe|Turkish only|En turc seulement|Только на турецком|仅土耳其语|केवल तुर्की में
+Bağlı|Connected|Connecté|Подключён|已连接|जुड़ा हुआ
+Bağlı değil|Not connected|Non connecté|Не подключён|未连接|जुड़ा नहीं

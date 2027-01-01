@@ -1,0 +1,302 @@
+# türkçe|en|fr|ru|zh|hi
+Sil|Delete|Effacer|Удалить|删除|मिटाएँ
+boşluk|space|espace|пробел|空格|स्पेस
+Tamam|OK|OK|ОК|确定|ठीक
+Yeni ekle|Add new|Ajouter|Добавить|新增|नया जोड़ें
+tamam|done|fini|готово|完成|पूरा
+Yapılacaklar|To-do|Tâches|Задачи|待办|कार्य सूची
+Yapılacak iş|Task|Tâche|Задача|任务|कार्य
+Tamamlananlar silindi|Done items deleted|Tâches finies effacées|Готовые удалены|已删除完成项|पूरे कार्य मिटाए
+%%%d okundu|%%%d read|%%%d lu|%%%d прочитано|已读 %%%d|%%%d पढ़ा
+Kitaplık|Library|Bibliothèque|Библиотека|书架|पुस्तकालय
+SD kart okunamadı|Cannot read SD card|Carte SD illisible|SD не читается|无法读取SD卡|SD कार्ड नहीं पढ़ा गया
+Kitap yok|No books|Aucun livre|Нет книг|没有书|कोई किताब नहीं
+Kartı kontrol et|Check the card|Vérifiez la carte|Проверьте карту|请检查卡|कार्ड जाँचें
+KITAP klasörüne TXT koy|Put TXT in KITAP folder|TXT dans le dossier KITAP|TXT в папку KITAP|TXT放入KITAP文件夹|KITAP फ़ोल्डर में TXT रखें
+SD okuma hatası|SD read error|Erreur de lecture SD|Ошибка чтения SD|SD读取错误|SD पढ़ने में त्रुटि
+Dosya okunamadı|Cannot read file|Fichier illisible|Файл не читается|无法读取文件|फ़ाइल नहीं पढ़ी गई
+Acil çağrı 112|Emergency 112|Urgences 112|Экстренный 112|紧急电话 112|आपातकाल 112
+Zehir danışma 114 (UZEM)|Poison line 114 (Turkey)|Antipoison 114 (Turquie)|Отравления 114 (Турция)|中毒咨询114(土耳其)|विष सहायता 114 (तुर्की)
+Dokun, yaz|Tap to write|Toucher pour écrire|Нажмите, пишите|点击填写|छूकर लिखें
+Konum için GPS bekleniyor|Waiting for GPS|Attente du GPS|Ожидание GPS|等待GPS定位|GPS की प्रतीक्षा
+Kapat|Close|Fermer|Закрыть|关闭|बंद करें
+Siren|Siren|Sirène|Сирена|警报|सायरन
+Yardım iste|Call for help|Demander de l'aide|Позвать на помощь|求助|मदद माँगें
+Acil bilgin|Emergency info|Infos d'urgence|Данные для врачей|急救信息|आपात जानकारी
+Yazım|My text|Mon texte|Мой текст|我的文字|मेरा पाठ
+Konumum|My location|Ma position|Моё место|我的位置|मेरा स्थान
+Not 1|Note 1|Note 1|Заметка 1|笔记1|नोट 1
+Not 2|Note 2|Note 2|Заметка 2|笔记2|नोट 2
+Not 3|Note 3|Note 3|Заметка 3|笔记3|नोट 3
+Not 4|Note 4|Note 4|Заметка 4|笔记4|नोट 4
+QR Kod|QR Code|Code QR|QR-код|二维码|QR कोड
+Yazı çok uzun|Text too long|Texte trop long|Текст слишком длинный|文字太长|पाठ बहुत लंबा
+GPS konumu bekleniyor|Waiting for GPS position|Attente de position GPS|Ожидание координат|等待GPS位置|GPS स्थान की प्रतीक्षा
+Sağ üstten yazı yaz|Write text at top right|Écrire en haut à droite|Введите текст справа вверху|点右上角输入文字|ऊपर दाएँ से लिखें
+Telefon kamerasıyla okut|Scan with phone camera|Scannez avec le téléphone|Сканируйте телефоном|用手机相机扫描|फ़ोन कैमरे से स्कैन करें
+QR yazısı|QR text|Texte du QR|Текст QR|二维码文字|QR पाठ
+Sinüs|Sine|Sinus|Синус|正弦|साइन
+Kare|Square|Carré|Квадрат|方波|वर्ग
+Üçgen|Triangle|Triangle|Треугольник|三角波|त्रिकोण
+Ton ve Metronom|Tone and Metronome|Son et métronome|Тон и метроном|音调与节拍器|टोन और मेट्रोनोम
+Ton|Tone|Son|Тон|音调|टोन
+Metronom|Metronome|Métronome|Метроном|节拍器|मेट्रोनोम
+vuruş / dakika|beats / minute|battements / min|ударов / мин|拍/分钟|बीट / मिनट
+Durdur|Stop|Arrêter|Стоп|停止|रोकें
+Başlat|Start|Démarrer|Старт|开始|शुरू
+Fotoğrafım|My photo|Ma photo|Моё фото|我的照片|मेरी फ़ोटो
+Seç|Select|Choisir|Выбрать|选择|चुनें
+Fener|Torch|Lampe|Фонарь|手电筒|टॉर्च
+Kilitle|Lock|Verrouiller|Блок|锁定|लॉक
+Uyu|Sleep|Veille|Сон|休眠|सुलाएँ
+Ayarlar|Settings|Réglages|Настройки|设置|सेटिंग
+Kapatmak için yukarı kaydır|Swipe up to close|Glissez vers le haut|Смахните вверх|向上滑动关闭|बंद करने को ऊपर खींचें
+Duvar kâğıdı|Wallpaper|Fond d'écran|Обои|壁纸|वॉलपेपर
+Vurgu rengi|Accent colour|Couleur d'accent|Цвет акцента|强调色|मुख्य रंग
+Parlaklık|Brightness|Luminosité|Яркость|亮度|चमक
+Ekran kapanması|Screen off|Extinction écran|Отключение экрана|自动熄屏|स्क्रीन बंद होना
+Otomatik kilit|Auto lock|Verrou auto|Автоблокировка|自动锁定|स्वतः लॉक
+Şifre iste|Ask for PIN|Demander le code|Запрос кода|需要密码|पिन पूछें
+Kapalıysa dokununca açılır|If off, tap to unlock|Sinon, touchez pour ouvrir|Если выкл., касанием|关闭后点击即可解锁|बंद हो तो छूने से खुले
+Şifreyi değiştir|Change PIN|Changer le code|Сменить код|更改密码|पिन बदलें
+4 hane|4 digits|4 chiffres|4 цифры|4位数字|4 अंक
+Saat ve tarih|Time and date|Heure et date|Время и дата|时间和日期|समय और तारीख
+Saati GPS'ten al|Time from GPS|Heure par GPS|Время по GPS|从GPS获取时间|GPS से समय
+Türkiye saati (UTC+3)|Turkey time (UTC+3)|Heure turque (UTC+3)|Время Турции (UTC+3)|土耳其时间(UTC+3)|तुर्की समय (UTC+3)
+Dokunma sesi|Touch sound|Son des touches|Звук касаний|触摸音|स्पर्श ध्वनि
+Animasyon|Animation|Animation|Анимация|动画|एनिमेशन
+Hızlı ekran|Fast screen|Écran rapide|Быстрый экран|快速屏幕|तेज़ स्क्रीन
+Bozulma olursa kapat|Turn off if it glitches|Couper si défauts|Выкл. при помехах|若花屏请关闭|गड़बड़ हो तो बंद करें
+Dokunmatik ayarı|Touch calibration|Calibrage tactile|Калибровка касаний|触摸校准|स्पर्श अंशांकन
+Üç noktaya dokun|Tap the points|Touchez les points|Коснитесь точек|点击各点|बिंदुओं को छुएँ
+Joystick yönü|Joystick direction|Sens du joystick|Направление джойстика|摇杆方向|जॉयस्टिक दिशा
+Yeniden öğret|Teach again|Réapprendre|Обучить заново|重新学习|फिर सिखाएँ
+Adım sayar|Step counter|Podomètre|Шагомер|计步器|कदम गिनती
+HW-290 ile|With HW-290|Avec HW-290|Через HW-290|使用HW-290|HW-290 से
+Kablo testi|Wiring test|Test de câblage|Проверка проводов|接线测试|तार जाँच
+Kontak, ses ve modüller|Ignition, sound, modules|Contact, son, modules|Зажигание, звук, модули|开关、声音和模块|इग्निशन, ध्वनि, मॉड्यूल
+Sistem bilgisi|System info|Infos système|О системе|系统信息|सिस्टम जानकारी
+Görüntü düzgün mü?|Is the picture OK?|L'image est bonne ?|Изображение в порядке?|画面正常吗?|चित्र ठीक है?
+%d sn sonra geri döner|Reverts in %d s|Retour dans %d s|Возврат через %d с|%d秒后恢复|%d से में वापस
+Evet, böyle kalsın|Yes, keep it|Oui, garder|Да, оставить|是，保持|हाँ, रखें
+Çekmece|Drawer|Tiroir|Меню|抽屉|ड्रॉअर
+Videolar|Videos|Vidéos|Видео|视频|वीडियो
+Oynat|Play|Lire|Пуск|播放|चलाएँ
+Müzik|Music|Musique|Музыка|音乐|संगीत
+Galeri|Gallery|Galerie|Галерея|相册|गैलरी
+Resim|Picture|Image|Картинка|图片|चित्र
+Oku|Read|Lire|Читать|阅读|पढ़ें
+Saat|Clock|Heure|Часы|时钟|घड़ी
+Alarm|Alarm|Alarme|Будильник|闹钟|अलार्म
+Eve Dön|Go Home|Retour|Домой|回家|घर वापसी
+Hız|Speed|Vitesse|Скорость|速度|गति
+Adım|Steps|Pas|Шаги|步数|कदम
+QR|QR|QR|QR|二维码|QR
+Gün Say|Days|Jours|Дни|倒数日|दिन गिनें
+Duvar|Wallpaper|Fond|Обои|壁纸|वॉलपेपर
+Widget|Widget|Widget|Виджет|小组件|विजेट
+Mesaj|Chat|Messages|Чат|消息|संदेश
+Telsiz|Radio|Radio|Рация|对讲机|वॉकी-टॉकी
+Telefon|Phone|Téléphone|Телефон|手机|फ़ोन
+İlk Yardım|First Aid|Secours|Помощь|急救|प्राथमिक उपचार
+Kartlar|Cards|Cartes|Карточки|卡片|कार्ड
+Kaydedici|Recorder|Dictaphone|Диктофон|录音机|रिकॉर्डर
+Yürüyüş|Walk|Marche|Прогулка|步行|पैदल
+Klavye|Keyboard|Clavier|Клавиатура|键盘|कीबोर्ड
+Panel|Panel|Panneau|Панель|面板|पैनल
+%s yardım istiyor|%s needs help|%s demande de l'aide|%s просит помощи|%s 求助|%s को मदद चाहिए
+%d yeni mesaj|%d new messages|%d nouveaux messages|Новых: %d|%d条新消息|%d नए संदेश
+Yürüyüş %s|Walk %s|Marche %s|Прогулка %s|步行 %s|पैदल %s
+%lu adım|%lu steps|%lu pas|Шагов: %lu|%lu步|%lu कदम
+Açmak için kaydır ya da dokun|Swipe or tap to unlock|Glissez ou touchez|Смахните или коснитесь|滑动或点击解锁|खोलने को खींचें या छुएँ
+Dosya bulunamadı|File not found|Fichier introuvable|Файл не найден|找不到文件|फ़ाइल नहीं मिली
+Kısayol yeri dolu|No room for shortcut|Raccourcis pleins|Ярлыки заполнены|快捷方式已满|शॉर्टकट भर गए
+Ana ekrana eklendi|Added to home|Ajouté à l'accueil|Добавлено на экран|已添加到主屏|होम पर जोड़ा गया
+Ana ekranda yer yok|Home screen is full|Accueil plein|Нет места на экране|主屏已满|होम पर जगह नहीं
+Çalıyor|Playing|Lecture|Играет|正在播放|चल रहा है
+ESP32 eski, onu da yükle|ESP32 outdated, update it|ESP32 ancien, à mettre à jour|ESP32 устарел, обновите|ESP32版本旧，请更新|ESP32 पुराना, अपडेट करें
+ESP32 yok, Kablo testine bak|No ESP32, see Wiring test|Pas d'ESP32, voir câblage|Нет ESP32, см. провода|无ESP32，看接线测试|ESP32 नहीं, तार जाँचें
+Eklenecek uygulama|Choose an app to add|Appli à ajouter|Какое добавить|选择要添加的应用|जोड़ने को ऐप चुनें
+Tüm uygulamalar|All apps|Applis|Приложения|所有应用|सभी ऐप
+basılı tut: ekle|hold: add|maintenir : ajouter|держать: добавить|长按添加|दबाए रखें: जोड़ें
+8 simge yeri açılır|Frees 8 icon slots|Libère 8 places|Освободит 8 мест|腾出8个图标位|8 आइकन जगह खुले
+Widget seç|Choose widget|Choisir un widget|Выбор виджета|选择小组件|विजेट चुनें
+Kaldırmak için bırak|Drop to remove|Lâcher pour retirer|Отпустите: убрать|松开以移除|हटाने को छोड़ें
+Yeni yerini seç|Choose new place|Choisir la place|Выберите место|选择新位置|नई जगह चुनें
+Aç|Open|Ouvrir|Открыть|打开|खोलें
+Taşı|Move|Déplacer|Переместить|移动|खिसकाएँ
+Kaldır|Remove|Retirer|Убрать|移除|हटाएँ
+Uygulama ekle|Add app|Ajouter une appli|Добавить|添加应用|ऐप जोड़ें
+Düzeni sıfırla|Reset layout|Réinitialiser|Сбросить вид|重置布局|लेआउट रीसेट
+Ana ekrandan kaldırıldı|Removed from home|Retiré de l'accueil|Убрано с экрана|已从主屏移除|होम से हटाया गया
+Deneniyor|Trying|Essai|Проверка|测试中|जाँच रहे हैं
+Çalışıyor|Working|Fonctionne|Работает|正常|काम कर रहा है
+ESP32 eski, ArmutSes'i yükle|ESP32 old, load ArmutSes|ESP32 ancien : ArmutSes|ESP32 стар: ArmutSes|ESP32旧，刷ArmutSes|ESP32 पुराना: ArmutSes
+GP11-GP15 ve GND'ye bak|Check GP11-GP15 and GND|Voir GP11-GP15 et GND|Проверьте GP11-GP15, GND|检查GP11-GP15和GND|GP11-GP15 व GND जाँचें
+Bekliyor|Waiting|Attente|Ожидание|等待|प्रतीक्षा
+PB14 ile yer değişmiş|Swapped with PB14|Inversé avec PB14|Перепутан с PB14|与PB14接反|PB14 से अदला-बदली
+Hep açık, kısa devre olabilir|Always on, maybe shorted|Toujours actif, court-circuit ?|Всегда вкл., замыкание?|常通，可能短路|हमेशा चालू, शॉर्ट हो सकता है
+Kopuk ya da yanlış yerde|Loose or misplaced|Coupé ou mal placé|Обрыв или не там|断开或接错|टूटा या गलत जगह
+PB12 ile yer değişmiş|Swapped with PB12|Inversé avec PB12|Перепутан с PB12|与PB12接反|PB12 से अदला-बदली
+Bilinmiyor|Unknown|Inconnu|Неизвестно|未知|अज्ञात
+Uçlar birleşik|Contacts closed|Contacts fermés|Замкнуто|触点闭合|संपर्क जुड़े
+Uçlar ayrık|Contacts open|Contacts ouverts|Разомкнуто|触点断开|संपर्क खुले
+X ve Y 0: 3.3V gelmiyor|X and Y 0: no 3.3V|X et Y 0 : pas de 3.3V|X и Y 0: нет 3.3V|X和Y为0：无3.3V|X व Y 0: 3.3V नहीं
+X ve Y en üstte: GND kopuk|X and Y max: GND loose|X et Y max : GND coupé|X и Y макс.: обрыв GND|X和Y最大：GND断开|X व Y अधिकतम: GND टूटा
+basılı|pressed|appuyé|нажат|按下|दबा हुआ
+  kol ortada değil|  stick off centre|  manche décentré|  не по центру|  摇杆不居中|  बीच में नहीं
+Veri geliyor|Receiving data|Données reçues|Данные идут|有数据|डेटा आ रहा है
+Veri bozuk, hız deneniyor|Bad data, trying speeds|Données erronées, essai|Сбой данных, подбор|数据错误，尝试速率|डेटा खराब, गति जाँच
+Veri yok: TX/RX ters olabilir|No data: TX/RX swapped?|Rien : TX/RX inversés ?|Нет данных: TX/RX?|无数据：TX/RX反了?|डेटा नहीं: TX/RX उलटे?
+Hat 0: VCC, GND, TX'e bak|Line 0: check VCC, GND, TX|Ligne 0 : VCC, GND, TX|Линия 0: VCC, GND, TX|线路0：查VCC GND TX|लाइन 0: VCC, GND, TX जाँचें
+İvme var  Pusula %s  Basınç %s|Accel OK  Compass %s  Press. %s|Accél. OK  Boussole %s  Pression %s|Аксел. есть  Компас %s  Давл. %s|加速度有  指南针%s  气压%s|त्वरण है  कंपास %s  दाब %s
+var|yes|oui|есть|有|है
+yok|no|non|нет|无|नहीं
+Hatlar 0: 3.3V gelmiyor|Lines 0: no 3.3V|Lignes 0 : pas de 3.3V|Линии 0: нет 3.3V|线路0：无3.3V|लाइनें 0: 3.3V नहीं
+SDA 0: PB9 kablosuna bak|SDA 0: check PB9 wire|SDA 0 : voir fil PB9|SDA 0: провод PB9|SDA 0：检查PB9线|SDA 0: PB9 तार देखें
+SCL 0: PB8 kablosuna bak|SCL 0: check PB8 wire|SCL 0 : voir fil PB8|SCL 0: провод PB8|SCL 0：检查PB8线|SCL 0: PB8 तार देखें
+Farklı ivme çipi: %02X|Other accel chip: %02X|Autre accéléromètre : %02X|Другой чип: %02X|其他加速度芯片: %02X|अन्य त्वरण चिप: %02X
+Cevap yok: SDA/SCL ters mi?|No reply: SDA/SCL swapped?|Rien : SDA/SCL inversés ?|Нет ответа: SDA/SCL?|无应答：SDA/SCL反了?|उत्तर नहीं: SDA/SCL उलटे?
+Veri hattı|Data link|Liaison données|Линия данных|数据线|डेटा लाइन
+PB12 - GP8  kontak|PB12 - GP8  ignition|PB12 - GP8  contact|PB12 - GP8  зажигание|PB12 - GP8  开关|PB12 - GP8  इग्निशन
+PB14 - GP9  ses bitti|PB14 - GP9  sound done|PB14 - GP9  son fini|PB14 - GP9  звук готов|PB14 - GP9  声音结束|PB14 - GP9  ध्वनि समाप्त
+PB13 - GP10  ses iste|PB13 - GP10  sound request|PB13 - GP10  demande son|PB13 - GP10  запрос звука|PB13 - GP10  请求声音|PB13 - GP10  ध्वनि माँग
+Anahtar  GP7 - GND|Switch  GP7 - GND|Interrupteur  GP7 - GND|Ключ  GP7 - GND|开关  GP7 - GND|स्विच  GP7 - GND
+HW-290  ivme ve pusula|HW-290  accel and compass|HW-290  accél. et boussole|HW-290  аксел. и компас|HW-290  加速度和指南针|HW-290  त्वरण और कंपास
+Joystick|Joystick|Joystick|Джойстик|摇杆|जॉयस्टिक
+Kontak: ters|Ignition: inverted|Contact : inversé|Зажигание: обратн.|开关：反向|इग्निशन: उलटा
+Kontak: düz|Ignition: OK|Contact : normal|Зажигание: прям.|开关：正常|इग्निशन: सीधा
+Sesi dene|Test sound|Tester le son|Проверить звук|测试声音|ध्वनि जाँचें
+İyiyim, merak etme|I'm fine, don't worry|Je vais bien|Я в порядке|我很好，别担心|मैं ठीक हूँ
+Geliyorum|I'm coming|J'arrive|Я иду|我来了|आ रहा हूँ
+Neredesin?|Where are you?|Où es-tu ?|Где ты?|你在哪?|कहाँ हो?
+Bekle beni|Wait for me|Attends-moi|Подожди меня|等等我|मेरा इंतज़ार करो
+Hayır|No|Non|Нет|不|नहीं
+Buluşma yerindeyim|I'm at the meeting point|Je suis au rendez-vous|Я на месте встречи|我在集合点|मैं मिलने की जगह हूँ
+Eve dönüyorum|I'm going home|Je rentre|Иду домой|我回家了|घर जा रहा हूँ
+Pilim az kaldı|My battery is low|Batterie faible|Мало заряда|我快没电了|बैटरी कम है
+Yardıma ihtiyacım var|I need help|J'ai besoin d'aide|Мне нужна помощь|我需要帮助|मुझे मदद चाहिए
+Kapalı, ayarlardan aç|Off, turn on in settings|Désactivé, voir réglages|Выкл., включите в настройках|已关闭，请在设置中打开|बंद है, सेटिंग से खोलें
+Açılıyor|Opening|Ouverture|Открытие|正在打开|खुल रहा है
+ESP32 cevap vermiyor|ESP32 not responding|ESP32 ne répond pas|ESP32 не отвечает|ESP32无响应|ESP32 जवाब नहीं दे रहा
+%d kişi yakında|%d people nearby|%d personnes proches|Рядом: %d|附近%d人|%d लोग पास में
+Yakında kimse yok|Nobody nearby|Personne à proximité|Рядом никого|附近没人|पास में कोई नहीं
+Henüz mesaj yok|No messages yet|Aucun message|Пока нет сообщений|还没有消息|अभी कोई संदेश नहीं
+Aynı oda şifresini yazan|You can chat with devices|Vous parlez aux appareils|Связь с устройствами,|可与使用相同房间密码|समान कमरा पासवर्ड वाले
+cihazlarla konuşursun.|using the same room password.|avec le même mot de passe.|у которых тот же пароль.|的设备聊天。|उपकरणों से बात करें।
+Konumun eklendi|Location attached|Position ajoutée|Место добавлено|已附加位置|स्थान जोड़ा गया
+Konum: yol göster|Location: show the way|Position : itinéraire|Место: показать путь|位置：导航|स्थान: रास्ता दिखाएँ
+Yaz|Write|Écrire|Писать|书写|लिखें
+Hazır|Ready|Prêt|Готово|就绪|तैयार
+Konum|Location|Position|Место|位置|स्थान
+Kişiler|People|Contacts|Люди|联系人|लोग
+Adsız|No name|Sans nom|Без имени|无名|बेनाम
+çok yakın|very close|très proche|очень близко|很近|बहुत पास
+yakın|close|proche|близко|近|पास
+uzak|far|loin|далеко|远|दूर
+sınırda|at the limit|à la limite|на пределе|边缘|सीमा पर
+%s, yolu göster|%s, show the way|%s, itinéraire|%s, показать путь|%s，导航|%s, रास्ता दिखाएँ
+Sinyal %s, %lu sn önce|Signal %s, %lu s ago|Signal %s, il y a %lu s|Сигнал %s, %lu с назад|信号%s，%lu秒前|सिग्नल %s, %lu से पहले
+Oda şifresi|Room password|Mot de passe|Пароль комнаты|房间密码|कमरे का पासवर्ड
+Mesaj ve telsiz|Chat and radio|Messages et radio|Чат и рация|消息和对讲|संदेश और रेडियो
+Konum paylaş|Share location|Partager la position|Делиться местом|共享位置|स्थान साझा करें
+Radyo açık kalır|Radio stays on|La radio reste active|Радио остаётся вкл.|无线保持开启|रेडियो चालू रहेगा
+Odadakiler görür|Seen by the room|Visible par le groupe|Видят в комнате|房间成员可见|कमरे वाले देखेंगे
+Hazır mesajlar|Quick messages|Messages rapides|Быстрые ответы|快捷消息|तैयार संदेश
+Yakındakiler|Nearby|À proximité|Рядом|附近的人|पास के लोग
+Mesaj ayarları|Chat settings|Réglages messages|Настройки чата|消息设置|संदेश सेटिंग
+Aynı oda şifresini yazan cihazlar|Devices with the same password|Les appareils au même mot de passe|Устройства с одним паролем|相同房间密码的设备|समान पासवर्ड वाले उपकरण
+birbirini duyar. Uzun bir şifre seç,|hear each other. Pick a long one|s'entendent. Choisissez-le long,|слышат друг друга. Длинный|可以互通。请设长密码，|एक-दूसरे को सुनते हैं। लंबा रखें,
+başkası tahmin edemesin.|so nobody can guess it.|pour qu'on ne le devine pas.|пароль сложнее угадать.|以免被他人猜到。|ताकि कोई अनुमान न लगाए।
+Diğer cihaz açık ve aynı odada mı?|Is the other device on, same room?|L'autre appareil est-il allumé ?|Другое устройство включено?|另一台设备开着且同房间?|दूसरा उपकरण चालू है?
+Buradayım|I'm here|Je suis ici|Я здесь|我在这里|मैं यहाँ हूँ
+Konumu bilinmiyor|Location unknown|Position inconnue|Место неизвестно|位置未知|स्थान अज्ञात
+Adın|Your name|Votre nom|Ваше имя|你的名字|आपका नाम
+Önce ad ve şifre yaz|Enter name and password first|Entrez nom et mot de passe|Введите имя и пароль|请先输入名字和密码|पहले नाम व पासवर्ड लिखें
+Önce Mesaj ayarlarını aç|Open Chat settings first|Ouvrez d'abord les réglages|Сначала настройки чата|请先打开消息设置|पहले संदेश सेटिंग खोलें
+Yardıma ihtiyacım var! %s|I need help! %s|J'ai besoin d'aide ! %s|Мне нужна помощь! %s|我需要帮助! %s|मुझे मदद चाहिए! %s
+Yardım çağrısı gönderildi|Help call sent|Appel à l'aide envoyé|Сигнал отправлен|求助已发送|मदद की पुकार भेजी
+Gönderilemedi|Could not send|Envoi impossible|Не отправлено|发送失败|नहीं भेजा जा सका
+Bağlanıyor|Connecting|Connexion|Соединение|连接中|जुड़ रहा है
+Konuşuyorsun|You are talking|Vous parlez|Вы говорите|你在说话|आप बोल रहे हैं
+Dinliyorsun|You are listening|Vous écoutez|Вы слушаете|你在收听|आप सुन रहे हैं
+Basılı tut|Hold|Maintenir|Держите|按住|दबाए रखें
+bırakınca biter|release to stop|lâcher pour finir|отпустите: конец|松开结束|छोड़ने पर समाप्त
+ve konuş|and talk|et parlez|и говорите|并说话|और बोलें
+Mikrofon yok, yalnız dinlersin|No microphone, listen only|Pas de micro, écoute seule|Нет микрофона, только приём|无麦克风，只能收听|माइक नहीं, केवल सुनें
+Aynı anda bir kişi konuşur|One person talks at a time|Une personne à la fois|Говорит один человек|一次只能一人说话|एक बार में एक बोले
+Ses için sesi hızlı panelden aç|Raise volume in quick panel|Montez le son dans le panneau|Звук - в быстрой панели|在快捷面板调高音量|पैनल से आवाज़ बढ़ाएँ
+Ağ açılıyor|Starting network|Ouverture du réseau|Запуск сети|正在开启网络|नेटवर्क खुल रहा है
+Dosya geliyor|Receiving file|Réception du fichier|Приём файла|正在接收文件|फ़ाइल आ रही है
+Telefona gidiyor|Sending to phone|Envoi au téléphone|Отправка на телефон|正在发送到手机|फ़ोन पर जा रही है
+Bu ekrandan çıkma|Stay on this screen|Restez sur cet écran|Не закрывайте экран|请勿离开此界面|इस स्क्रीन पर रहें
+Telefondan çalıyor|Playing from phone|Lecture du téléphone|Играет с телефона|正在播放手机音乐|फ़ोन से बज रहा है
+2. Bunu da okut, sayfa açılsın|2. Scan this to open the page|2. Scannez pour ouvrir la page|2. Скан - откроет страницу|2. 再扫此码打开网页|2. पेज खोलने को स्कैन करें
+1. Telefonun kamerasıyla okut|1. Scan with your phone camera|1. Scannez avec le téléphone|1. Сканируйте телефоном|1. 用手机相机扫描|1. फ़ोन कैमरे से स्कैन करें
+ya da tarayıcıya yaz:|or type in the browser:|ou dans le navigateur :|или введите в браузере:|或在浏览器输入：|या ब्राउज़र में लिखें:
+Ağ: Ilter-%04lu|Network: Ilter-%04lu|Réseau : Ilter-%04lu|Сеть: Ilter-%04lu|网络：Ilter-%04lu|नेटवर्क: Ilter-%04lu
+Şifre: %s|Password: %s|Mot de passe : %s|Пароль: %s|密码：%s|पासवर्ड: %s
+Ağ kodunu göster|Show network code|Code du réseau|Код сети|显示网络码|नेटवर्क कोड दिखाएँ
+Sayfa kodunu göster|Show page code|Code de la page|Код страницы|显示网页码|पेज कोड दिखाएँ
+Kart hatası|Card error|Erreur de carte|Ошибка карты|卡错误|कार्ड त्रुटि
+Aktarım hatası|Transfer error|Erreur de transfert|Ошибка передачи|传输错误|स्थानांतरण त्रुटि
+Karta yazılamadı|Cannot write to card|Écriture impossible|Не записано на карту|无法写入卡|कार्ड पर नहीं लिखा गया
+Telefon bağlantısı koptu|Phone disconnected|Téléphone déconnecté|Телефон отключился|手机连接断开|फ़ोन का संपर्क टूटा
+İlter'de ekran kapatıldı|Screen closed on İlter|Écran fermé sur İlter|Экран закрыт на İlter|İlter上已关闭该界面|İlter पर स्क्रीन बंद हुई
+hedef %d|goal %d|objectif %d|цель %d|目标%d|लक्ष्य %d
+Sayaç kapalı, dokun: aç|Counter off, tap: on|Compteur coupé, touchez|Выкл., нажмите: вкл.|计步已关，点击开启|बंद है, छूकर खोलें
+Hedefi değiştir|Change goal|Changer l'objectif|Сменить цель|更改目标|लक्ष्य बदलें
+HW-290 bulunamadı|HW-290 not found|HW-290 introuvable|HW-290 не найден|未找到HW-290|HW-290 नहीं मिला
+Burayı kaydet|Save this place|Enregistrer ce lieu|Сохранить место|保存此处|यह जगह सहेजें
+GPS konumu hazır|GPS position ready|Position GPS prête|Координаты готовы|GPS位置就绪|GPS स्थान तैयार
+%s uzakta|%s away|à %s|%s отсюда|距离%s|%s दूर
+GPS bekleniyor|Waiting for GPS|Attente du GPS|Ожидание GPS|等待GPS|GPS की प्रतीक्षा
+Yön için yürü ya da pusulayı ayarla|Walk or set compass for direction|Marchez ou réglez la boussole|Идите или настройте компас|行走或校准指南针|दिशा के लिए चलें
+Pusula, düz tut|Compass, hold flat|Boussole, tenir à plat|Компас, держите ровно|指南针，请放平|कंपास, सीधा रखें
+GPS hareket yönü|GPS heading|Cap GPS|Курс по GPS|GPS移动方向|GPS दिशा
+Evden çıkarken burayı kaydet,|Save this place when leaving,|Enregistrez avant de partir,|Сохраните место, уходя,|出门时保存此处，|निकलते समय जगह सहेजें,
+dönüşte ok sana yolu göstersin.|the arrow will guide you back.|la flèche vous ramènera.|стрелка приведёт обратно.|箭头会带你回来。|तीर वापसी दिखाएगा।
+Açık alana çık|Go to an open area|Allez à découvert|Выйдите на открытое место|请到空旷处|खुली जगह जाएँ
+Kuzey|North|Nord|Север|北|उत्तर
+Yolu izle|Follow the way|Suivez la route|Следуйте пути|沿路走|रास्ता देखें
+Vardın|You arrived|Arrivé|Вы на месте|已到达|पहुँच गए
+%d derece|%d degrees|%d degrés|%d градусов|%d度|%d डिग्री
+Önce GPS konumu gelmeli|GPS position needed first|Position GPS requise|Сначала нужен GPS|需要先获得GPS位置|पहले GPS स्थान चाहिए
+Nokta %d|Point %d|Point %d|Точка %d|地点%d|बिंदु %d
+Ev|Home|Maison|Дом|家|घर
+Konum kaydedildi|Location saved|Position enregistrée|Место сохранено|位置已保存|स्थान सहेजा गया
+km/sa|km/h|km/h|км/ч|公里/时|किमी/घं
+En çok|Max|Max|Макс.|最高|अधिकतम
+Ortalama|Average|Moyenne|Средняя|平均|औसत
+Yol|Distance|Distance|Путь|路程|दूरी
+Şarkı seçilmedi|No song selected|Aucun titre choisi|Песня не выбрана|未选择歌曲|गाना नहीं चुना
+MP3 değil, M4A dosyası|Not MP3, it is M4A|M4A, pas MP3|Это M4A, а не MP3|不是MP3，是M4A|MP3 नहीं, M4A है
+MP3 açılamadı|Cannot open MP3|MP3 illisible|MP3 не открыт|无法打开MP3|MP3 नहीं खुला
+WAV: 16 bit PCM olmalı|WAV must be 16-bit PCM|WAV : PCM 16 bits requis|WAV: нужен PCM 16 бит|WAV须为16位PCM|WAV: 16 बिट PCM चाहिए
+WAV başlığı bozuk|Bad WAV header|En-tête WAV invalide|Плохой заголовок WAV|WAV文件头损坏|WAV हेडर खराब
+MP3 çözülemedi|Cannot decode MP3|MP3 indécodable|MP3 не декодирован|无法解码MP3|MP3 डिकोड नहीं हुआ
+Ses bağlantısı koptu|Sound link lost|Liaison son perdue|Связь со звуком потеряна|声音连接断开|ध्वनि संपर्क टूटा
+Şarkı yok|No songs|Aucun titre|Нет песен|没有歌曲|कोई गाना नहीं
+MUZIK klasörüne MP3 koy|Put MP3 in MUZIK folder|MP3 dans le dossier MUZIK|MP3 в папку MUZIK|MP3放入MUZIK文件夹|MUZIK फ़ोल्डर में MP3 रखें
+Ses %%%d|Volume %%%d|Volume %%%d|Громкость %%%d|音量 %%%d|आवाज़ %%%d
+Video yok|No videos|Aucune vidéo|Нет видео|没有视频|कोई वीडियो नहीं
+ILTER_HAZIRLA.html ile .ILV yap, VIDEO'ya koy|Make .ILV with ILTER_HAZIRLA.html|Créez .ILV : ILTER_HAZIRLA.html|Сделайте .ILV: ILTER_HAZIRLA.html|用ILTER_HAZIRLA.html制作.ILV|ILTER_HAZIRLA.html से .ILV बनाएँ
+Bu dosya .ILV biçiminde değil|Not an .ILV file|Pas un fichier .ILV|Это не .ILV|不是.ILV文件|यह .ILV फ़ाइल नहीं
+Video başlığı bozuk|Bad video header|En-tête vidéo invalide|Плохой заголовок видео|视频文件头损坏|वीडियो हेडर खराब
+Fotoğraf yok|No photos|Aucune photo|Нет фото|没有照片|कोई फ़ोटो नहीं
+FOTO klasörüne JPG koy|Put JPG in FOTO folder|JPG dans le dossier FOTO|JPG в папку FOTO|JPG放入FOTO文件夹|FOTO फ़ोल्डर में JPG रखें
+ESP32 fotoğrafı alamadı|ESP32 did not get the photo|Photo non reçue par ESP32|ESP32 не получил фото|ESP32未收到照片|ESP32 को फ़ोटो नहीं मिली
+JPG açılamadı|Cannot open JPG|JPG illisible|JPG не открыт|无法打开JPG|JPG नहीं खुला
+Kapatıldı|Closed|Fermé|Закрыто|已关闭|बंद किया गया
+Fotoğraf çözülemedi|Cannot decode photo|Photo indécodable|Фото не декодировано|无法解码照片|फ़ोटो डिकोड नहीं हुई
+Açılıyor %%%d|Opening %%%d|Ouverture %%%d|Открытие %%%d|正在打开 %%%d|खुल रहा है %%%d
+ESP32: PSRAM kapalı|ESP32: PSRAM is off|ESP32 : PSRAM désactivée|ESP32: PSRAM выкл.|ESP32：PSRAM未开|ESP32: PSRAM बंद
+Resim aktarılamadı|Picture not transferred|Image non transférée|Картинка не передана|图片传输失败|चित्र नहीं भेजा गया
+Duvar kâğıdı yapıldı|Wallpaper set|Fond d'écran défini|Обои установлены|已设为壁纸|वॉलपेपर लगाया गया
+Kaydedilemedi|Could not save|Enregistrement impossible|Не сохранено|无法保存|सहेजा नहीं गया
+Slayt gösterisi|Slideshow|Diaporama|Слайд-шоу|幻灯片|स्लाइड शो
+Slayt durdu|Slideshow stopped|Diaporama arrêté|Слайд-шоу стоп|幻灯片停止|स्लाइड शो रुका
+Yok|None|Aucun|Нет|无|कोई नहीं
+Bugün|Today|Aujourd'hui|Сегодня|今天|आज
+Hepsi tamam|All done|Tout est fait|Всё сделано|全部完成|सब पूरा
+adım|steps|pas|шагов|步|कदम

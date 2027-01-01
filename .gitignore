@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.wiki-env/
+CIKTI/
+build/
+# Kart yedekleri: notlar ve sifreler icerebilir, yukleme
+*yedek*
+/*.bin
+# Vikipedi dosyalari cok buyuk
+*.zim
+wiki-kurulum/WIKI.BIN
+wiki-kurulum/PIC?.BIN

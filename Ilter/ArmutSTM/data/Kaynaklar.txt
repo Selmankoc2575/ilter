@@ -1,0 +1,21 @@
+Elementler, Reference.h içindeki atoms dizisi
+https://github.com/Bowserinator/Periodic-Table-JSON
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+Sembol, kütle, periyot, konum ve sınıf seçildi. İsimler Türkçeleştirildi,
+kütleler yuvarlandı. Uyarlanmış element verisi aynı lisansla paylaşılır.
+Elements.txt dosyasına bakın.
+
+Kara maskesi, Natural Earth 1:110m Land, kamu malı
+https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_land.geojson
+Ülke işaretlerinde kullanılan merkezler, Gavin Rehkemper
+https://github.com/gavinr/world-countries-centroids
+16x10 bayraklar Google Noto Color Emoji gliflerinden
+ölçeklendi. Emoji.txt lisansını inceleyin. Küçük element simgeleri
+DejaVu ailesinden. FONT-LICENSE.txt ektedir.
+Monocypher kaynakları ve lisansı
+https://github.com/LoupVaillant/Monocypher
+
+Arayüz yazıları Inter yazı tipinden küçük resimlere çevrildi
+https://github.com/rsms/inter   SIL Open Font License 1.1, Inter-OFL.txt
+Uygulama simgeleri Phosphor Icons
+https://github.com/phosphor-icons/core   MIT, Phosphor-MIT.txt

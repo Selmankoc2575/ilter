@@ -1,0 +1,105 @@
+İLTER - TÜM BAĞLANTILAR (5.1, kablolar v3 ve v4 ile aynı)
+
+Yön: Nucleo'nun USB'si yukarıda, ekran sana dönük.
+CN7 = soldaki çift sıra. CN10 = sağdaki çift sıra.
+"iç" = ekrana yakın sıra, "dış" = kartın kenarı. Sıra numarası üstten sayılır.
+Kart arkasından bakınca sağ ve sol ters döner. Lehimden önce iki kez kontrol et.
+Bütün kabloları enerji kesikken bağla.
+
+
+1) EKRAN (Waveshare 2.8 TFT Touch Shield)
+Nucleo'nun üstüne doğrudan takılır, kablo yok.
+Wikipedia microSD kartı ekranın kendi yuvasına takılır. Harici SD modülü kullanılmıyor.
+
+
+2) NUCLEO <-> ESP32-S3 ZERO
+Nucleo   Pin       Yeri              ESP32   Görev
+PB12     CN10-16   sağ dış 8         GP8     kontak durumu
+PB14     CN10-28   sağ dış 14        GP9     anons bitti
+PB13     CN10-30   sağ dış 15        GP10    anons isteği
+PC9      CN10-1    sağ iç 1          GP11    CS
+PC12     CN7-3     sol dış 2         GP12    MOSI
+PC11     CN7-2     sol iç 1          GP13    MISO
+PC10     CN7-1     sol dış 1         GP1     SCK
+PC8      CN10-2    sağ dış 1         GP2     READY
+GND      CN10-20   sağ dış 10        GND     ortak toprak
+Hepsini cihazda denemek için: Ayarlar > Kablo testi.
+
+
+3) GPS (GY-NEO6MV2) -> NUCLEO
+VCC   3.3V   CN7-16    sol iç 8
+GND   GND    CN7-20    sol iç 10
+TX    PA10   CN10-33   sağ iç, alttan 3
+RX    boş
+Anteni kendi soketine tak.
+
+
+4) HW-290 (10DOF) -> NUCLEO
+3.3V     3.3V   CN7-16    sol iç 8
+GND      GND    CN7-20    sol iç 10
+SCL      PB8    CN10-3    sağ iç 2
+SDA      PB9    CN10-5    sağ iç 3
+VCC_IN   boş
+
+
+5) JOYSTICK -> NUCLEO
++5V yazan uç   3.3V       CN7-16    sol iç 8   (5V'a BAĞLAMA)
+GND            GND        CN7-20    sol iç 10
+VRX            PA0 (A0)   CN7-28    sol iç 14
+VRY            PA1 (A1)   CN7-30    sol iç 15
+SW             PA4 (A2)   CN7-32    sol iç 16
+
+
+6) AMFİ (MAX98357A) -> ESP32
+BCLK   GP4
+LRC    GP5
+DIN    GP6
+VIN    5V
+GND    ortak
+GAIN   boş
+SD     boş
+Hoparlör sadece amfinin + ve - uçlarına bağlanır. GND'ye bağlama.
+
+
+7) MİKROFON (INMP441) -> ESP32   (istersen: telsizde konuşmak ve ses kaydı için)
+SCK   GP4   (amfinin BCLK'i ile ortak)
+WS    GP5   (amfinin LRC'si ile ortak)
+SD    GP16
+L/R   GND
+VDD   3V3
+GND   ortak
+Kodda ayar gerekmez, takılıysa ESP32 kendisi bulur. Takılı değilse her şey yine çalışır.
+
+
+8) KONTAK -> ESP32
+Birinci uç   GP7
+İkinci uç    GND
+Kontağa voltaj verme. Kontak yalnızca ekranı ve sesi kapatır, elektriği kesmez.
+Güç ilk geldiğinde cihaz kontağı beklemeden açılır.
+
+
+9) BESLEME
+
+A) BİLGİSAYARDA PROGRAM YÜKLERKEN
+Nucleo kendi USB'sinden, ESP32 kendi Type-C'sinden beslenir.
+JP5 jumper'ı U5V'de (1-2).
+Aradaki 5V kablosunu SÖK. Sadece GND ortak kalsın.
+Amfinin VIN'i ESP32'nin 5V pinine gider.
+
+B) KULLANIRKEN: TEK POWERBANK
+Powerbank -> ESP32'nin Type-C girişi
+ESP32 5V  -> Nucleo E5V   CN7-6   sol iç 3
+ESP32 5V  -> amfi VIN
+ESP32 GND -> Nucleo GND   CN10-20 sağ dış 10
+JP5 jumper'ı E5V'de (2-3), JP1 çıkarılmış.
+5V kablosu kısa ve kalın olsun.
+
+Nucleo'yu bu haldeyken bilgisayara takma. Önce powerbank'i çıkar, A bölümündeki hale getir.
+Bazı powerbankler az akımda kendini kapatır. Kapanırsa düşük akım modu olan bir powerbank kullan.
+Sesi kısık başlat. Ses açılınca ekran sönüyorsa powerbank ya da kablo zayıftır.
+
+
+10) ENERJİ VERMEDEN ÖNCE
+Multimetreyi süreklilik moduna al:
+5V-GND ve 3.3V-GND arasında kısa devre olmamalı.
+Isınan parça veya koku olursa enerjiyi hemen kes.

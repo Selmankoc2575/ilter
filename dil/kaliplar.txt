@@ -1,0 +1,178 @@
+# en|fr|ru|zh|hi  (tam cümle)
+hello|bonjour|здравствуйте|你好|नमस्ते
+hi|salut|привет|嗨|नमस्ते
+bye|salut, au revoir|пока|再见|अलविदा
+goodbye|au revoir|до свидания|再见|अलविदा
+good morning|bonjour|доброе утро|早上好|सुप्रभात
+good evening|bonsoir|добрый вечер|晚上好|शुभ संध्या
+good night|bonne nuit|спокойной ночи|晚安|शुभ रात्रि
+good afternoon|bon après-midi|добрый день|下午好|नमस्कार
+good day|bonne journée|добрый день|日安|शुभ दिन
+how are you|comment allez-vous ?|как дела?|你好吗？|आप कैसे हैं?
+how are you doing|comment ça va ?|как поживаете?|你怎么样？|आप कैसे हैं?
+what is up|quoi de neuf ?|как дела?|最近怎么样？|क्या हाल है?
+how is it going|comment ça va ?|как дела?|最近怎么样？|क्या हाल है?
+i am fine|je vais bien|у меня всё хорошо|我很好|मैं ठीक हूँ
+i am fine thank you|je vais bien, merci|хорошо, спасибо|我很好，谢谢|मैं ठीक हूँ, धन्यवाद
+thank you|merci|спасибо|谢谢|धन्यवाद
+thanks|merci|спасибо|谢谢|धन्यवाद
+thank you very much|merci beaucoup|большое спасибо|非常感谢|बहुत धन्यवाद
+you are welcome|de rien|пожалуйста|不客气|कोई बात नहीं
+excuse me|excusez-moi|извините|打扰一下|माफ़ कीजिए
+i am sorry|je suis désolé|простите|对不起|मुझे माफ़ करें
+sorry|désolé|извините|对不起|माफ़ कीजिए
+what is your name|comment vous appelez-vous ?|как вас зовут?|你叫什么名字？|आपका नाम क्या है?
+my name is|je m'appelle|меня зовут|我叫|मेरा नाम है
+nice to meet you|enchanté|приятно познакомиться|很高兴认识你|आपसे मिलकर ख़ुशी हुई
+see you later|à plus tard|увидимся позже|回头见|बाद में मिलते हैं
+see you|à bientôt|увидимся|再见|फिर मिलेंगे
+see you tomorrow|à demain|до завтра|明天见|कल मिलते हैं
+where are you from|d'où venez-vous ?|откуда вы?|你来自哪里？|आप कहाँ से हैं?
+i am from turkey|je viens de Turquie|я из Турции|我来自土耳其|मैं तुर्की से हूँ
+how old are you|quel âge avez-vous ?|сколько вам лет?|你多大了？|आपकी उम्र क्या है?
+do you speak english|parlez-vous anglais ?|вы говорите по-английски?|你会说英语吗？|क्या आप अंग्रेज़ी बोलते हैं?
+i do not speak english|je ne parle pas anglais|я не говорю по-английски|我不会说英语|मैं अंग्रेज़ी नहीं बोलता
+i speak a little english|je parle un peu anglais|я немного говорю по-английски|我会说一点英语|मैं थोड़ी अंग्रेज़ी बोलता हूँ
+i speak turkish|je parle turc|я говорю по-турецки|我说土耳其语|मैं तुर्की बोलता हूँ
+i do not understand|je ne comprends pas|я не понимаю|我不明白|मैं नहीं समझा
+i understand|je comprends|я понимаю|我明白|मैं समझ गया
+can you help me|pouvez-vous m'aider ?|вы можете мне помочь?|你能帮我吗？|क्या आप मेरी मदद कर सकते हैं?
+help me|aidez-moi|помогите мне|帮帮我|मेरी मदद करो
+how much is this|combien ça coûte ?|сколько это стоит?|这个多少钱？|यह कितने का है?
+how much is it|c'est combien ?|сколько стоит?|多少钱？|कितने का है?
+how much does it cost|combien ça coûte ?|сколько это стоит?|这要多少钱？|इसकी कीमत क्या है?
+where is the toilet|où sont les toilettes ?|где туалет?|厕所在哪里？|शौचालय कहाँ है?
+what time is it|quelle heure est-il ?|который час?|几点了？|कितने बजे हैं?
+what is this|qu'est-ce que c'est ?|что это?|这是什么？|यह क्या है?
+what is that|qu'est-ce que c'est ?|что это?|那是什么？|वह क्या है?
+who are you|qui êtes-vous ?|кто вы?|你是谁？|आप कौन हैं?
+what are you doing|que faites-vous ?|что вы делаете?|你在做什么？|आप क्या कर रहे हैं?
+where are you|où êtes-vous ?|где вы?|你在哪里？|आप कहाँ हैं?
+where are you going|où allez-vous ?|куда вы идёте?|你去哪里？|आप कहाँ जा रहे हैं?
+i am hungry|j'ai faim|я голоден|我饿了|मुझे भूख लगी है
+i am thirsty|j'ai soif|я хочу пить|我渴了|मुझे प्यास लगी है
+i am tired|je suis fatigué|я устал|我累了|मैं थक गया हूँ
+i am cold|j'ai froid|мне холодно|我冷|मुझे ठंड लग रही है
+i am hot|j'ai chaud|мне жарко|我热|मुझे गर्मी लग रही है
+i am lost|je suis perdu|я заблудился|我迷路了|मैं रास्ता भूल गया हूँ
+i love you|je t'aime|я тебя люблю|我爱你|मैं तुमसे प्यार करता हूँ
+i miss you|tu me manques|я скучаю по тебе|我想你|मुझे तुम्हारी याद आती है
+call an ambulance|appelez une ambulance|вызовите скорую|请叫救护车|एम्बुलेंस बुलाइए
+call the police|appelez la police|вызовите полицию|请叫警察|पुलिस को बुलाइए
+congratulations|félicitations|поздравляю|恭喜|बधाई हो
+happy birthday|joyeux anniversaire|с днём рождения|生日快乐|जन्मदिन मुबारक
+good luck|bonne chance|удачи|祝你好运|शुभकामनाएँ
+enjoy your meal|bon appétit|приятного аппетита|请慢用|खाने का आनंद लें
+welcome|bienvenue|добро пожаловать|欢迎|स्वागत है
+come in|entrez|входите|请进|अंदर आइए
+come on|allez !|давай!|来吧！|चलो!
+no problem|pas de problème|нет проблем|没问题|कोई समस्या नहीं
+i do not know|je ne sais pas|я не знаю|我不知道|मुझे नहीं पता
+i know|je sais|я знаю|我知道|मुझे पता है
+i think so|je pense que oui|думаю, да|我想是的|मुझे ऐसा लगता है
+be careful|faites attention|будьте осторожны|小心|सावधान रहें
+let us go|allons-y|пойдём|我们走吧|चलो चलें
+wait a minute|attendez une minute|подождите минуту|等一下|एक मिनट रुकिए
+can you repeat|pouvez-vous répéter ?|повторите, пожалуйста|你能重复一遍吗？|क्या आप दोहरा सकते हैं?
+speak slowly please|parlez lentement, s'il vous plaît|говорите медленнее, пожалуйста|请说慢一点|कृपया धीरे बोलें
+i would like the bill please|l'addition, s'il vous plaît|счёт, пожалуйста|请结账|कृपया बिल दीजिए
+how do i get to the airport|comment aller à l'aéroport ?|как добраться до аэропорта?|去机场怎么走？|हवाई अड्डे कैसे जाऊँ?
+turn left|tournez à gauche|поверните налево|向左转|बाएँ मुड़ें
+turn right|tournez à droite|поверните направо|向右转|दाएँ मुड़ें
+go straight|allez tout droit|идите прямо|直走|सीधे जाएँ
+i am sick|je suis malade|я болен|我生病了|मैं बीमार हूँ
+i feel sick|je me sens mal|мне плохо|我不舒服|मेरी तबीयत ख़राब है
+i am allergic|je suis allergique|у меня аллергия|我过敏|मुझे एलर्जी है
+get well soon|bon rétablissement|выздоравливайте|早日康复|जल्दी ठीक हो जाइए
+what happened|que s'est-il passé ?|что случилось?|发生了什么？|क्या हुआ?
+what does it mean|qu'est-ce que ça veut dire ?|что это значит?|这是什么意思？|इसका क्या मतलब है?
+i am joking|je plaisante|я шучу|我开玩笑的|मैं मज़ाक कर रहा हूँ
+shut up|tais-toi|замолчи|闭嘴|चुप रहो
+never mind|ce n'est pas grave|неважно|没关系|कोई बात नहीं
+what do you do|que faites-vous dans la vie ?|кем вы работаете?|你做什么工作？|आप क्या काम करते हैं?
+what is your job|quel est votre métier ?|кем вы работаете?|你做什么工作？|आप क्या काम करते हैं?
+i am a student|je suis étudiant|я студент|我是学生|मैं छात्र हूँ
+have a nice day|bonne journée|хорошего дня|祝你愉快|आपका दिन शुभ हो
+do not worry|ne vous inquiétez pas|не волнуйтесь|别担心|चिंता मत कीजिए
+merry christmas|joyeux Noël|с Рождеством|圣诞快乐|क्रिसमस मुबारक
+happy new year|bonne année|с Новым годом|新年快乐|नया साल मुबारक
+everything is ready|tout est prêt|всё готово|一切就绪|सब कुछ तैयार है
+how is the weather|quel temps fait-il ?|какая погода?|天气怎么样？|मौसम कैसा है?
+it is raining|il pleut|идёт дождь|下雨了|बारिश हो रही है
+it is snowing|il neige|идёт снег|下雪了|बर्फ़ गिर रही है
+how do you do|comment allez-vous ?|здравствуйте|您好|आप कैसे हैं?
+is everything ok|tout va bien ?|всё в порядке?|一切都好吗？|सब ठीक है?
+no thank you|non merci|нет, спасибо|不，谢谢|नहीं, धन्यवाद
+yes please|oui, s'il vous plaît|да, пожалуйста|好的，谢谢|हाँ, कृपया
+peace be upon you|que la paix soit sur vous|мир вам|愿你平安|आप पर सलामती हो
+i need a doctor|j'ai besoin d'un médecin|мне нужен врач|我需要医生|मुझे डॉक्टर चाहिए
+i need help|j'ai besoin d'aide|мне нужна помощь|我需要帮助|मुझे मदद चाहिए
+where is the hospital|où est l'hôpital ?|где больница?|医院在哪里？|अस्पताल कहाँ है?
+where is the pharmacy|où est la pharmacie ?|где аптека?|药店在哪里？|दवा की दुकान कहाँ है?
+where is the station|où est la gare ?|где станция?|车站在哪里？|स्टेशन कहाँ है?
+where is the hotel|où est l'hôtel ?|где отель?|酒店在哪里？|होटल कहाँ है?
+where is the airport|où est l'aéroport ?|где аэропорт?|机场在哪里？|हवाई अड्डा कहाँ है?
+where is the bus stop|où est l'arrêt de bus ?|где автобусная остановка?|公交车站在哪里？|बस स्टॉप कहाँ है?
+i want water|je veux de l'eau|я хочу воды|我想要水|मुझे पानी चाहिए
+water please|de l'eau, s'il vous plaît|воды, пожалуйста|请给我水|कृपया पानी दीजिए
+the bill please|l'addition, s'il vous plaît|счёт, пожалуйста|买单|कृपया बिल दीजिए
+where is this place|où se trouve cet endroit ?|где это место?|这个地方在哪里？|यह जगह कहाँ है?
+my head hurts|j'ai mal à la tête|у меня болит голова|我头疼|मेरे सिर में दर्द है
+my stomach hurts|j'ai mal au ventre|у меня болит живот|我肚子疼|मेरे पेट में दर्द है
+i am happy|je suis content|я рад|我很高兴|मैं ख़ुश हूँ
+i am ready|je suis prêt|я готов|我准备好了|मैं तैयार हूँ
+i am coming|j'arrive|я иду|我来了|मैं आ रहा हूँ
+wait for me|attendez-moi|подождите меня|等等我|मेरा इंतज़ार करो
+i need a doctor|j'ai besoin d'un médecin|мне нужен врач|我需要医生|मुझे डॉक्टर चाहिए
+i need help|j'ai besoin d'aide|мне нужна помощь|我需要帮助|मुझे मदद चाहिए
+where is the hospital|où est l'hôpital ?|где больница?|医院在哪里？|अस्पताल कहाँ है?
+where is the pharmacy|où est la pharmacie ?|где аптека?|药店在哪里？|दवा की दुकान कहाँ है?
+where is the station|où est la gare ?|где вокзал?|车站在哪里？|स्टेशन कहाँ है?
+where is the hotel|où est l'hôtel ?|где гостиница?|酒店在哪里？|होटल कहाँ है?
+where is the airport|où est l'aéroport ?|где аэропорт?|机场在哪里？|हवाई अड्डा कहाँ है?
+where is the police station|où est le commissariat ?|где полицейский участок?|警察局在哪里？|पुलिस थाना कहाँ है?
+i want water|je voudrais de l'eau|я хочу воды|我想喝水|मुझे पानी चाहिए
+i would like water|je voudrais de l'eau|я бы хотел воды|我想要水|मुझे पानी चाहिए
+i want to sleep|je veux dormir|я хочу спать|我想睡觉|मैं सोना चाहता हूँ
+i want to eat|je veux manger|я хочу есть|我想吃东西|मैं खाना चाहता हूँ
+i want to go|je veux partir|я хочу уйти|我想走|मैं जाना चाहता हूँ
+i am tired|je suis fatigué|я устал|我累了|मैं थका हूँ
+i am cold|j'ai froid|мне холодно|我冷|मुझे ठंड लग रही है
+i am hot|j'ai chaud|мне жарко|我热|मुझे गर्मी लग रही है
+i am happy|je suis heureux|я счастлив|我很高兴|मैं ख़ुश हूँ
+i am sad|je suis triste|мне грустно|我很难过|मैं दुखी हूँ
+i am ready|je suis prêt|я готов|我准备好了|मैं तैयार हूँ
+i am late|je suis en retard|я опаздываю|我迟到了|मुझे देर हो गई
+i am turkish|je suis turc|я из Турции|我是土耳其人|मैं तुर्की से हूँ
+i like it|ça me plaît|мне нравится|我喜欢|मुझे पसंद है
+very good|très bien|очень хорошо|很好|बहुत अच्छा
+very beautiful|très beau|очень красиво|很漂亮|बहुत सुंदर
+it is very expensive|c'est très cher|это очень дорого|太贵了|यह बहुत महँगा है
+too expensive|trop cher|слишком дорого|太贵了|बहुत महँगा
+i lost my phone|j'ai perdu mon téléphone|я потерял телефон|我的手机丢了|मेरा फ़ोन खो गया
+i lost my passport|j'ai perdu mon passeport|я потерял паспорт|我的护照丢了|मेरा पासपोर्ट खो गया
+do you understand|vous comprenez ?|вы понимаете?|你明白吗？|क्या आप समझते हैं?
+the weather is good|il fait beau|хорошая погода|天气很好|मौसम अच्छा है
+the weather is cold|il fait froid|холодно|天气很冷|ठंड है
+the weather is hot|il fait chaud|жарко|天气很热|गर्मी है
+stop here please|arrêtez-vous ici, s'il vous plaît|остановите здесь, пожалуйста|请在这里停|कृपया यहाँ रोकिए
+the bill please|l'addition, s'il vous plaît|счёт, пожалуйста|请结账|बिल दीजिए
+what is your phone number|quel est votre numéro ?|какой у вас номер телефона?|你的电话号码是多少？|आपका फ़ोन नंबर क्या है?
+happy new year|bonne année|с Новым годом|新年快乐|नया साल मुबारक
+go home|rentrer à la maison|идти домой|回家|घर जाना
+go to the house|rentrer à la maison|идти домой|回家|घर जाना
+go to house|rentrer à la maison|идти домой|回家|घर जाना
+go to school|aller à l'école|идти в школу|去学校|स्कूल जाना
+go to the school|aller à l'école|идти в школу|去学校|स्कूल जाना
+go to work|aller au travail|идти на работу|去上班|काम पर जाना
+go to the hospital|aller à l'hôpital|идти в больницу|去医院|अस्पताल जाना
+go to the toilet|aller aux toilettes|идти в туалет|去厕所|शौचालय जाना
+go to the market|aller au marché|идти на рынок|去市场|बाज़ार जाना
+go to the airport|aller à l'aéroport|ехать в аэропорт|去机场|हवाई अड्डे जाना
+go to the hotel|aller à l'hôtel|идти в гостиницу|去酒店|होटल जाना
+buy a ticket|acheter un billet|купить билет|买票|टिकट ख़रीदना
+drink water|boire de l'eau|пить воду|喝水|पानी पीना
+drink tea|boire du thé|пить чай|喝茶|चाय पीना
+drink coffee|boire du café|пить кофе|喝咖啡|कॉफ़ी पीना
+eat food|manger|есть|吃饭|खाना खाना
+at home|à la maison|дома|在家|घर पर
